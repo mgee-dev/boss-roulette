@@ -88,7 +88,7 @@ The editor generates IDs, validates the proposed database, checks referenced loc
 | originalMedia | Optional upstream video link for a credited frame |
 | openingSlot | Optional initial showcase position. Random draws ignore this field. |
 
-For a pending entry, keep the image fields null. For an accepted entry, open the original image, compare encounter-specific features with the linked source, check appropriate usage, save an optimized local copy, add the credit and source fields, and then set the verification flag. Preserve exact variants and original pixel art. Named alternate phases can have separate records when the source supports them. The coverage report explains consolidation choices by game.
+For a pending entry, keep the image fields null. For an accepted entry, open the original image, compare encounter-specific features with the linked source, check appropriate usage, save an optimized local copy, add the credit and source fields, and then set the verification flag. Require a named boss reference that confirms the exact encounter and variant. A trailer frame alone is insufficient for verification. Preserve exact variants and original pixel art. Named alternate phases can have separate records when the source supports them. The coverage report explains consolidation choices by game.
 
 ## Validation and tests
 
