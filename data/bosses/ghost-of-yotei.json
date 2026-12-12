@@ -153,11 +153,18 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-snake-legends.webp",
+    "imageSource": "https://cdn.mos.cms.futurecdn.net/vc9xWh3r5wauk92be2bf87.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://blog.playstation.com/2026/03/09/ghost-of-yotei-legends-everything-you-need-to-know-about-the-online-co-op-multiplayer-mode/",
-    "attribution": null
+    "attribution": "GamesRadar / Sucker Punch Productions / Sony Interactive Entertainment · Legends Snake demon screenshot",
+    "imageMode": "square",
+    "creditPage": "https://www.gamesradar.com/games/open-world/ghost-of-yotei-legends-free-dlc-brings-4-player-co-op-and-the-demonic-yotei-six-to-sucker-punchs-open-world-samurai-game-next-month/",
+    "rights": "Reduced image for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.gamesradar.com/games/open-world/ghost-of-yotei-legends-free-dlc-brings-4-player-co-op-and-the-demonic-yotei-six-to-sucker-punchs-open-world-samurai-game-next-month/",
+    "verificationNotes": "Individually inspected the GamesRadar article about the demonic Yotei Six in Legends. Its image alt text explicitly identifies \"Ghost of Yotei snake demon\". The masked giant has multiple snakes emerging from and coiling around its body, matching the separately named Snake description in GamingBolt’s Legends gameplay coverage. The supernatural body and serpents identify the Legends variant. Campaign Snake artwork and unrelated player costume images were excluded.",
+    "additionalIdentitySource": "https://gamingbolt.com/ghost-of-yotei-legends-launches-on-march-10th-first-gameplay-showcases-demonic-yotei-six"
   },
   {
     "id": "ghost-of-yotei-the-dragon-legends",
