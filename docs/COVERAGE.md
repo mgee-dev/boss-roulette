@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 436 entries with reviewed local artwork and 176 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 441 entries with reviewed local artwork and 171 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -16,10 +16,10 @@
 | Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 6 | 40 |
 | Ghost of Tsushima | 24 | 24 | 0 |
-| Ghost of Yōtei | 14 | 8 | 6 |
+| Ghost of Yōtei | 14 | 9 | 5 |
 | Minecraft | 2 | 2 | 0 |
-| Hades | 8 | 5 | 3 |
-| Hades II | 8 | 7 | 1 |
+| Hades | 8 | 8 | 0 |
+| Hades II | 8 | 8 | 0 |
 
 ## Cuphead
 
@@ -109,7 +109,7 @@ Includes campaign targets, Takezo, Legends versions of the Six, and the Snow Wom
 
 **Awaiting an image**
 
-Takezo the Unrivalled · The Spider (Legends) · The Kitsune (Legends) · The Snake (Legends) · The Dragon (Legends) · Lord Saitō (Legends)
+The Spider (Legends) · The Kitsune (Legends) · The Snake (Legends) · The Dragon (Legends) · Lord Saitō (Legends)
 
 ## Minecraft
 
@@ -121,14 +121,10 @@ All indexed encounters have local, reviewed images.
 
 The Furies, Hydra, Champions, Hades, Charon and the solo Asterius encounter are indexed. Remaining chamber minibosses and Extreme Measures variants need review. [Roster source](https://hadeswiki.com/wiki/bosses)
 
-**Awaiting an image**
-
-Lernaean Bone Hydra · Hades · Charon
+All indexed encounters have local, reviewed images.
 
 ## Hades II
 
 All eight regional guardians across the Underworld and surface routes are represented. Regional minibosses and enhanced guardian encounters need review. [Roster source](https://en.wikipedia.org/wiki/Hades_II)
 
-**Awaiting an image**
-
-Infernal Cerberus
+All indexed encounters have local, reviewed images.

@@ -39,11 +39,17 @@
     "gameId": "hades-2",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades-2/infernal-cerberus.webp",
+    "imageSource": "https://www.pcinvasion.com/wp-content/uploads/2024/05/hades-2-fields-of-mourning-guide-best-tips-and-how-to-beat-infernal-beast-aoe.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "attribution": "PC Invasion / Supergiant Games · Infernal Cerberus encounter screenshot",
+    "imageMode": "square",
+    "creditPage": "https://www.pcinvasion.com/hades-2-fields-of-mourning-guide-best-tips-and-how-to-beat-infernal-beast/",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.pcinvasion.com/hades-2-fields-of-mourning-guide-best-tips-and-how-to-beat-infernal-beast/",
+    "verificationNotes": "Individually reviewed against the explicitly named boss guide. The corrupted three-headed Infernal Beast in the Fields of Mourning fight. The boss health bar says Infernal Beast. The guide explicitly identifies this encounter as Cerberus, distinct from his ordinary appearance."
   },
   {
     "id": "hades-2-polyphemus",

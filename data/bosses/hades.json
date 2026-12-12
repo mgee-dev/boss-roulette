@@ -50,11 +50,17 @@
     "gameId": "hades",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/lernaean-bone-hydra.webp",
+    "imageSource": "https://www.pcinvasion.com/wp-content/uploads/2021/06/Hades-boss-guide-Lernaean-Bone-Hydra-boss-fight-start.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "PC Invasion / Supergiant Games · Lernaean Bone Hydra encounter screenshot",
+    "imageMode": "square",
+    "creditPage": "https://www.pcinvasion.com/hades-boss-guide-lernaean-bone-hydra/",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.pcinvasion.com/hades-boss-guide-lernaean-bone-hydra/",
+    "verificationNotes": "Individually reviewed against the explicitly named boss guide. Long skeletal neck and large horned skull in the Asphodel lava arena; the named Bone Hydra guide identifies this fight."
   },
   {
     "id": "hades-theseus-and-asterius",
@@ -77,11 +83,17 @@
     "gameId": "hades",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/hades.webp",
+    "imageSource": "https://www.pcinvasion.com/wp-content/uploads/2021/06/HDS-fbs-2.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "PC Invasion / Supergiant Games · Hades encounter screenshot",
+    "imageMode": "art",
+    "creditPage": "https://www.pcinvasion.com/hades-boss-guide-final-boss-hades/",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.pcinvasion.com/hades-boss-guide-final-boss-hades/",
+    "verificationNotes": "Individually reviewed against the explicitly named boss guide. The Hades portrait during the final encounter dialogue, with red cloak, skull shoulder piece and tall helmet, alongside the Hades / God of the Dead nameplate. The crop emphasizes the authentic character portrait."
   },
   {
     "id": "hades-asterius",
@@ -104,10 +116,16 @@
     "gameId": "hades",
     "category": "secret-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/charon.webp",
+    "imageSource": "https://www.pcinvasion.com/wp-content/uploads/2021/06/Hades-boss-guide-Charon-secret-boss-2.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "PC Invasion / Supergiant Games · Charon encounter screenshot",
+    "imageMode": "square",
+    "creditPage": "https://www.pcinvasion.com/hades-boss-guide-charon-secret-boss/",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.pcinvasion.com/hades-boss-guide-charon-secret-boss/",
+    "verificationNotes": "Individually reviewed against the explicitly named boss guide. Charon attacking with his long oar and a large purple sweep in the secret boss arena, as identified by the dedicated Charon boss guide."
   }
 ]

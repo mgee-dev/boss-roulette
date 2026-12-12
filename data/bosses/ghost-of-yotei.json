@@ -95,11 +95,17 @@
     "gameId": "ghost-of-yotei",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/takezo-the-unrivalled.webp",
+    "imageSource": "https://cdn.gracza.pl/gallery/gallery_big3/-2134694437.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-takezo-the-unrivalled-walkthrough/",
-    "attribution": null
+    "attribution": "Gamepressure / Sucker Punch Productions / Sony Interactive Entertainment · Takezo the Unrivalled encounter screenshot",
+    "imageMode": "square",
+    "creditPage": "https://www.gamepressure.com/ghost-of-yotei/how-to-find-takezo-the-unrivaled/z711ab2",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "identitySource": "https://www.gamepressure.com/ghost-of-yotei/how-to-find-takezo-the-unrivaled/z711ab2",
+    "verificationNotes": "Individually reviewed against the explicitly named boss guide. Takezo is the dark-armored swordsman on the right in the water duel. The visible boss health bar explicitly reads Takezo the Unrivalled / Battle Against the Master, matching the named guide."
   },
   {
     "id": "ghost-of-yotei-the-spider-legends",
