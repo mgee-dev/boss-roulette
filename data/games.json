@@ -32,7 +32,7 @@
     "name": "Lies of P",
     "file": "data/bosses/lies-of-p.json",
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "coverageNotes": "Base story, optional stalkers and an initial Overture roster are included. Additional Overture minibosses and alternate phases need review."
+    "coverageNotes": "Base story, optional stalkers and an initial Overture roster are included. All 32 indexed encounters have reviewed images. Known roster omission: Premetamorphic Green Hunter, the optional Closed Mine Tunnel encounter named in GamingBolt’s Overture boss guide. Additional Overture minibosses and alternate phases still need a completeness review."
   },
   {
     "id": "another-crabs-treasure",

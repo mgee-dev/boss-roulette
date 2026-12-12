@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 445 entries with reviewed local artwork and 167 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 463 entries with reviewed local artwork and 149 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -8,7 +8,7 @@
 | Black Myth: Wukong | 96 | 96 | 0 |
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
-| Lies of P | 32 | 14 | 18 |
+| Lies of P | 32 | 32 | 0 |
 | Another Crab’s Treasure | 20 | 20 | 0 |
 | Deltarune | 25 | 22 | 3 |
 | Undertale | 29 | 29 | 0 |
@@ -51,11 +51,9 @@ Margit, the Fell Omen · Rennala, Queen of the Full Moon · Morgott, the Omen Ki
 
 ## Lies of P
 
-Base story, optional stalkers and an initial Overture roster are included. Additional Overture minibosses and alternate phases need review. [Roster source](https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/)
+Base story, optional stalkers and an initial Overture roster are included. All 32 indexed encounters have reviewed images. Known roster omission: Premetamorphic Green Hunter, the optional Closed Mine Tunnel encounter named in GamingBolt’s Overture boss guide. Additional Overture minibosses and alternate phases still need a completeness review. [Roster source](https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/)
 
-**Awaiting an image**
-
-Mad Donkey · Survivor · Puppet of the Future · The Atoned · The White Lady · Owl Doctor · Robber Weasel · Walker of Illusions · Door Guardian · Black Cat · Red Fox · Simon Manus, Arm of God · Nameless Puppet · Tyrannical Predator · Veronique, Leader of the Sweepers · Two-faced Overseer · Lumacchio, Leader of the Bastards · Arlecchino, the Blood Artist
+All indexed encounters have local, reviewed images.
 
 ## Another Crab’s Treasure
 
