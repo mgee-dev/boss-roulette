@@ -215,11 +215,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/yasuhira-koga.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-the-heavenly-strike40.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from encounter walkthrough · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-the-heavenly-strike-walkthrough/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-tengu-demon",
@@ -332,11 +335,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "final-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/the-eagle.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-iki-island-the-blessing-of-death-13.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-iki-island-dlc-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from encounter walkthrough · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-the-blessing-of-death-walkthrough/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-black-hand-riku",
@@ -344,10 +350,13 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/black-hand-riku.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-iki-island-the-legend-of-black-hand-riku-10.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-the-legend-of-black-hand-riku-walkthrough/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from encounter walkthrough · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-the-legend-of-black-hand-riku-walkthrough/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   }
 ]

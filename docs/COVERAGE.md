@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 268 entries with reviewed local artwork and 344 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 271 entries with reviewed local artwork and 341 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -15,7 +15,7 @@
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 1 | 45 |
-| Ghost of Tsushima | 24 | 21 | 3 |
+| Ghost of Tsushima | 24 | 24 | 0 |
 | Ghost of Yōtei | 14 | 1 | 13 |
 | Minecraft | 2 | 2 | 0 |
 | Hades | 8 | 4 | 4 |
@@ -107,9 +107,7 @@ General Naomori Kawarada · Chained Ogre · General Tenzen Yamauchi · Gyoubu Ma
 
 Includes named campaign duels and two Iki Island encounters. The Hidden Cove Tournament, other expansion opponents, and Legends raid bosses need further review. [Roster source](https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/)
 
-**Awaiting an image**
-
-Yasuhira Koga · The Eagle · Black Hand Riku
+All indexed encounters have local, reviewed images.
 
 ## Ghost of Yōtei
 
