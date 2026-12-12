@@ -347,11 +347,14 @@
     "gameId": "dark-souls-3",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/dark-souls-3/halflight-spear-of-the-church.webp",
+    "imageSource": "https://darksouls3.wdfiles.com/local--files/boss-image:halflight-spear-of-the-church/Halflight_Spear_of_the_Church.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://darksouls3.wikidot.com/halflight-spear-of-the-church",
-    "attribution": null
+    "attribution": "FromSoftware · Wikidot encounter screenshot",
+    "creditPage": "https://darksouls3.wikidot.com/halflight-spear-of-the-church",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "dark-souls-3-slave-knight-gael",
@@ -434,10 +437,13 @@
     "gameId": "dark-souls-3",
     "category": "miniboss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/dark-souls-3/judicator-argo.webp",
+    "imageSource": "https://darksouls3.wdfiles.com/local--files/boss-image:judicator-argo/Judicator_Argo.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://darksouls3.wikidot.com/judicator-argo",
-    "attribution": null
+    "attribution": "FromSoftware · Wikidot encounter screenshot",
+    "creditPage": "https://darksouls3.wikidot.com/judicator-argo",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   }
 ]

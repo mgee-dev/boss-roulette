@@ -1,6 +1,6 @@
 # Release validation
 
-The release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 204 reviewed local boss images. All 16 games have an eligible entry with default filters.
+The release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 208 reviewed local boss images. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -21,7 +21,7 @@ The release was exercised with Chromium against a local HTTP server and a nested
 | Local file format, pixel-duplicate and schema audits | Passed on the release files |
 | Original image URLs | All recorded image originals fetched and validated during the release audit |
 
-Artwork review compared named sources and individual images. Final checks replaced the Mantis Lords illustration with the named character asset and withheld the Judicator Argo and Black Rabbit Brotherhood images because their exact encounter match was uncertain. The technical validator checks image integrity separately.
+Artwork review compared named sources and individual images. Final checks replaced the Mantis Lords illustration with the named character asset and withheld the Black Rabbit Brotherhood image because their exact encounter match was uncertain. The technical validator checks image integrity separately.
 
 The Pages-compatible layout was tested locally. Actual GitHub publication, Safari and Firefox remain untested. Source hosts can change after the audit. Runtime rendering uses the packaged files.
 

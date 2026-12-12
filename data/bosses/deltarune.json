@@ -179,11 +179,14 @@
     "gameId": "deltarune",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/lanino-and-elnina.webp",
+    "imageSource": "https://deltarune.wiki/images/Lanino_and_Elnina_screenshot_introduction.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Boss",
-    "attribution": null
+    "attribution": "Toby Fox · Wiki-hosted game image",
+    "creditPage": "https://deltarune.wiki/w/File:Lanino_and_Elnina_screenshot_introduction.png",
+    "imageMode": "pixel",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "deltarune-shuttah",
@@ -281,11 +284,14 @@
     "gameId": "deltarune",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/jackenstein.webp",
+    "imageSource": "https://deltarune.wiki/images/Jackenstein_overworld.png?cb=ih2e57&h=thumb.php&f=Jackenstein_overworld.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Jackenstein",
-    "attribution": null
+    "attribution": "Toby Fox · Wiki-hosted game image",
+    "creditPage": "https://deltarune.wiki/w/File:Jackenstein_overworld.png",
+    "imageMode": "pixel",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "deltarune-hammer-of-justice",

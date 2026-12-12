@@ -18,7 +18,7 @@
     "name": "Dark Souls III",
     "file": "data/bosses/dark-souls-3.json",
     "sourceUrl": "https://darksouls3.wikidot.com/bosses",
-    "coverageNotes": "The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. Halflight, the Gravetender encounter and Judicator Argo require distinct encounter-specific images."
+    "coverageNotes": "The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. The Gravetender encounter still needs an image showing both opponents."
   },
   {
     "id": "elden-ring",

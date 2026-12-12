@@ -1,16 +1,16 @@
 # Database coverage
 
-16 games, 612 encounter entries, 204 entries with reviewed local artwork and 408 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 208 entries with reviewed local artwork and 404 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
 | Cuphead | 40 | 20 | 20 |
 | Black Myth: Wukong | 96 | 1 | 95 |
-| Dark Souls III | 30 | 27 | 3 |
+| Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 4 | 144 |
 | Lies of P | 32 | 2 | 30 |
 | Another Crab’s Treasure | 20 | 1 | 19 |
-| Deltarune | 25 | 20 | 5 |
+| Deltarune | 25 | 22 | 3 |
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
@@ -39,11 +39,11 @@ Erlang, the Sacred Divinity · Bullguard · Guangzhi · Wandering Wight · Guang
 
 ## Dark Souls III
 
-The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. Halflight, the Gravetender encounter and Judicator Argo require distinct encounter-specific images. [Roster source](https://darksouls3.wikidot.com/bosses)
+The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. The Gravetender encounter still needs an image showing both opponents. [Roster source](https://darksouls3.wikidot.com/bosses)
 
 **Awaiting an image**
 
-Champion's Gravetender & Gravetender Greatwolf · Halflight, Spear of the Church · Judicator Argo
+Champion's Gravetender & Gravetender Greatwolf
 
 ## Elden Ring
 
@@ -75,7 +75,7 @@ Chapters 1–4 are indexed. Repeated appearances are merged where appropriate. L
 
 **Awaiting an image**
 
-Susie and Lancer · Sweet Cap'n Cakes · Lanino and Elnina · Jackenstein · Mikes
+Susie and Lancer · Sweet Cap'n Cakes · Mikes
 
 ## Undertale
 
