@@ -41,6 +41,17 @@ def run():
             page.locator(button).click()
             page.wait_for_function("document.querySelector('#cards').getAttribute('aria-busy') === 'false'")
 
+        page.locator("#filters").click()
+        page.locator("#verifiedOnly").check()
+        expect(page.locator("#eligibleTotal")).to_have_text(page.locator("#verifiedTotal").inner_text())
+        roll("#generate")
+        expect(cards.locator("img.mask")).to_have_count(0)
+        page.reload()
+        page.locator("#filters").click()
+        expect(page.locator("#verifiedOnly")).to_be_checked()
+        page.locator("#verifiedOnly").uncheck()
+        page.locator("#closeFilters").click()
+
         mode = page.locator("#balanced")
         expect(mode).not_to_be_checked()
         initial = ids()

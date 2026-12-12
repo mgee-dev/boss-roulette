@@ -1,8 +1,12 @@
 const fallback = './assets/interface/boss-placeholder.svg';
 const unavailable = new Set();
 
+export function hasVerifiedArtwork(boss) {
+  return Boolean(boss.imageVerified && boss.image && !unavailable.has(boss.image));
+}
+
 export function artworkUrl(boss) {
-  return boss.imageVerified && boss.image && !unavailable.has(boss.image) ? boss.image : fallback;
+  return hasVerifiedArtwork(boss) ? boss.image : fallback;
 }
 
 export function showArtwork(img, boss) {

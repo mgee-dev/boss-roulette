@@ -1,3 +1,4 @@
+import {hasVerifiedArtwork} from './artwork.js';
 async function json(path) {
   try {
     const response = await fetch(path, {cache:'no-store'});
@@ -12,7 +13,7 @@ export async function loadDatabase() {
 }
 export const labels={'main-boss':'Main boss','optional-boss':'Optional boss','secret-boss':'Secret boss','final-boss':'Final boss',miniboss:'Miniboss'};
 export function eligible(bosses,prefs) {
-  return bosses.filter(b=>!prefs.excluded.includes(b.gameId) && (prefs.dlc || !b.dlc)
+  return bosses.filter(b=>!prefs.excluded.includes(b.gameId) && (!prefs.verifiedOnly || hasVerifiedArtwork(b)) && (prefs.dlc || !b.dlc)
     && (prefs.mini || b.category!=='miniboss')
     && (!prefs.main || ['main-boss','final-boss'].includes(b.category)));
 }

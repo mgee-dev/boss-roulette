@@ -20,7 +20,7 @@ Open http://localhost:3000/. Serve the folder over HTTP because browsers restric
 2. Press **Generate Bosses** for a random draw. Each eligible boss has equal probability on a fresh draw. A game with more eligible entries contributes more possibilities.
 3. Tick one or more cards and press **Regenerate Selected**. Unchecked cards retain their exact DOM elements, positions and image resources. Successful rerolls clear the selections.
 4. **Regenerate All** replaces every displayed position. Each replacement differs from its previous occupant. With very small pools, selected bosses can swap positions.
-5. Open **Filters** to search, select or exclude games and choose DLC, minibosses, or main and final bosses. Changes apply to the next draw. Current cards stay visible while adjusting filters.
+5. Open **Filters** to search, select or exclude games and choose DLC, minibosses, or main and final bosses. Turn on **Verified artwork only** to skip bosses with placeholder images. Changes apply to the next draw. Current cards stay visible while adjusting filters.
 6. Open **Boss database** to search all indexed entries and see image status. Expand any card to inspect its full image and credits.
 
 **No-repeat mode** gives unseen eligible bosses priority. A draw that crosses a cycle boundary consumes the remaining available entries and fills the remaining positions from a new cycle. Current unticked cards and immediate self-replacements stay unavailable. Reset history starts a fresh cycle. Preferences, requested count, history and lineup are stored per site path in local storage. Private browsing or clearing site storage may erase them.
