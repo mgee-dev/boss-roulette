@@ -17,7 +17,7 @@ The release was exercised with Chromium against a local HTTP server and a nested
 | Desktop, tablet and mobile layouts | Checked at widths of 320, 390, 768, 1024 and 1440 pixels. Five cards fit in a desktop row |
 | New game, new boss and dynamic UI discovery | Passed using a temporary repository copy and the shipped CLI |
 | Relative URLs under a GitHub Pages-style subdirectory | Passed |
-| Missing JSON and undecodable card image | Passed. A readable diagnostic appeared and the broken image was quarantined |
+| Missing JSON and undecodable card image | Passed. A missing database file displayed a diagnostic. Missing or undecodable boss art displayed the mask. A newly verified fixture replaced its mask after reload |
 | Local file format, pixel-duplicate and schema audits | Passed on the release files |
 | Original image URLs | All recorded image originals fetched and validated during the release audit |
 

@@ -1,3 +1,4 @@
+import {showArtwork} from './artwork.js';
 const $ = id => document.getElementById(id);
 function node(tag, text, className) {
   const el = document.createElement(tag);
@@ -78,7 +79,7 @@ export function createTracker(db, baseKey, notice) {
     let gamesWon = 0;
     for (const g of db.games) {
       const bosses = db.bosses.filter(b=>b.gameId===g.id);
-      const eligible = bosses.filter(b=>b.imageVerified && b.image);
+      const eligible = bosses;
       const beaten = bosses.filter(b=>tally.has(b.id));
       const wins = beaten.reduce((n,b)=>n+tally.get(b.id),0);
       if (wins) gamesWon++;
@@ -105,9 +106,7 @@ export function createTracker(db, baseKey, notice) {
       const b = db.byId.get(e.boss);
       if (!b.name.toLowerCase().includes(query) || ($('winGame').value && b.gameId!==$('winGame').value)) continue;
       const row=node('li'), copy=node('div'), time=node('time',dateFormat.format(new Date(e.date))), undo=node('button','Undo','secondary');
-      if (b.imageVerified && b.image) {
-        const img=node('img');img.loading='lazy';img.alt=b.name;img.src=b.image;row.append(img);
-      }
+      const img=node('img');img.loading='lazy';showArtwork(img,b);row.append(img);
       time.dateTime=e.date;
       copy.append(node('strong',b.name),node('small',games.get(b.gameId)+' · '+tally.get(b.id)+' defeated'),time);
       undo.setAttribute('aria-label','Undo completion for '+b.name);

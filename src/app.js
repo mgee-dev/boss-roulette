@@ -1,3 +1,4 @@
+import {showArtwork,preloadArtwork} from './artwork.js';
 import {createTracker} from './tracker.js';
 import {draw} from './generator.js';
 import {loadDatabase,eligible,labels} from './database.js';
@@ -5,7 +6,7 @@ import {hydrate,icon} from './icons.js';
 
 const $=id=>document.getElementById(id);
 const key='boss-roulette-v1:'+location.pathname.replace(/index\.html$/,'');
-const selected=new Set(), failed=new Set();
+const selected=new Set();
 const defaults={count:3,excluded:[],dlc:true,mini:true,main:false,balanced:false,noRepeat:false,lineup:[],history:[]};
 let db, names, state, tracker, busy=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -16,7 +17,7 @@ function restore(){
   for(const field of ['dlc','mini','main','balanced','noRepeat'])if(typeof saved[field]==='boolean')next[field]=saved[field];
   if(Number.isInteger(saved.count)&&saved.count>=1&&saved.count<=5)next.count=saved.count;
   for(const field of ['excluded','lineup','history']){
-    if(Array.isArray(saved[field]))next[field]=[...new Set(saved[field].filter(id=>field==='excluded'?names.has(id):db.byId.get(id)?.imageVerified))];
+    if(Array.isArray(saved[field]))next[field]=[...new Set(saved[field].filter(id=>field==='excluded'?names.has(id):db.byId.has(id)))];
   }
   next.lineup=next.lineup.slice(0,5);
   // Older versions used editorial opening cards. Other saved bosses necessarily came from a draw.
@@ -25,9 +26,9 @@ function restore(){
   return next;
 }
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{/* Storage may be disabled. */}}
-const pool=()=>eligible(db.bosses,state,failed).map(b=>b.id);
+const pool=()=>eligible(db.bosses,state).map(b=>b.id);
 function stats(){
-  const verified=db.bosses.filter(b=>b.imageVerified&&b.image&&!failed.has(b.id)).length;
+  const verified=db.bosses.filter(b=>b.imageVerified&&b.image).length;
   const result={Games:db.games.length,Verified:verified,Eligible:pool().length,'Awaiting image':db.bosses.length-verified};
   $('gameTotal').textContent=result.Games;$('verifiedTotal').textContent=verified;$('eligibleTotal').textContent=result.Eligible;
   $('pending').textContent=result['Awaiting image']+' awaiting image verification';return result;
@@ -43,8 +44,7 @@ function makeCard(id,position,animated){
   card.dataset.id=id;card.className='boss-card'+(animated?' enter':'');
   card.innerHTML='<div class="cardimage"><img decoding="async" alt=""><span class="category">'+esc(labels[b.category])+'</span><button class="inspect" aria-label="View '+esc(b.name)+' details">'+icon('expand')+'</button></div><div class="cardinfo"><h3>'+esc(b.name)+'</h3><p class="cardgame">'+icon('game')+esc(names.get(b.gameId))+'</p></div><label class="select-label"><input type="checkbox" aria-label="Select '+esc(b.name)+'">Select boss</label>';
   const im=card.querySelector('img');im.alt=b.name+' from '+names.get(b.gameId);im.className=b.imageMode==='art'?'artwork':(b.imageMode||'scene');
-  im.onerror=()=>{failed.add(id);stats();im.hidden=true;const msg=document.createElement('span');msg.className='failure';msg.textContent='Artwork unavailable';im.after(msg);};
-  im.src=b.image;card.querySelector('.inspect').onclick=()=>detail(b);
+  showArtwork(im,b);card.querySelector('.inspect').onclick=()=>detail(b);
   card.querySelector('input').onchange=e=>{
     if(e.target.checked)selected.add(position);else selected.delete(position);
     card.classList.toggle('checked',e.target.checked);buttons();
@@ -66,21 +66,13 @@ function render(animate=false){
   for(const card of host.querySelectorAll('.boss-card')){card.classList.remove('checked');card.querySelector('input').checked=false;}
   selected.clear();buttons();
 }
-function preload(id){
-  return new Promise((resolve,reject)=>{
-    const im=new Image(),timer=setTimeout(()=>reject(new Error('Artwork is taking too long to load. Please try again.')),8000);
-    im.onload=()=>{clearTimeout(timer);resolve();};
-    im.onerror=()=>{clearTimeout(timer);failed.add(id);stats();reject(new Error('Artwork failed to load. This boss has been removed from the pool. Roll again.'));};
-    im.src=db.byId.get(id).image;
-  });
-}
 async function roll(slots=null){
   if(busy)return;busy=true;buttons();notice();
   const locked=['countButtons','filterPanel','cards','reset','noRepeat'];
   for(const id of locked)$(id).inert=true;
   try{
     const next=draw({pool:pool(),count:state.count,lineup:state.lineup,slots,history:state.history,noRepeat:state.noRepeat,balanced:state.balanced,gameOf:id=>db.byId.get(id).gameId});
-    await Promise.all(next.lineup.filter((id,i)=>state.lineup[i]!==id).map(preload));
+    await Promise.all(next.lineup.filter((id,i)=>state.lineup[i]!==id).map(id=>preloadArtwork(db.byId.get(id))));
     state.instances=next.lineup.map((_,i)=>slots && !slots.includes(i)?state.instances[i]:crypto.randomUUID());
     state.lineup=next.lineup;state.history=next.history;save();render(true);
     if(next.short)notice('Only '+state.lineup.length+' eligible. Showing every available boss.');
@@ -106,10 +98,11 @@ function modal(title,content){
 }
 function detail(b,fromDatabase=false){
   modal(b.name,(fromDatabase?'<button class="textbtn" id="backDb">← Boss database</button>':'')+
-    (b.imageVerified&&!failed.has(b.id)?'<img class="detail-img" src="'+esc(b.image)+'" alt="'+esc(b.name)+'">':'<p>Awaiting image verification.</p>')+
+    '<img class="detail-img" alt="">'+(!b.imageVerified?'<p>Awaiting image verification.</p>':'')+
     '<p><strong>'+esc(names.get(b.gameId))+'</strong> · '+esc(labels[b.category])+(b.dlc?' · DLC':'')+'</p>'+
     (b.attribution?'<p class="subtext">'+esc(b.attribution)+'</p>':'')+
     '<div class="sources">'+link(b.sourceUrl,'Encounter source')+link(b.creditPage,'Image credit')+link(b.imageSource,'Original image')+'</div>');
+  showArtwork($('modalBody').querySelector('img'),b);
   if(fromDatabase)$('backDb').onclick=database;
 }
 function database(){
@@ -122,7 +115,7 @@ function database(){
       group.innerHTML='<summary>'+esc(g.name)+'<small>'+entries.length+' bosses</small></summary><ul></ul>';
       for(const b of entries){
         const row=document.createElement('li'),button=document.createElement('button'),tag=document.createElement('span');button.textContent=b.name;button.onclick=()=>detail(b,true);
-        tag.textContent=b.imageVerified&&!failed.has(b.id)?'Verified':'Awaiting image';row.append(button,tag);group.lastElementChild.append(row);
+        tag.textContent=b.imageVerified?'Verified':'Awaiting image';row.append(button,tag);group.lastElementChild.append(row);
       }host.append(group);
     }if(!host.children.length)host.textContent='No matching encounters.';
   }

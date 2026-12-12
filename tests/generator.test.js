@@ -33,10 +33,10 @@ test('No-repeat consumes the pool before starting a new cycle',()=>{
   }
   assert.equal(new Set(all).size,6);assert.equal(history.length,2);
 });
-test('Filters compose and quarantine broken or unverified artwork',()=>{
+test('Game and category filters include bosses awaiting artwork',()=>{
   const base={image:'a.webp',imageVerified:true,dlc:false,category:'main-boss',gameId:'a'};
   const rows=[{...base,id:'1'},{...base,id:'2',dlc:true},{...base,id:'3',category:'miniboss'},{...base,id:'4',gameId:'b'},{...base,id:'5',imageVerified:false},{...base,id:'6'}];
-  assert.deepEqual(eligible(rows,{excluded:['b'],dlc:false,mini:false,main:true},new Set(['6'])).map(b=>b.id),['1']);
+  assert.deepEqual(eligible(rows,{excluded:['b'],dlc:false,mini:false,main:true}).map(b=>b.id),['1','5','6']);
 });
 
 test('Balanced draws preserve positions, remain distinct and consume fresh bosses first',()=>{

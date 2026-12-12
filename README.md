@@ -25,7 +25,7 @@ Open http://localhost:3000/. Serve the folder over HTTP because browsers restric
 
 **No-repeat mode** gives unseen eligible bosses priority. A draw that crosses a cycle boundary consumes the remaining available entries and fills the remaining positions from a new cycle. Current unticked cards and immediate self-replacements stay unavailable. Reset history starts a fresh cycle. Preferences, requested count, history and lineup are stored per site path in local storage. Private browsing or clearing site storage may erase them.
 
-**Small pools.** Generate shows as many distinct bosses as are available and reports a short draw. Empty pools and impossible replacements display an explanation and preserve the previous lineup. Replacement images preload before a lineup is committed. Broken images are excluded for the rest of the page session.
+**Small pools.** Generate shows as many distinct bosses as are available and reports a short draw. Empty pools and impossible replacements display an explanation and preserve the previous lineup. Replacement images preload before a lineup is committed. Missing, unverified or unavailable artwork uses a horned-mask placeholder. Every indexed encounter can be rolled, subject to the chosen filters. Adding verified artwork automatically updates cards and completion history.
 
 ## Publish on GitHub Pages
 

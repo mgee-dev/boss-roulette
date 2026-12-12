@@ -11,9 +11,8 @@ export async function loadDatabase() {
   return {games,bosses,byId:new Map(bosses.map(b=>[b.id,b]))};
 }
 export const labels={'main-boss':'Main boss','optional-boss':'Optional boss','secret-boss':'Secret boss','final-boss':'Final boss',miniboss:'Miniboss'};
-export function eligible(bosses,prefs,failed=new Set()) {
-  return bosses.filter(b=>b.imageVerified && b.image && !failed.has(b.id)
-    && !prefs.excluded.includes(b.gameId) && (prefs.dlc || !b.dlc)
+export function eligible(bosses,prefs) {
+  return bosses.filter(b=>!prefs.excluded.includes(b.gameId) && (prefs.dlc || !b.dlc)
     && (prefs.mini || b.category!=='miniboss')
     && (!prefs.main || ['main-boss','final-boss'].includes(b.category)));
 }

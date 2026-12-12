@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <circle cx="160" cy="133" r="97" fill="#917f61" opacity=".09"/>
+  <circle cx="160" cy="133" r="76" fill="none" stroke="#927e5e" stroke-opacity=".35" stroke-width="3"/>
+  <path d="m68 286 49-99 43 40 43-40 49 99z" fill="#86765b" opacity=".38"/>
+  <path fill="#998567" fill-rule="evenodd" d="m79 39 62 43h38l62-43-25 69-13 58-43 35-43-35-14-58z M114 117l31 8-15 14z M206 117l-31 8 15 14z"/>
+</svg>
