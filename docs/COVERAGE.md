@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 507 entries with reviewed local artwork and 105 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 508 entries with reviewed local artwork and 104 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -16,7 +16,7 @@
 | Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 46 | 0 |
 | Ghost of Tsushima | 24 | 24 | 0 |
-| Ghost of Yōtei | 14 | 13 | 1 |
+| Ghost of Yōtei | 14 | 14 | 0 |
 | Minecraft | 2 | 2 | 0 |
 | Hades | 8 | 8 | 0 |
 | Hades II | 8 | 8 | 0 |
@@ -99,9 +99,7 @@ All indexed encounters have local, reviewed images.
 
 Includes campaign targets, Takezo, Legends versions of the Six, and the Snow Woman sub-boss. Additional bounties, duelists and Most Wanted content need review. The playable Snow Woman image depicts the Legends version. [Roster source](https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/)
 
-**Awaiting an image**
-
-The Kitsune (Legends)
+All indexed encounters have local, reviewed images.
 
 ## Minecraft
 

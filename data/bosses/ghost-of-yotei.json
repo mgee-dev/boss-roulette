@@ -147,11 +147,19 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-kitsune-legends-user-capture.webp",
+    "imageSource": "https://mgee-dev.github.io/boss-roulette/assets/bosses/ghost-of-yotei/sources/the-kitsune-legends-user-capture.png",
+    "imageVerified": true,
     "sourceUrl": "https://blog.playstation.com/2026/03/09/ghost-of-yotei-legends-everything-you-need-to-know-about-the-online-co-op-multiplayer-mode/",
-    "attribution": null
+    "attribution": "mgee-dev · User-supplied Kitsune (Legends) capture · Sucker Punch Productions / Sony Interactive Entertainment game artwork",
+    "imageMode": "square",
+    "creditPage": "https://github.com/mgee-dev/boss-roulette/blob/main/docs/ATTRIBUTION.md",
+    "rights": "The user states they took this capture and explicitly authorized its publication on Boss Roulette. Underlying game artwork remains copyrighted by Sony Interactive Entertainment. No separate licence for the underlying game artwork is claimed.",
+    "permissionStatus": "user-authorized-capture",
+    "sourceType": "user-supplied-capture",
+    "originalUploadFilename": "IMG_9172 2.jpg",
+    "identitySource": "https://mgee-dev.github.io/boss-roulette/assets/bosses/ghost-of-yotei/sources/the-kitsune-legends-user-capture.png",
+    "verificationNotes": "The user supplied this image file, stated they took the capture, identified it as The Kitsune (Legends), and asked for it to be used. Visually inspected the long fox-shaped mask, glowing blue eyes, blade held across its mouth, hanging chains and blue clothing. It matches the earlier user-identified Kitsune Legends references and is distinct from the campaign Kitsune. Identity verification relies on the user-identified capture, not an independently labeled publisher image or an unlabeled trailer frame. The complete frame is preserved. A metadata-free PNG archive retains the original decoded pixels, and the card uses an optimized WebP. No AI generation or reconstruction was used."
   },
   {
     "id": "ghost-of-yotei-the-snake-legends",
