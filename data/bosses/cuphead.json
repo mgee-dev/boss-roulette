@@ -138,11 +138,15 @@
     "gameId": "cuphead",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/cuphead/wally-warbles.webp",
+    "imageSource": "https://studiomdhr.com/site/wp-content/uploads/2025/09/Press_2017_MDHR_Cuphead_Release_Trailer.mp4#t=45.6",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Cuphead/walkthrough/1",
-    "attribution": null
+    "attribution": "Studio MDHR · Official Cuphead launch trailer, 45.6 seconds",
+    "creditPage": "https://studiomdhr.com/press/",
+    "rights": "Still from the publisher’s downloadable press trailer. © Studio MDHR.",
+    "imageMode": "scene",
+    "originalMedia": "https://studiomdhr.com/site/wp-content/uploads/2025/09/Press_2017_MDHR_Cuphead_Release_Trailer.mp4"
   },
   {
     "id": "cuphead-rumor-honeybottoms",
@@ -506,11 +510,15 @@
     "gameId": "cuphead",
     "category": "miniboss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/cuphead/the-knight.webp",
+    "imageSource": "https://studiomdhr.com/site/wp-content/uploads/2025/10/Press_2022_MDHR_Cuphead_DLC_Release_Trailer.mp4#t=19.25",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/a362129/a-vacation-in-the-wilds-achievement",
-    "attribution": null
+    "attribution": "Studio MDHR · Official The Delicious Last Course launch trailer, 19.25 seconds",
+    "creditPage": "https://studiomdhr.com/press/",
+    "rights": "Still from the publisher’s downloadable press trailer. © Studio MDHR.",
+    "imageMode": "scene",
+    "originalMedia": "https://studiomdhr.com/site/wp-content/uploads/2025/10/Press_2022_MDHR_Cuphead_DLC_Release_Trailer.mp4"
   },
   {
     "id": "cuphead-the-bishop",

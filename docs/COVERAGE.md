@@ -1,25 +1,25 @@
 # Database coverage
 
-16 games, 612 encounter entries, 271 entries with reviewed local artwork and 341 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 285 entries with reviewed local artwork and 327 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
-| Cuphead | 40 | 20 | 20 |
-| Black Myth: Wukong | 96 | 1 | 95 |
+| Cuphead | 40 | 22 | 18 |
+| Black Myth: Wukong | 96 | 2 | 94 |
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
-| Lies of P | 32 | 2 | 30 |
-| Another Crab’s Treasure | 20 | 1 | 19 |
+| Lies of P | 32 | 3 | 29 |
+| Another Crab’s Treasure | 20 | 4 | 16 |
 | Deltarune | 25 | 22 | 3 |
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
-| Sekiro: Shadows Die Twice | 46 | 1 | 45 |
+| Sekiro: Shadows Die Twice | 46 | 6 | 40 |
 | Ghost of Tsushima | 24 | 24 | 0 |
 | Ghost of Yōtei | 14 | 1 | 13 |
 | Minecraft | 2 | 2 | 0 |
-| Hades | 8 | 4 | 4 |
-| Hades II | 8 | 1 | 7 |
+| Hades | 8 | 5 | 3 |
+| Hades II | 8 | 2 | 6 |
 
 ## Cuphead
 
@@ -27,7 +27,7 @@ Base island contracts, the casino minibosses, and The Delicious Last Course are 
 
 **Awaiting an image**
 
-Ribby and Croaks · Grim Matchstick · Wally Warbles · Rumor Honeybottoms · The Devil · The Tipsy Troop · Chips Bettigan · Mr. Wheezy · Pip and Dot · Hopus Pocus · Phear Lap · Mangosteen · Mr. Chimes · The Howling Aces · Angel and Demon · The Pawns · The Knight · The Bishop · The Rook · The Queen
+Ribby and Croaks · Grim Matchstick · Rumor Honeybottoms · The Devil · The Tipsy Troop · Chips Bettigan · Mr. Wheezy · Pip and Dot · Hopus Pocus · Phear Lap · Mangosteen · Mr. Chimes · The Howling Aces · Angel and Demon · The Pawns · The Bishop · The Rook · The Queen
 
 ## Black Myth: Wukong
 
@@ -35,7 +35,7 @@ The chapter guide covers named Kings, Chiefs and secret encounters. Repeated mee
 
 **Awaiting an image**
 
-Erlang, the Sacred Divinity · Bullguard · Guangzhi · Wandering Wight · Guangmou · Baw-Li-Guhh-Lang · Whiteclad Noble · Elder Jinchi · Black Wind King · Black Bear Guai · Red Loong · Lang-Li-Guhh-Baw · Earth Wolf · Second Rat Prince & King of Flowing Sands · First Prince of Flowing Sands · Mother of Stone · Man-in-Stone · Tiger Vanguard · Tiger’s Acolyte · Stone Vanguard · Shigandang · Gore-Eye Daoist · Mad Tiger · Yellow-Robed Squire · Tiger Vanguard (Kingdom of Sahali) · Fuban · Black Loong · Yellow Wind Sage · Macaque Chief · Kang-Jin Loong · Captain Lotus-Vision · Captain Wise-Voice · Kang-Jin Star · Cyan Loong · Apramana Bat · Chen Loong · Yin Tiger · Non-White · Lang-Li-Guhh-Lang · Non-Able · Green-Capped Martialist · Old Ginseng Guai · Captain Kalpa-Wave · Monk from the Sea · Non-Pure · Non-Void · Yellowbrow · Second Sister · Elder Amourworm · Venom Daoist · Centipede Guai · Buddha’s Right Hand · Yellow Loong · Baw-Li-Guhh-Baw · Zhu Bajie · Violet Spider · Commander Beetle · Fungiwoman · The Scorpionlord · Daoist Mi · Duskveil · Hundred-Eyed Daoist Master · Pale-Axe Stalwart · Brown-Iron Cart · Father of Stones · Gray-Bronze Cart · Quick as Fire, Fast as Wind · Flint Chief · Cloudy Mist, Misty Cloud · Keeper of Flaming Mountains & Yin-Yang Fish · Crimson-Silver Cart · Nine-Capped Lingzhi Guai · Flint Vanguard · Mother of Flamlings · Rusty-Gold Cart · Top Takes Bottom, Bottom Takes Top · Bishui Golden-Eyed Beast · Baw-Lang-lang · Red Boy · Yaksha King · Supreme Inspector · Jiao-Loong of Waves · Poison Chief · Water-Wood Beast · Son of Stones · Lang-Baw-Baw · Giant Shigandang · Gold Armored Rhino · Cloudtreading Deer · Feng-Tail General · Emerald-Armed Mantis · Stone Monkey · The Great Sage’s Broken Shell · The Four Heavenly Kings · Erlang Shen
+Erlang, the Sacred Divinity · Bullguard · Guangzhi · Wandering Wight · Guangmou · Baw-Li-Guhh-Lang · Whiteclad Noble · Elder Jinchi · Black Wind King · Black Bear Guai · Red Loong · Lang-Li-Guhh-Baw · Earth Wolf · Second Rat Prince & King of Flowing Sands · First Prince of Flowing Sands · Mother of Stone · Man-in-Stone · Tiger Vanguard · Tiger’s Acolyte · Stone Vanguard · Shigandang · Gore-Eye Daoist · Mad Tiger · Yellow-Robed Squire · Tiger Vanguard (Kingdom of Sahali) · Fuban · Black Loong · Yellow Wind Sage · Macaque Chief · Captain Lotus-Vision · Captain Wise-Voice · Kang-Jin Star · Cyan Loong · Apramana Bat · Chen Loong · Yin Tiger · Non-White · Lang-Li-Guhh-Lang · Non-Able · Green-Capped Martialist · Old Ginseng Guai · Captain Kalpa-Wave · Monk from the Sea · Non-Pure · Non-Void · Yellowbrow · Second Sister · Elder Amourworm · Venom Daoist · Centipede Guai · Buddha’s Right Hand · Yellow Loong · Baw-Li-Guhh-Baw · Zhu Bajie · Violet Spider · Commander Beetle · Fungiwoman · The Scorpionlord · Daoist Mi · Duskveil · Hundred-Eyed Daoist Master · Pale-Axe Stalwart · Brown-Iron Cart · Father of Stones · Gray-Bronze Cart · Quick as Fire, Fast as Wind · Flint Chief · Cloudy Mist, Misty Cloud · Keeper of Flaming Mountains & Yin-Yang Fish · Crimson-Silver Cart · Nine-Capped Lingzhi Guai · Flint Vanguard · Mother of Flamlings · Rusty-Gold Cart · Top Takes Bottom, Bottom Takes Top · Bishui Golden-Eyed Beast · Baw-Lang-lang · Red Boy · Yaksha King · Supreme Inspector · Jiao-Loong of Waves · Poison Chief · Water-Wood Beast · Son of Stones · Lang-Baw-Baw · Giant Shigandang · Gold Armored Rhino · Cloudtreading Deer · Feng-Tail General · Emerald-Armed Mantis · Stone Monkey · The Great Sage’s Broken Shell · The Four Heavenly Kings · Erlang Shen
 
 ## Dark Souls III
 
@@ -59,7 +59,7 @@ Base story, optional stalkers and an initial Overture roster are included. Addit
 
 **Awaiting an image**
 
-Parade Master · Mad Donkey · Survivor · Puppet of the Future · King’s Flame, Fuoco · The Atoned · Fallen Archbishop Andreus · Eldest of the Black Rabbit Brotherhood · The White Lady · Mad Clown Puppet · Champion Victor · Owl Doctor · Green Monster of the Swamp · Robber Weasel · Walker of Illusions · Corrupted Parade Master · Black Rabbit Brotherhood · Door Guardian · Black Cat · Laxasia the Complete · Red Fox · Simon Manus, Arm of God · Nameless Puppet · Tyrannical Predator · Markiona, Puppeteer of Death · Anguished Guardian of the Ruins · Veronique, Leader of the Sweepers · Two-faced Overseer · Lumacchio, Leader of the Bastards · Arlecchino, the Blood Artist
+Parade Master · Mad Donkey · Survivor · Puppet of the Future · King’s Flame, Fuoco · The Atoned · Fallen Archbishop Andreus · The White Lady · Mad Clown Puppet · Champion Victor · Owl Doctor · Green Monster of the Swamp · Robber Weasel · Walker of Illusions · Corrupted Parade Master · Black Rabbit Brotherhood · Door Guardian · Black Cat · Laxasia the Complete · Red Fox · Simon Manus, Arm of God · Nameless Puppet · Tyrannical Predator · Markiona, Puppeteer of Death · Anguished Guardian of the Ruins · Veronique, Leader of the Sweepers · Two-faced Overseer · Lumacchio, Leader of the Bastards · Arlecchino, the Blood Artist
 
 ## Another Crab’s Treasure
 
@@ -67,7 +67,7 @@ Coverage follows named achievement encounters. New Game Plus additions and optio
 
 **Awaiting an image**
 
-Magista, Tyrant of Slacktide · Heikea, Intimidation Crab · Pagurus, the Ravenous · Voltai, the Accumulator · Roland, Venture Crabitalist · Petroch, the False Moon · Inkerton, Crab Hunter · Camtscha, the Bleached King · Camtscha, Reborn · Praya Dubia, the Ocean’s Agony · Firth, the Crab Who Stole the Whorl · Royal Shellsplitter · Polluted Platoon Pathfinder · Curdled Carbonara Connoisseur · Topoda, Grovekeeper · Ceviche Sisters · Scuttling Sludge Steamroller · The Consortium · Diseased Lichenthrope
+Pagurus, the Ravenous · Voltai, the Accumulator · Petroch, the False Moon · Inkerton, Crab Hunter · Camtscha, the Bleached King · Camtscha, Reborn · Praya Dubia, the Ocean’s Agony · Firth, the Crab Who Stole the Whorl · Royal Shellsplitter · Polluted Platoon Pathfinder · Curdled Carbonara Connoisseur · Topoda, Grovekeeper · Ceviche Sisters · Scuttling Sludge Steamroller · The Consortium · Diseased Lichenthrope
 
 ## Deltarune
 
@@ -101,7 +101,7 @@ Includes base bosses, named minibosses and the three Inner encounters. Repeated 
 
 **Awaiting an image**
 
-General Naomori Kawarada · Chained Ogre · General Tenzen Yamauchi · Gyoubu Masataka Oniwa · Shinobi Hunter Enshin of Misen · Juzou the Drunkard · Lady Butterfly · Blazing Bull · General Kuranosuke Matsumoto · Seven Achina Spears – Shikibu Toshikatsu Yamauchi · Lone Shadow Longswordsman · Ashina Elite – Jinsuke Saze · Genichiro Ashina · Armored Warrior · Long-arm Gentipede Sen’un · Folding Screen Monkeys · Snake Eyes Shirahagi · Tokujiro the Glutton · Mist Noble · O’rin of the Water · Corrupted Monk · Snake Eyes Shirafuji · Long-arm Gentipede Giraffe · Guardian Ape · Lone Shadow Vilehand · Emma, the Gentle Blade · Isshin Ashina · Great Shinobi Owl · Headless Ape · Sakura Bull of the Palace · Okami Leader Shizu · Shichimen Warrior · Lone Shadow Masanaga the Spear-Bearer · Headless · Underwater Headless · Divine Dragon · Seven Ashina Spears – Shume Masaji Oniwa · Shigekichi of the Red Guard · Ashina Elite – Ujinari Mizuo · Demon of Hatred · Owl (Father) · Isshin, the Sword Saint · Inner Genichiro · Inner Father · Inner Isshin
+General Naomori Kawarada · Shinobi Hunter Enshin of Misen · Blazing Bull · General Kuranosuke Matsumoto · Seven Achina Spears – Shikibu Toshikatsu Yamauchi · Lone Shadow Longswordsman · Ashina Elite – Jinsuke Saze · Genichiro Ashina · Armored Warrior · Long-arm Gentipede Sen’un · Folding Screen Monkeys · Snake Eyes Shirahagi · Tokujiro the Glutton · Mist Noble · O’rin of the Water · Corrupted Monk · Snake Eyes Shirafuji · Long-arm Gentipede Giraffe · Guardian Ape · Lone Shadow Vilehand · Emma, the Gentle Blade · Isshin Ashina · Great Shinobi Owl · Headless Ape · Sakura Bull of the Palace · Okami Leader Shizu · Shichimen Warrior · Lone Shadow Masanaga the Spear-Bearer · Headless · Underwater Headless · Divine Dragon · Seven Ashina Spears – Shume Masaji Oniwa · Shigekichi of the Red Guard · Ashina Elite – Ujinari Mizuo · Demon of Hatred · Owl (Father) · Isshin, the Sword Saint · Inner Genichiro · Inner Father · Inner Isshin
 
 ## Ghost of Tsushima
 
@@ -129,7 +129,7 @@ The Furies, Hydra, Champions, Hades, Charon and the solo Asterius encounter are 
 
 **Awaiting an image**
 
-Lernaean Bone Hydra · Hades · Asterius · Charon
+Lernaean Bone Hydra · Hades · Charon
 
 ## Hades II
 
@@ -137,4 +137,4 @@ All eight regional guardians across the Underworld and surface routes are repres
 
 **Awaiting an image**
 
-Scylla and the Sirens · Infernal Cerberus · Polyphemus · Eris · Prometheus · Chronos · Typhon
+Scylla and the Sirens · Infernal Cerberus · Polyphemus · Eris · Chronos · Typhon

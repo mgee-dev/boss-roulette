@@ -69,11 +69,14 @@
     "gameId": "hades-2",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades-2/prometheus.webp",
+    "imageSource": "https://images.ctfassets.net/5owu3y35gz1g/4sNV3vIhSGWlR8KB86POBX/882b275b8af289ff2f21ca393a5ad92b/H2_Olympic_NoLogo_4K.jpg?w=1920&q=80",
+    "imageVerified": true,
     "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "attribution": "Supergiant Games · The Olympic Update, official artwork featuring Prometheus and Aetos",
+    "creditPage": "https://www.supergiantgames.com/games/hades-ii/",
+    "rights": "Official downloadable promotional illustration, cropped to focus on Prometheus. © Supergiant Games.",
+    "imageMode": "art"
   },
   {
     "id": "hades-2-chronos",

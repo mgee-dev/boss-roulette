@@ -104,11 +104,14 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/eldest-of-the-black-rabbit-brotherhood.webp",
+    "imageSource": "https://www.datocms-assets.com/150395/1739365120-4_black_rabbits.webp",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Black Rabbits screenshot, Malum District",
+    "creditPage": "https://www.liesofp.com/en-us/media",
+    "rights": "Official game media gallery screenshot, cropped to the Eldest standing by the coffin in the first encounter. © NEOWIZ.",
+    "imageMode": "scene"
   },
   {
     "id": "lies-of-p-the-white-lady",

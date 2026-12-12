@@ -369,11 +369,14 @@
     "gameId": "black-myth-wukong",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/black-myth-wukong/kang-jin-loong.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/black-myth-wukong-screenshot-08-en-7Feb24?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/black-myth-wukong-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "Game Science · Official PlayStation gallery, screenshot 08",
+    "creditPage": "https://www.playstation.com/en-us/games/black-myth-wukong/",
+    "rights": "Publisher-supplied promotional screenshot showing the white dragon above the frozen lake. Reduced for encounter identification.",
+    "imageMode": "scene"
   },
   {
     "id": "black-myth-wukong-captain-lotus-vision",

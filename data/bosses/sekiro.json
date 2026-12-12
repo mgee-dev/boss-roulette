@@ -17,11 +17,14 @@
     "gameId": "sekiro",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/sekiro/chained-ogre.webp",
+    "imageSource": "https://www.sekirothegame.com/content/dam/atvi/sekiro/featurette-carousel/Chained_Ogre.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "FromSoftware / Activision · Named official character featurette portrait",
+    "creditPage": "https://www.sekirothegame.com/",
+    "rights": "Reduced promotional portrait from the publisher’s public character gallery for encounter identification. Copyright remains with the rights holders.",
+    "imageMode": "art"
   },
   {
     "id": "sekiro-general-tenzen-yamauchi",
@@ -29,11 +32,14 @@
     "gameId": "sekiro",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/sekiro/general-tenzen-yamauchi.webp",
+    "imageSource": "https://www.sekirothegame.com/content/dam/atvi/sekiro/featurette-carousel/General_Tenzen_Yamauchi.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "FromSoftware / Activision · Named official character featurette portrait",
+    "creditPage": "https://www.sekirothegame.com/",
+    "rights": "Reduced promotional portrait from the publisher’s public character gallery for encounter identification. Copyright remains with the rights holders.",
+    "imageMode": "art"
   },
   {
     "id": "sekiro-gyoubu-masataka-oniwa",
@@ -41,11 +47,14 @@
     "gameId": "sekiro",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/sekiro/gyoubu-masataka-oniwa.webp",
+    "imageSource": "https://www.sekirothegame.com/content/dam/atvi/sekiro/featurette-carousel/Gyoubu_Masataka_Oniwa.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "FromSoftware / Activision · Named official character featurette portrait",
+    "creditPage": "https://www.sekirothegame.com/",
+    "rights": "Reduced promotional portrait from the publisher’s public character gallery for encounter identification. Copyright remains with the rights holders.",
+    "imageMode": "art"
   },
   {
     "id": "sekiro-shinobi-hunter-enshin-of-misen",
@@ -65,11 +74,14 @@
     "gameId": "sekiro",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/sekiro/juzou-the-drunkard.webp",
+    "imageSource": "https://www.sekirothegame.com/content/dam/atvi/sekiro/featurette-carousel/Juzou_the_Drunkard.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "FromSoftware / Activision · Named official character featurette portrait",
+    "creditPage": "https://www.sekirothegame.com/",
+    "rights": "Reduced promotional portrait from the publisher’s public character gallery for encounter identification. Copyright remains with the rights holders.",
+    "imageMode": "art"
   },
   {
     "id": "sekiro-lady-butterfly",
@@ -77,11 +89,14 @@
     "gameId": "sekiro",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/sekiro/lady-butterfly.webp",
+    "imageSource": "https://www.sekirothegame.com/content/dam/atvi/sekiro/featurette-carousel/Lady_Butterfly.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "FromSoftware / Activision · Named official character featurette portrait",
+    "creditPage": "https://www.sekirothegame.com/",
+    "rights": "Reduced promotional portrait from the publisher’s public character gallery for encounter identification. Copyright remains with the rights holders.",
+    "imageMode": "art"
   },
   {
     "id": "sekiro-blazing-bull",

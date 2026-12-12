@@ -5,8 +5,11 @@ import io
 import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urldefrag
 from urllib.request import Request, urlopen
 import sys
+import time
 
 try:
     from PIL import Image
@@ -34,16 +37,28 @@ def verify_file(boss):
         return hashlib.sha256(str(pixels.size).encode() + pixels.tobytes()).hexdigest()
 
 
-def verify_url(url):
+def open_source(request):
+    for attempt in range(3):
+        try:
+            return urlopen(request, timeout=20)
+        except HTTPError as error:
+            if error.code not in {502, 503, 504} or attempt == 2:
+                raise
+            error.close()
+            time.sleep(1 + attempt)
+
+
+def verify_url(source):
+    url, is_video_frame = source
     try:
         request = Request(url, headers={"User-Agent": "Mozilla/5.0 (Boss Roulette image audit)"})
-        if ".mp4#t=" in url:
+        if is_video_frame:
             request.add_header("Range", "bytes=0-63")
-            with urlopen(request, timeout=20) as response:
+            with open_source(request) as response:
                 if response.read(12)[4:8] != b"ftyp":
                     raise ValueError("invalid source MP4 header")
             return None
-        with urlopen(request, timeout=20) as response:
+        with open_source(request) as response:
             raw = response.read(32 * 1024 * 1024 + 1)
         if len(raw) > 32 * 1024 * 1024:
             raise ValueError("original exceeds 32 MiB audit limit")
@@ -64,7 +79,12 @@ def main():
     fingerprints, urls, errors = {}, set(), []
     for boss in bosses:
         if boss.get("imageSource"):
-            urls.add(boss["imageSource"])
+            url = boss["imageSource"]
+            base, fragment = urldefrag(url)
+            is_video_frame = fragment.startswith("t=") and (
+                base == boss.get("originalMedia") or base.lower().endswith(".mp4")
+            )
+            urls.add((url, is_video_frame))
         if not boss.get("image"):
             if boss["imageVerified"]:
                 errors.append(boss["id"] + ": missing verified image")

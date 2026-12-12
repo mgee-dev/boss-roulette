@@ -1,6 +1,6 @@
 # Release validation
 
-The release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 271 reviewed local boss images. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 285 reviewed local boss images. The other 327 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -21,12 +21,12 @@ The release was exercised with Chromium against a local HTTP server and a nested
 | Local file format, pixel-duplicate and schema audits | Passed on the release files |
 | Original image URLs | All recorded image originals fetched and validated during the release audit |
 
-Artwork review compared named sources and individual images. Final checks replaced the Mantis Lords illustration with the named character asset and withheld the Black Rabbit Brotherhood image because their exact encounter match was uncertain. The technical validator checks image integrity separately.
+The 14 additions were checked against named publisher galleries, downloadable promotional art, or identifiable frames in official trailers. They cover seven games. The two Cuphead frames show Wally Warbles in his birdhouse and the armored horse in the King’s Leap Knight fight. The Lies of P image shows the Eldest beside the coffin in the Malum District. The later Brotherhood encounter still awaits a match. Each new entry links to its source in the [artwork credits](ATTRIBUTION.md).
 
-The Pages-compatible layout was tested locally. Actual GitHub publication, Safari and Firefox remain untested. Source hosts can change after the audit. Runtime rendering uses the packaged files.
+All 285 local images decoded successfully, with no identical pixel assets. All recorded source URLs passed the online check. The video check reads the original MP4 header. Visual identification of a trailer frame is a separate manual step. Earlier entries retain their documented attribution and rights notes. The [coverage report](COVERAGE.md) lists the remaining 327 encounters. Safari and Firefox were outside this Chromium test run.
 
 ## Balanced Chance Mode
 
-Four batches of 100,000 single-slot draws exercised the production generator. On the 194-boss roster, standard-mode boss frequencies ranged from 0.465% to 0.569% (expected 0.515%). Balanced-mode game frequencies ranged from 6.066% to 6.393% (expected 6.25%). Individual balanced boss frequencies were within 2.76 standard deviations of their game-specific targets. In a selective reroll restricted to Cuphead and Minecraft, the two games appeared 49.969% and 50.031% of the time. Re-run with `node scripts/check-probabilities.js`.
+Four batches of 100,000 single-slot draws exercised the production generator on the 612-boss roster. Standard boss frequencies ranged from 0.121% to 0.205% (expected 0.163%). Balanced game frequencies ranged from 6.135% to 6.410% (expected 6.25%). Individual balanced boss frequencies were within 3.39 standard deviations of their game-specific targets. In a selective reroll restricted to Cuphead and Minecraft, the two frequencies were 49.919% and 50.081%. Re-run with `node scripts/check-probabilities.js`.
 
 The browser suite enables the mode, reloads the saved lineup, and exercises generation, selective rerolls, completion tracking, filters and no-repeat. The generator suite also checks fresh-boss priority and pinned positions when replacement choices are limited.

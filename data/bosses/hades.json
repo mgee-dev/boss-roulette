@@ -89,11 +89,14 @@
     "gameId": "hades",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/asterius.webp",
+    "imageSource": "https://images.ctfassets.net/5owu3y35gz1g/6POstYvRwT6b978VgOEOkZ/b5e4f307763c9c021dd7dc5326c6450f/Wallpaper_3.png?w=1920&q=80",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "Supergiant Games · Heroes artwork, detail of Asterius",
+    "creditPage": "https://www.supergiantgames.com/games/hades/",
+    "rights": "Official downloadable promotional illustration, cropped to the horned, axe-wielding Asterius. © Supergiant Games.",
+    "imageMode": "art"
   },
   {
     "id": "hades-charon",

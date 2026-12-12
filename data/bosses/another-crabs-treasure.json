@@ -20,11 +20,14 @@
     "gameId": "another-crabs-treasure",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/another-crabs-treasure/magista-tyrant-of-slacktide.webp",
+    "imageSource": "https://drive.usercontent.google.com/download?id=16mdbByn0EBc4k8llrqlTCUZQCcfu6wON&export=download&confirm=t",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Another-Crabs-Treasure/achievements",
-    "attribution": null
+    "attribution": "Aggro Crab · Another Crab’s Treasure official press kit · Screenshot_04.png",
+    "creditPage": "https://aggrocrab.com/Press",
+    "rights": "Asset distributed by Aggro Crab in its public press kit. © Aggro Crab.",
+    "imageMode": "scene"
   },
   {
     "id": "another-crabs-treasure-heikea-intimidation-crab",
@@ -32,11 +35,15 @@
     "gameId": "another-crabs-treasure",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/another-crabs-treasure/heikea-intimidation-crab.webp",
+    "imageSource": "https://drive.usercontent.google.com/download?id=1erph_ObZh8loEtyPfe2AKplTb-D2ekSj&export=download&confirm=t#t=50",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Another-Crabs-Treasure/achievements",
-    "attribution": null
+    "attribution": "Aggro Crab · Another Crab’s Treasure official press kit · 2023 trailer, 00:50, Heikea with chopsticks",
+    "creditPage": "https://aggrocrab.com/Press",
+    "rights": "Still from Aggro Crab’s downloadable publicity trailer. © Aggro Crab.",
+    "imageMode": "scene",
+    "originalMedia": "https://drive.usercontent.google.com/download?id=1erph_ObZh8loEtyPfe2AKplTb-D2ekSj&export=download&confirm=t"
   },
   {
     "id": "another-crabs-treasure-pagurus-the-ravenous",
@@ -68,11 +75,14 @@
     "gameId": "another-crabs-treasure",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/another-crabs-treasure/roland-venture-crabitalist.webp",
+    "imageSource": "https://drive.usercontent.google.com/download?id=1GRejPW2q7A7Tcx79nR5p4mGUYXZ2YzGT&export=download&confirm=t",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Another-Crabs-Treasure/achievements",
-    "attribution": null
+    "attribution": "Aggro Crab · Another Crab’s Treasure official press kit · ROLAND.png",
+    "creditPage": "https://aggrocrab.com/Press",
+    "rights": "Asset distributed by Aggro Crab in its public press kit. © Aggro Crab.",
+    "imageMode": "art"
   },
   {
     "id": "another-crabs-treasure-petroch-the-false-moon",
