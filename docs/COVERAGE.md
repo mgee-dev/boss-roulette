@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 442 entries with reviewed local artwork and 170 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 445 entries with reviewed local artwork and 167 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -16,7 +16,7 @@
 | Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 6 | 40 |
 | Ghost of Tsushima | 24 | 24 | 0 |
-| Ghost of Yōtei | 14 | 10 | 4 |
+| Ghost of Yōtei | 14 | 13 | 1 |
 | Minecraft | 2 | 2 | 0 |
 | Hades | 8 | 8 | 0 |
 | Hades II | 8 | 8 | 0 |
@@ -109,7 +109,7 @@ Includes campaign targets, Takezo, Legends versions of the Six, and the Snow Wom
 
 **Awaiting an image**
 
-The Spider (Legends) · The Kitsune (Legends) · The Dragon (Legends) · Lord Saitō (Legends)
+The Kitsune (Legends)
 
 ## Minecraft
 
