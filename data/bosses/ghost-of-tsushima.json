@@ -20,11 +20,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/ryuzo.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-2-2.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #2 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-general-temuge",
@@ -32,11 +35,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/general-temuge.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-3-2.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #3 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-lord-shimura",
@@ -44,11 +50,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/lord-shimura.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-6-2.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #6 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-yasumasa",
@@ -56,11 +65,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/yasumasa.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-7-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #7 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-hirotsune",
@@ -68,11 +80,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/hirotsune.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-8-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #8 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-tomotsugu",
@@ -80,11 +95,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/tomotsugu.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-9-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #9 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-kiyochika",
@@ -92,11 +110,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/kiyochika.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-10-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #10 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-kanetomo",
@@ -104,11 +125,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/kanetomo.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-11-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #11 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-warlord-harunori",
@@ -116,11 +140,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/warlord-harunori.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-12-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #12 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-warlord-dogar",
@@ -128,11 +155,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/warlord-dogar.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-13-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #13 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-general-bartu",
@@ -140,11 +170,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/general-bartu.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-14-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #14 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-general-dogshin",
@@ -152,11 +185,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/general-dogshin.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-15-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #15 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-kaede",
@@ -164,11 +200,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/kaede.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-16-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #16 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-yasuhira-koga",
@@ -188,11 +227,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/tengu-demon.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-18-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #18 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-the-spirit-of-yarikawa",
@@ -200,11 +242,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/the-spirit-of-yarikawa.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-19-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #19 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-kojiro",
@@ -212,11 +257,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/kojiro.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-20-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #20 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-bettomaru",
@@ -224,11 +272,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/bettomaru.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-21-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #21 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-lady-masako",
@@ -236,11 +287,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/lady-masako.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-23-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #23 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-altan",
@@ -248,11 +302,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/altan.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-24-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #24 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-sanetoki",
@@ -260,11 +317,14 @@
     "gameId": "ghost-of-tsushima",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-tsushima/sanetoki.webp",
+    "imageSource": "https://www.powerpyx.com/wp-content/uploads/ghost-of-tsushima-duel-location-25-3.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
-    "attribution": null
+    "attribution": "PowerPyx · In-game capture from duel guide, duel #25 · Game by Sucker Punch Productions",
+    "creditPage": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "rights": "Reduced screenshot for limited noncommercial encounter identification. Capture credit and watermark retained. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "ghost-of-tsushima-the-eagle",

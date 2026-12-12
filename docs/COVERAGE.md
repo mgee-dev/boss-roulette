@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 248 entries with reviewed local artwork and 364 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 268 entries with reviewed local artwork and 344 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -15,7 +15,7 @@
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 1 | 45 |
-| Ghost of Tsushima | 24 | 1 | 23 |
+| Ghost of Tsushima | 24 | 21 | 3 |
 | Ghost of Yōtei | 14 | 1 | 13 |
 | Minecraft | 2 | 2 | 0 |
 | Hades | 8 | 4 | 4 |
@@ -109,7 +109,7 @@ Includes named campaign duels and two Iki Island encounters. The Hidden Cove Tou
 
 **Awaiting an image**
 
-Ryuzo · General Temuge · Lord Shimura · Yasumasa · Hirotsune · Tomotsugu · Kiyochika · Kanetomo · Warlord Harunori · Warlord Dogar · General Bartu · General Dogshin · Kaede · Yasuhira Koga · Tengu Demon · The Spirit of Yarikawa · Kojiro · Bettomaru · Lady Masako · Altan · Sanetoki · The Eagle · Black Hand Riku
+Yasuhira Koga · The Eagle · Black Hand Riku
 
 ## Ghost of Yōtei
 
