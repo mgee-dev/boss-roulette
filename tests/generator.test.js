@@ -38,3 +38,21 @@ test('Filters compose and quarantine broken or unverified artwork',()=>{
   const rows=[{...base,id:'1'},{...base,id:'2',dlc:true},{...base,id:'3',category:'miniboss'},{...base,id:'4',gameId:'b'},{...base,id:'5',imageVerified:false},{...base,id:'6'}];
   assert.deepEqual(eligible(rows,{excluded:['b'],dlc:false,mini:false,main:true},new Set(['6'])).map(b=>b.id),['1']);
 });
+
+test('Balanced draws preserve positions, remain distinct and consume fresh bosses first',()=>{
+  const gameOf=id=>id===pool[0]?'small':'large';
+  for(let size=1;size<=5;size++){
+    const lineup=pool.slice(0,size),options=pool.slice(0,size+1);
+    for(let mask=1;mask<2**size;mask++){
+      const slots=lineup.map((_,i)=>i).filter(i=>mask & (1<<i));
+      for(let h=0;h<=options.length;h++){
+        const history=options.slice(0,h);
+        const next=draw({pool:options,lineup,slots,history,noRepeat:true,balanced:true,gameOf});
+        assert.equal(new Set(next.lineup).size,size);
+        lineup.forEach((id,i)=>assert.equal(next.lineup[i]!==id,slots.includes(i)));
+        const fresh=options.filter(id=>!history.includes(id) && (!lineup.includes(id) || (slots.length>1 && slots.includes(lineup.indexOf(id)))));
+        assert.equal(slots.filter(i=>!history.includes(next.lineup[i])).length,Math.min(slots.length,fresh.length));
+      }
+    }
+  }
+});

@@ -6,14 +6,14 @@ import {hydrate,icon} from './icons.js';
 const $=id=>document.getElementById(id);
 const key='boss-roulette-v1:'+location.pathname.replace(/index\.html$/,'');
 const selected=new Set(), failed=new Set();
-const defaults={count:3,excluded:[],dlc:true,mini:true,main:false,noRepeat:false,lineup:[],history:[]};
+const defaults={count:3,excluded:[],dlc:true,mini:true,main:false,balanced:false,noRepeat:false,lineup:[],history:[]};
 let db, names, state, tracker, busy=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,title)=>/^https?:\/\//.test(url||'')?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a>':'';
 function restore(){
   let saved;try{saved=JSON.parse(localStorage.getItem(key))||{};}catch{saved={};}
   const next={...defaults};
-  for(const field of ['dlc','mini','main','noRepeat'])if(typeof saved[field]==='boolean')next[field]=saved[field];
+  for(const field of ['dlc','mini','main','balanced','noRepeat'])if(typeof saved[field]==='boolean')next[field]=saved[field];
   if(Number.isInteger(saved.count)&&saved.count>=1&&saved.count<=5)next.count=saved.count;
   for(const field of ['excluded','lineup','history']){
     if(Array.isArray(saved[field]))next[field]=[...new Set(saved[field].filter(id=>field==='excluded'?names.has(id):db.byId.get(id)?.imageVerified))];
@@ -79,7 +79,7 @@ async function roll(slots=null){
   const locked=['countButtons','filterPanel','cards','reset','noRepeat'];
   for(const id of locked)$(id).inert=true;
   try{
-    const next=draw({pool:pool(),count:state.count,lineup:state.lineup,slots,history:state.history,noRepeat:state.noRepeat});
+    const next=draw({pool:pool(),count:state.count,lineup:state.lineup,slots,history:state.history,noRepeat:state.noRepeat,balanced:state.balanced,gameOf:id=>db.byId.get(id).gameId});
     await Promise.all(next.lineup.filter((id,i)=>state.lineup[i]!==id).map(preload));
     state.instances=next.lineup.map((_,i)=>slots && !slots.includes(i)?state.instances[i]:crypto.randomUUID());
     state.lineup=next.lineup;state.history=next.history;save();render(true);
@@ -133,7 +133,7 @@ function setup(){
     const button=document.createElement('button');button.textContent=i;button.setAttribute('aria-label',i+' '+(i===1?'boss':'bosses'));button.setAttribute('aria-pressed',String(i===state.count));
     button.onclick=()=>{state.count=i;for(const el of $('countButtons').children)el.setAttribute('aria-pressed',String(el===button));save();};$('countButtons').append(button);
   }
-  for(const [prop,id] of [['noRepeat','noRepeat'],['dlc','includeDlc'],['mini','includeMini'],['main','mainOnly']]){
+  for(const [prop,id] of [['balanced','balanced'],['noRepeat','noRepeat'],['dlc','includeDlc'],['mini','includeMini'],['main','mainOnly']]){
     $(id).checked=state[prop];$(id).onchange=()=>{state[prop]=$(id).checked;stats();save();notice();};
   }
   $('filters').onclick=()=>filterPanel($('filterPanel').hidden);$('closeFilters').onclick=()=>filterPanel(false);$('searchGames').oninput=listGames;
@@ -148,7 +148,7 @@ $('help').onclick=()=>modal('How to use','<ol><li>Choose one to five bosses. Ope
 try{
   db=await loadDatabase();names=new Map(db.games.map(g=>[g.id,g.name]));state=restore();
   if(!state.lineup.length&&pool().length){
-    state.lineup=draw({pool:pool(),count:state.count,history:state.history,noRepeat:state.noRepeat}).lineup;
+    state.lineup=draw({pool:pool(),count:state.count,history:state.history,noRepeat:state.noRepeat,balanced:state.balanced,gameOf:id=>db.byId.get(id).gameId}).lineup;
     state.instances=state.lineup.map(()=>crypto.randomUUID());
     state.history=[...new Set([...state.history,...state.lineup])];save();
   }

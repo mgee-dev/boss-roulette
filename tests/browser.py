@@ -41,6 +41,14 @@ def run():
             page.locator(button).click()
             page.wait_for_function("document.querySelector('#cards').getAttribute('aria-busy') === 'false'")
 
+        mode = page.locator("#balanced")
+        expect(mode).not_to_be_checked()
+        initial = ids()
+        mode.check()
+        assert ids() == initial
+        page.reload()
+        expect(mode).to_be_checked()
+        assert ids() == initial
         for n in range(1, 6):
             page.locator("#countButtons button").nth(n-1).click()
             roll("#generate")

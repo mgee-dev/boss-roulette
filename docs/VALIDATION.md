@@ -24,3 +24,9 @@ The release was exercised with Chromium against a local HTTP server and a nested
 Artwork review compared named sources and individual images. Final checks replaced the Mantis Lords illustration with the named character asset and withheld the Judicator Argo and Black Rabbit Brotherhood images because their exact encounter match was uncertain. The technical validator checks image integrity separately.
 
 The Pages-compatible layout was tested locally. Actual GitHub publication, Safari and Firefox remain untested. Source hosts can change after the audit. Runtime rendering uses the packaged files.
+
+## Balanced Game Mode
+
+Four batches of 100,000 single-slot draws exercised the production generator. On the 194-boss roster, standard-mode boss frequencies ranged from 0.465% to 0.569% (expected 0.515%). Balanced-mode game frequencies ranged from 6.066% to 6.393% (expected 6.25%). Individual balanced boss frequencies were within 2.76 standard deviations of their game-specific targets. In a selective reroll restricted to Cuphead and Minecraft, the two games appeared 49.969% and 50.031% of the time. Re-run with `node scripts/check-probabilities.js`.
+
+The browser suite enables the mode, reloads the saved lineup, and exercises generation, selective rerolls, completion tracking, filters and no-repeat. The generator suite also checks fresh-boss priority and pinned positions when replacement choices are limited.
