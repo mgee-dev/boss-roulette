@@ -109,3 +109,9 @@ Some source images show a particular form or part of a grouped encounter. Violet
 All 44 original source images fetched and decoded at 2048 pixels wide. Schema and image validation passed with 418 distinct decoded images, 194 pending entries across the other games, and zero errors. Wukong now has pictures for all 96 indexed encounters. This image count does not establish exhaustive roster coverage. The existing challenge-mode and encounter completeness notes remain in the coverage report.
 
 A Chromium generator check loaded all 96 Wukong images through twenty five-card no-repeat draws with verified-artwork filtering enabled. Every card image decoded successfully, no placeholder appeared, the pool exhausted correctly, and the 390-pixel mobile layout had no horizontal overflow.
+
+## Dr Kahl Robot correction
+
+The previously assigned press screenshot was incorrect. It depicted a casino miniboss encounter, and the earlier claim that this file showed Dr Kahl's Robot has been withdrawn. The replacement is GamingBolt's 1280-pixel-wide screenshot explicitly labeled "Cuphead – Dr. Kahl’s Robot". It shows the large gray robot, damaged chest, head cannon and skull bomb in the junkyard while Cuphead flies his plane. These features were cross-checked with TrueAchievements' dedicated "Dr. Kahl's Robot - Junkyard Jive!" guide. The replacement is saved under a new filename and displayed with contain sizing so the robot remains visible. Source attribution and unconfirmed reuse permission are recorded in the entry.
+
+The schema and image validators passed with 418 distinct images and zero errors. A Chromium check confirmed that a restored Dr Kahl Robot card and its detail view both load the corrected junkyard image.
