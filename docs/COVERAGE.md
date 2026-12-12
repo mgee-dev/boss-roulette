@@ -1,11 +1,11 @@
 # Database coverage
 
-16 games, 612 encounter entries, 354 entries with reviewed local artwork and 258 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 374 entries with reviewed local artwork and 238 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
 | Cuphead | 40 | 22 | 18 |
-| Black Myth: Wukong | 96 | 32 | 64 |
+| Black Myth: Wukong | 96 | 52 | 44 |
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
 | Lies of P | 32 | 14 | 18 |
@@ -35,7 +35,7 @@ The chapter guide covers named Kings, Chiefs and secret encounters. Repeated mee
 
 **Awaiting an image**
 
-Erlang, the Sacred Divinity · Wandering Wight · Second Rat Prince & King of Flowing Sands · Man-in-Stone · Tiger Vanguard (Kingdom of Sahali) · Apramana Bat · Chen Loong · Non-White · Lang-Li-Guhh-Lang · Non-Able · Green-Capped Martialist · Old Ginseng Guai · Captain Kalpa-Wave · Monk from the Sea · Non-Pure · Non-Void · Yellowbrow · Second Sister · Elder Amourworm · Centipede Guai · Buddha’s Right Hand · Yellow Loong · Baw-Li-Guhh-Baw · Zhu Bajie · Violet Spider · Commander Beetle · Fungiwoman · The Scorpionlord · Daoist Mi · Duskveil · Hundred-Eyed Daoist Master · Pale-Axe Stalwart · Brown-Iron Cart · Father of Stones · Gray-Bronze Cart · Quick as Fire, Fast as Wind · Flint Chief · Cloudy Mist, Misty Cloud · Keeper of Flaming Mountains & Yin-Yang Fish · Crimson-Silver Cart · Nine-Capped Lingzhi Guai · Flint Vanguard · Mother of Flamlings · Rusty-Gold Cart · Top Takes Bottom, Bottom Takes Top · Bishui Golden-Eyed Beast · Baw-Lang-lang · Red Boy · Yaksha King · Supreme Inspector · Jiao-Loong of Waves · Poison Chief · Water-Wood Beast · Son of Stones · Lang-Baw-Baw · Giant Shigandang · Gold Armored Rhino · Cloudtreading Deer · Feng-Tail General · Emerald-Armed Mantis · Stone Monkey · The Great Sage’s Broken Shell · The Four Heavenly Kings · Erlang Shen
+Erlang, the Sacred Divinity · Wandering Wight · Second Rat Prince & King of Flowing Sands · Man-in-Stone · Tiger Vanguard (Kingdom of Sahali) · Apramana Bat · Chen Loong · Non-Able · Zhu Bajie · Violet Spider · Daoist Mi · Pale-Axe Stalwart · Brown-Iron Cart · Father of Stones · Gray-Bronze Cart · Quick as Fire, Fast as Wind · Flint Chief · Cloudy Mist, Misty Cloud · Keeper of Flaming Mountains & Yin-Yang Fish · Crimson-Silver Cart · Nine-Capped Lingzhi Guai · Flint Vanguard · Mother of Flamlings · Rusty-Gold Cart · Top Takes Bottom, Bottom Takes Top · Bishui Golden-Eyed Beast · Baw-Lang-lang · Red Boy · Yaksha King · Supreme Inspector · Jiao-Loong of Waves · Poison Chief · Water-Wood Beast · Son of Stones · Lang-Baw-Baw · Giant Shigandang · Gold Armored Rhino · Cloudtreading Deer · Feng-Tail General · Emerald-Armed Mantis · Stone Monkey · The Great Sage’s Broken Shell · The Four Heavenly Kings · Erlang Shen
 
 ## Dark Souls III
 
