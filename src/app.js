@@ -29,8 +29,8 @@ function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{/* St
 const pool=()=>eligible(db.bosses,state).map(b=>b.id);
 function stats(){
   const verified=db.bosses.filter(b=>b.imageVerified&&b.image).length;
-  const result={Games:db.games.length,Verified:verified,Eligible:pool().length,'Awaiting image':db.bosses.length-verified};
-  $('gameTotal').textContent=result.Games;$('verifiedTotal').textContent=verified;$('eligibleTotal').textContent=result.Eligible;
+  const result={Games:db.games.length,'Verified images':verified,Eligible:pool().length,'Awaiting image':db.bosses.length-verified};
+  $('gameTotal').textContent=result.Games;$('bossTotal').textContent=db.bosses.length;$('eligibleTotal').textContent=result.Eligible;
   $('pending').textContent=result['Awaiting image']+' awaiting image verification';return result;
 }
 function buttons(){
