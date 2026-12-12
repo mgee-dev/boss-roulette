@@ -115,3 +115,13 @@ A Chromium generator check loaded all 96 Wukong images through twenty five-card 
 The previously assigned press screenshot was incorrect. It depicted a casino miniboss encounter, and the earlier claim that this file showed Dr Kahl's Robot has been withdrawn. The replacement is GamingBolt's 1280-pixel-wide screenshot explicitly labeled "Cuphead – Dr. Kahl’s Robot". It shows the large gray robot, damaged chest, head cannon and skull bomb in the junkyard while Cuphead flies his plane. These features were cross-checked with TrueAchievements' dedicated "Dr. Kahl's Robot - Junkyard Jive!" guide. The replacement is saved under a new filename and displayed with contain sizing so the robot remains visible. Source attribution and unconfirmed reuse permission are recorded in the entry.
 
 The schema and image validators passed with 418 distinct images and zero errors. A Chromium check confirmed that a restored Dr Kahl Robot card and its detail view both load the corrected junkyard image.
+
+## Remaining Cuphead artwork
+
+The remaining eighteen Cuphead images were individually reviewed against GamingBolt's named sections in Ranking All 40 Cuphead Bosses. They cover Ribby and Croaks, Grim Matchstick, Rumor Honeybottoms, The Devil, the eight remaining casino miniboss entries, The Howling Aces, Angel and Demon, and the four remaining King's Leap chess encounters. Both Ribby and Croaks, all three Tipsy Troop members, Angel and Demon, and the Pawn group are visible in their respective images. Chips Bettigan is correctly identified as the casino-chip stack. Dr Kahl's Robot retains the separately corrected junkyard screenshot.
+
+The Bishop source image has the misleading filename The-Knight.jpg. Its article heading identifies the Bishop and the image was visually checked to show the floating pink mitre-shaped head in the candle-filled altar arena. It is distinct from the armored horse Knight. Each entry records an individual visual identification note and its named source. Reuse permission remains unconfirmed and is documented per entry.
+
+All eighteen original URLs fetched and decoded successfully. Source widths range from 686 to 1600 pixels. Mr Chimes uses the 686-pixel source at native size. The local screenshots preserve their full frame through contain display. The schema and image validators passed with 436 distinct images, 176 pending entries elsewhere and zero errors. All 40 indexed Cuphead encounters now have local pictures.
+
+A Chromium generator check loaded all 40 Cuphead images across eight five-card no-repeat draws with verified-artwork filtering enabled. Every card image decoded, no placeholder appeared, every encounter appeared once, and the 390-pixel mobile layout had no horizontal overflow.

@@ -1,10 +1,10 @@
 # Database coverage
 
-16 games, 612 encounter entries, 418 entries with reviewed local artwork and 194 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 436 entries with reviewed local artwork and 176 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
-| Cuphead | 40 | 22 | 18 |
+| Cuphead | 40 | 40 | 0 |
 | Black Myth: Wukong | 96 | 96 | 0 |
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
@@ -25,9 +25,7 @@
 
 Base island contracts, the casino minibosses, and The Delicious Last Course are represented. Boss phases share an encounter entry. Run-and-gun level enemies are excluded. [Roster source](https://www.trueachievements.com/game/Cuphead/walkthrough/1)
 
-**Awaiting an image**
-
-Ribby and Croaks · Grim Matchstick · Rumor Honeybottoms · The Devil · The Tipsy Troop · Chips Bettigan · Mr. Wheezy · Pip and Dot · Hopus Pocus · Phear Lap · Mangosteen · Mr. Chimes · The Howling Aces · Angel and Demon · The Pawns · The Bishop · The Rook · The Queen
+All indexed encounters have local, reviewed images.
 
 ## Black Myth: Wukong
 
