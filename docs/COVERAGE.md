@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 313 entries with reviewed local artwork and 299 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 324 entries with reviewed local artwork and 288 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -8,7 +8,7 @@
 | Black Myth: Wukong | 96 | 2 | 94 |
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
-| Lies of P | 32 | 3 | 29 |
+| Lies of P | 32 | 14 | 18 |
 | Another Crab’s Treasure | 20 | 20 | 0 |
 | Deltarune | 25 | 22 | 3 |
 | Undertale | 29 | 29 | 0 |
@@ -59,7 +59,7 @@ Base story, optional stalkers and an initial Overture roster are included. Addit
 
 **Awaiting an image**
 
-Parade Master · Mad Donkey · Survivor · Puppet of the Future · King’s Flame, Fuoco · The Atoned · Fallen Archbishop Andreus · The White Lady · Mad Clown Puppet · Champion Victor · Owl Doctor · Green Monster of the Swamp · Robber Weasel · Walker of Illusions · Corrupted Parade Master · Black Rabbit Brotherhood · Door Guardian · Black Cat · Laxasia the Complete · Red Fox · Simon Manus, Arm of God · Nameless Puppet · Tyrannical Predator · Markiona, Puppeteer of Death · Anguished Guardian of the Ruins · Veronique, Leader of the Sweepers · Two-faced Overseer · Lumacchio, Leader of the Bastards · Arlecchino, the Blood Artist
+Mad Donkey · Survivor · Puppet of the Future · The Atoned · The White Lady · Owl Doctor · Robber Weasel · Walker of Illusions · Door Guardian · Black Cat · Red Fox · Simon Manus, Arm of God · Nameless Puppet · Tyrannical Predator · Veronique, Leader of the Sweepers · Two-faced Overseer · Lumacchio, Leader of the Bastards · Arlecchino, the Blood Artist
 
 ## Another Crab’s Treasure
 

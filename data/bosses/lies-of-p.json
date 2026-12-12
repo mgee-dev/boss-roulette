@@ -5,11 +5,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/parade-master.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/c7203addcfc32f3494c4be9b1b10d89544ed2fea.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Parade Master achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-mad-donkey",
@@ -68,11 +72,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/kings-flame-fuoco.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/c8b924da784b045180d28e076dd2627ecd7af79f.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official King's Flame achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-the-atoned",
@@ -92,11 +100,17 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/fallen-archbishop-andreus.webp",
+    "imageSource": "https://video.akamai.steamstatic.com/store_trailers/1627720/576311/fb48d6e815e973bd3293063a2864df052d79e379/1750713646/dash_thumbnails/thumbnails-00001.avif",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official release date trailer, 51.3 seconds",
+    "creditPage": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "originalMedia": "https://video.akamai.steamstatic.com/store_trailers/1627720/576311/fb48d6e815e973bd3293063a2864df052d79e379/1750713646/dash_h264.mpd?t=1686296858",
+    "sourceFrameTime": 51.3,
+    "rights": "Single official publisher trailer frame used for reduced noncommercial encounter identification. © NEOWIZ.",
+    "imageMode": "square",
+    "verificationNotes": "Compared with the named boss guide and encounter design. Andreus appears as the cathedral beast with the bishop appendage."
   },
   {
     "id": "lies-of-p-eldest-of-the-black-rabbit-brotherhood",
@@ -131,11 +145,17 @@
     "gameId": "lies-of-p",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/mad-clown-puppet.webp",
+    "imageSource": "https://video.akamai.steamstatic.com/store_trailers/1627720/614248/96ca087e33bf893a8d3fc43bf15a46b9582bb855/1750713669/dash_thumbnails/thumbnails-00001.avif",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official launch trailer, 45.3 seconds",
+    "creditPage": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "originalMedia": "https://video.akamai.steamstatic.com/store_trailers/1627720/614248/96ca087e33bf893a8d3fc43bf15a46b9582bb855/1750713669/dash_h264.mpd?t=1696396711",
+    "sourceFrameTime": 45.3,
+    "rights": "Single official publisher trailer frame used for reduced noncommercial encounter identification. © NEOWIZ.",
+    "imageMode": "square",
+    "verificationNotes": "Compared with the named boss guide and encounter design. The round clown puppet appears on the burning Rosa Isabelle Street. The image is cropped around the complete boss."
   },
   {
     "id": "lies-of-p-king-of-puppets",
@@ -158,11 +178,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/champion-victor.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/1579aec5ced2de6f8b8c0d9988d8bd325679b048.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official The Champion of Evolution achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-owl-doctor",
@@ -182,11 +206,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/green-monster-of-the-swamp.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/b05953f12c089c9569e437280e13f8e7152c5966.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Puppet-Devouring Green Monster achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-robber-weasel",
@@ -218,11 +246,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/corrupted-parade-master.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/ac19424293594469fec500f552dddd4c8bb7c906.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Corrupted Parade Master achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-black-rabbit-brotherhood",
@@ -230,11 +262,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/black-rabbit-brotherhood.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/3f74ddfe528b69b6df10c76cfeed7687b030c243.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Revenge of Black achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. This is the Revenge of Black group portrait for the Brotherhood rematch."
   },
   {
     "id": "lies-of-p-door-guardian",
@@ -266,11 +302,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/laxasia-the-complete.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/51a293e81f837a55358e622892f3a7e5008068fd.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official The Complete One achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-red-fox",
@@ -326,11 +366,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/markiona-puppeteer-of-death.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/c8468c0178f471a9db757c54c97f9960ab192b88.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Lies-of-P/dlc/Overture",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Puppeteer of Death achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-anguished-guardian-of-the-ruins",
@@ -338,11 +382,15 @@
     "gameId": "lies-of-p",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/lies-of-p/anguished-guardian-of-the-ruins.webp",
+    "imageSource": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1627720/2b2ee507888c6e62719b2e4f5339ba2a2216ff9f.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://www.trueachievements.com/game/Lies-of-P/dlc/Overture",
-    "attribution": null
+    "attribution": "NEOWIZ / ROUND8 Studio · Official Anguished Guardian achievement portrait",
+    "creditPage": "https://steamcommunity.com/stats/1627720/achievements/?l=english",
+    "rights": "Official game achievement artwork supplied through Steam. Reduced noncommercial boss identification. Underlying artwork remains copyrighted by NEOWIZ. No independent commercial artwork licence is provided.",
+    "imageMode": "square",
+    "verificationNotes": "The official achievement title, kill description and 240 × 240 portrait were individually checked against this boss. "
   },
   {
     "id": "lies-of-p-veronique-leader-of-the-sweepers",

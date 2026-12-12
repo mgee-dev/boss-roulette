@@ -1,6 +1,6 @@
 # Release validation
 
-On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 313 reviewed local boss images. The other 299 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 324 reviewed local boss images. The other 288 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -64,3 +64,14 @@ Sixteen pictures were added on December 12, 2026. All 20 current encounter entri
 The 15 achievement images are 256 × 256 pixels. They are saved as lossless WebP at their native dimensions and displayed with their complete composition. They preserve the original illustrated artwork. All sources, achievement titles and copyright notes are recorded in the database and the [artwork credits](ATTRIBUTION.md).
 
 The browser loaded all 20 pictures across four five-card draws with no-repeat enabled and the verified-only filter checked. The eligible count remained 20 with that filter. The mobile layout passed the width check at 390 pixels. Schema, local decoding and duplicate-pixel validation passed.
+
+
+## Lies of P artwork review
+
+Eleven images were added on December 12, 2026, bringing Lies of P to 14 reviewed pictures across 32 roster entries. Nine additions are official Steam achievement portraits at their native 240 × 240 resolution. Each portrait, title and kill description was checked against its encounter. These cover Parade Master, King’s Flame Fuoco, Champion Victor, the Green Monster, Corrupted Parade Master, the Brotherhood rematch, Laxasia, Markiona and the Anguished Guardian. Images are locally stored as lossless WebP with the original composition.
+
+Andreus uses a frame at 51.3 seconds from the official release date trailer. Mad Clown Puppet uses a frame at 45.3 seconds from the official launch trailer, cropped around the boss on burning Rosa Isabelle Street. Both were compared with named encounter references. Trailer manifests and timestamps are recorded alongside the original contact-sheet URLs.
+
+Eighteen entries still await suitable verified pictures. The remaining achievement imagery includes weapons, sculptures, a different named Simon Manus phase, and a paired leader portrait whose individual mapping needs confirmation. Public wiki requests failed with HTTP 402, 403 or 502, and the publisher’s press archive returned HTTP 403. The [coverage report](COVERAGE.md) lists the pending encounters.
+
+All 14 local images loaded through the browser’s verified-only pool. The default Lies of P pool contained 32 bosses and the verified-only pool contained 14. Three five-card draws covered all 14 verified entries while exercising no-repeat exhaustion. A 390-pixel viewport passed the page-width check. Database schema, image decoding and duplicate-pixel validation passed. All 14 recorded original artwork source URLs fetched and decoded successfully.
