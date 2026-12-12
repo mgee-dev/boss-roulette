@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 292 entries with reviewed local artwork and 320 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 297 entries with reviewed local artwork and 315 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -19,7 +19,7 @@
 | Ghost of Yōtei | 14 | 8 | 6 |
 | Minecraft | 2 | 2 | 0 |
 | Hades | 8 | 5 | 3 |
-| Hades II | 8 | 2 | 6 |
+| Hades II | 8 | 7 | 1 |
 
 ## Cuphead
 
@@ -137,4 +137,4 @@ All eight regional guardians across the Underworld and surface routes are repres
 
 **Awaiting an image**
 
-Scylla and the Sirens · Infernal Cerberus · Polyphemus · Eris · Chronos · Typhon
+Infernal Cerberus

@@ -21,11 +21,17 @@
     "gameId": "hades-2",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades-2/scylla-and-the-sirens.webp",
+    "imageSource": "https://video.akamai.steamstatic.com/store_trailers/1145350/695850/0b4a736847005fc3bf0110bb100cf8eb01fa20d1/1750627504/dash_thumbnails/thumbnails-00001.avif",
+    "imageVerified": true,
     "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "attribution": "Supergiant Games · Official Hades II Early Access Showcase at 75.3 seconds · cropped to the encounter",
+    "creditPage": "https://store.steampowered.com/app/1145350/Hades_II/",
+    "originalMedia": "https://video.akamai.steamstatic.com/store_trailers/1145350/695850/0b4a736847005fc3bf0110bb100cf8eb01fa20d1/1750627504/dash_h264.mpd?t=1715021703",
+    "sourceFrameTime": 75.3,
+    "rights": "Single publisher trailer frame for limited noncommercial encounter identification. © Supergiant Games.",
+    "imageMode": "square",
+    "verificationNotes": "Named Sirens encounter with Scylla, stage, drummer and guitarist visible."
   },
   {
     "id": "hades-2-infernal-cerberus",
@@ -45,11 +51,15 @@
     "gameId": "hades-2",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
-    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "image": "assets/bosses/hades-2/polyphemus.webp",
+    "imageSource": "https://img-hades-2.game-vault.net/8/83/CodexPortrait_Polyphemus.png",
+    "imageVerified": true,
+    "sourceUrl": "https://hades-2.game-vault.net/wiki/Polyphemus",
+    "attribution": "Supergiant Games · Hades II named codex artwork, hosted by the Game Vault community",
+    "creditPage": "https://hades-2.game-vault.net/wiki/File:CodexPortrait_Polyphemus.png",
+    "rights": "Reduced game artwork for limited noncommercial character identification. Underlying artwork remains copyrighted by Supergiant Games. No independent commercial artwork licence is provided.",
+    "imageMode": "art",
+    "verificationNotes": "Checked the named codex file, its file usage and the corresponding guardian page. "
   },
   {
     "id": "hades-2-eris",
@@ -57,11 +67,15 @@
     "gameId": "hades-2",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
-    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "image": "assets/bosses/hades-2/eris.webp",
+    "imageSource": "https://img-hades-2.game-vault.net/4/49/CodexPortrait_Eris.png",
+    "imageVerified": true,
+    "sourceUrl": "https://hades-2.game-vault.net/wiki/Eris",
+    "attribution": "Supergiant Games · Hades II named codex artwork, hosted by the Game Vault community",
+    "creditPage": "https://hades-2.game-vault.net/wiki/File:CodexPortrait_Eris.png",
+    "rights": "Reduced game artwork for limited noncommercial character identification. Underlying artwork remains copyrighted by Supergiant Games. No independent commercial artwork licence is provided.",
+    "imageMode": "art",
+    "verificationNotes": "Checked the named codex file, its file usage and the Eris guardian page. The portrait shows the winged goddess carrying the Adamant Rail."
   },
   {
     "id": "hades-2-prometheus",
@@ -84,11 +98,15 @@
     "gameId": "hades-2",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
-    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "image": "assets/bosses/hades-2/chronos.webp",
+    "imageSource": "https://img-hades-2.game-vault.net/e/e7/CodexPortrait_Chronos.png",
+    "imageVerified": true,
+    "sourceUrl": "https://hades-2.game-vault.net/wiki/Chronos",
+    "attribution": "Supergiant Games · Hades II named codex artwork, hosted by the Game Vault community",
+    "creditPage": "https://hades-2.game-vault.net/wiki/File:CodexPortrait_Chronos.png",
+    "rights": "Reduced game artwork for limited noncommercial character identification. Underlying artwork remains copyrighted by Supergiant Games. No independent commercial artwork licence is provided.",
+    "imageMode": "art",
+    "verificationNotes": "Checked the named codex file, its file usage and the corresponding guardian page. "
   },
   {
     "id": "hades-2-typhon",
@@ -96,10 +114,14 @@
     "gameId": "hades-2",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
-    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
-    "attribution": null
+    "image": "assets/bosses/hades-2/typhon.webp",
+    "imageSource": "https://img-hades-2.game-vault.net/a/af/CodexPortrait_TyphonHead.png",
+    "imageVerified": true,
+    "sourceUrl": "https://hades-2.game-vault.net/wiki/Typhon",
+    "attribution": "Supergiant Games · Hades II named codex artwork, hosted by the Game Vault community",
+    "creditPage": "https://hades-2.game-vault.net/wiki/File:CodexPortrait_TyphonHead.png",
+    "rights": "Reduced game artwork for limited noncommercial character identification. Underlying artwork remains copyrighted by Supergiant Games. No independent commercial artwork licence is provided.",
+    "imageMode": "art",
+    "verificationNotes": "Checked the named codex file, its file usage and the corresponding guardian page. The portrait shows Typhon’s head."
   }
 ]

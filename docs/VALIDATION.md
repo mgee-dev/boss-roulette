@@ -1,6 +1,6 @@
 # Release validation
 
-On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 292 reviewed local boss images. The other 320 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 297 reviewed local boss images. The other 315 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -46,3 +46,12 @@ The six new local images decoded successfully and have distinct pixels. Their or
 One additional image was confirmed from the [official Legends gallery](https://www.playstation.com/en-us/games/ghost-of-yotei/legends/). Screenshot 10 shows the giant Oni with his horned mask, skull necklace, flaming halo and oversized ōdachi in a multiplayer arena. This differs from the campaign illustration. Ghost of Yōtei now has eight reviewed images.
 
 Takezo and five Legends variants remain pending. The [Gamepressure Takezo guide](https://www.gamepressure.com/ghost-of-yotei/how-to-find-takezo-the-unrivaled/z711ab2) provides an identifiable fight screenshot, but its page explicitly states that images cannot be copied. The existing PowerPyx restriction also remains relevant. GamingBolt’s Legends coverage was checked and its screenshots duplicate the publisher images already reviewed. Search, gallery, guide and trailer alternatives did not yield confirmed reusable pictures for the remaining five Legends variants. The official trailer could not be downloaded due to HTTP 403. These six entries retain their existing unverified status and placeholders.
+
+
+## Hades II artwork review
+
+Five images were added on December 12, 2026, bringing Hades II to seven reviewed pictures across eight roster entries. The Sirens image is a cropped frame at 75.3 seconds from Supergiant’s official Early Access Showcase on Steam, showing their Oceanus stage encounter. Polyphemus, Eris, Chronos and Typhon use named game codex assets hosted by the Game Vault community. The named files, file usage and corresponding guardian pages were checked. Typhon’s image depicts his head. Sources and copyright notes appear in the [attribution report](ATTRIBUTION.md). The game assets use the catalogue’s limited noncommercial reference-use rationale. The source metadata supplies no independent commercial artwork licence.
+
+Infernal Cerberus remains unverified. The available red-dog codex portrait shows his normal form. The checked publisher press kit, screenshots and trailers did not provide a confirmed image of the transformed boss form. His card retains its placeholder.
+
+Database schema, local formats and pixel duplication checks passed. The new original source images fetched and decoded successfully.
