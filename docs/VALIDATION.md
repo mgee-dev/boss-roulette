@@ -125,3 +125,9 @@ The Bishop source image has the misleading filename The-Knight.jpg. Its article 
 All eighteen original URLs fetched and decoded successfully. Source widths range from 686 to 1600 pixels. Mr Chimes uses the 686-pixel source at native size. The local screenshots preserve their full frame through contain display. The schema and image validators passed with 436 distinct images, 176 pending entries elsewhere and zero errors. All 40 indexed Cuphead encounters now have local pictures.
 
 A Chromium generator check loaded all 40 Cuphead images across eight five-card no-repeat draws with verified-artwork filtering enabled. Every card image decoded, no placeholder appeared, every encounter appeared once, and the 390-pixel mobile layout had no horizontal overflow.
+
+## Root Pack image correction
+
+The former Root Pack asset showed a run-and-gun scene and was incorrectly assigned. Its verification claim has been withdrawn. The replacement is GamingBolt's explicitly named "The Root Pack (Botanic Panic!)" screenshot, cross-checked against TrueAchievements' dedicated Root Pack guide. It depicts Chauncey Chantenay, the carrot phase of the encounter, in the vegetable garden. The other two phases are not shown. The 1280-pixel source was saved as an optimized local WebP under a new filename and uses contain display. Attribution and unconfirmed reuse permission are recorded in the entry.
+
+Schema and image validation passed with 436 distinct images and no errors. A Chromium check confirmed that both a restored Root Pack card and its details view load the corrected carrot-phase screenshot.
