@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 467 entries with reviewed local artwork and 145 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 487 entries with reviewed local artwork and 125 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -14,7 +14,7 @@
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
-| Sekiro: Shadows Die Twice | 46 | 6 | 40 |
+| Sekiro: Shadows Die Twice | 46 | 26 | 20 |
 | Ghost of Tsushima | 24 | 24 | 0 |
 | Ghost of Yōtei | 14 | 13 | 1 |
 | Minecraft | 2 | 2 | 0 |
@@ -89,7 +89,7 @@ Includes base bosses, named minibosses and the three Inner encounters. Repeated 
 
 **Awaiting an image**
 
-General Naomori Kawarada · Shinobi Hunter Enshin of Misen · Blazing Bull · General Kuranosuke Matsumoto · Seven Achina Spears – Shikibu Toshikatsu Yamauchi · Lone Shadow Longswordsman · Ashina Elite – Jinsuke Saze · Genichiro Ashina · Armored Warrior · Long-arm Gentipede Sen’un · Folding Screen Monkeys · Snake Eyes Shirahagi · Tokujiro the Glutton · Mist Noble · O’rin of the Water · Corrupted Monk · Snake Eyes Shirafuji · Long-arm Gentipede Giraffe · Guardian Ape · Lone Shadow Vilehand · Emma, the Gentle Blade · Isshin Ashina · Great Shinobi Owl · Headless Ape · Sakura Bull of the Palace · Okami Leader Shizu · Shichimen Warrior · Lone Shadow Masanaga the Spear-Bearer · Headless · Underwater Headless · Divine Dragon · Seven Ashina Spears – Shume Masaji Oniwa · Shigekichi of the Red Guard · Ashina Elite – Ujinari Mizuo · Demon of Hatred · Owl (Father) · Isshin, the Sword Saint · Inner Genichiro · Inner Father · Inner Isshin
+Long-arm Gentipede Sen’un · Folding Screen Monkeys · Snake Eyes Shirahagi · Tokujiro the Glutton · Snake Eyes Shirafuji · Long-arm Gentipede Giraffe · Lone Shadow Vilehand · Sakura Bull of the Palace · Okami Leader Shizu · Shichimen Warrior · Lone Shadow Masanaga the Spear-Bearer · Headless · Underwater Headless · Seven Ashina Spears – Shume Masaji Oniwa · Shigekichi of the Red Guard · Ashina Elite – Ujinari Mizuo · Owl (Father) · Inner Genichiro · Inner Father · Inner Isshin
 
 ## Ghost of Tsushima
 
