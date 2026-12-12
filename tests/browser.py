@@ -18,6 +18,51 @@ class Quiet(SimpleHTTPRequestHandler):
         pass
 
 
+def check_database_navigation(page):
+    dialog = page.locator("#modal")
+    search = page.locator("#bossSearch")
+    sections = page.locator(".dbgame")
+    opener = page.locator("#navDb")
+    saved_state = page.evaluate("JSON.stringify(localStorage)")
+
+    for query in ["  Lies of P  ", ""]:
+        opener.click()
+        expect(search).to_have_value("")
+        expect(page.locator(".dbgame[open]")).to_have_count(0)
+        if query:
+            search.fill(query)
+            group = sections
+        else:
+            sections.first.locator("summary").click()
+            group = sections.filter(has=page.locator("summary", has_text="Lies of P"))
+            group.locator("summary").click()
+        expected_sections = sections.evaluate_all("groups => groups.map(g => g.open)")
+        assert sum(expected_sections) == (1 if query else 2)
+        bosses = group.locator("li button")
+        boss, neighbor = bosses.nth(-3), bosses.nth(-2)
+        boss_name, next_name = boss.inner_text(), neighbor.inner_text()
+        boss.evaluate("b => b.scrollIntoView({block:'center'})")
+        offset = dialog.evaluate("d => d.scrollTop")
+        top = boss.bounding_box()["y"]
+        assert offset > 0
+        boss.click()
+        expect(page.locator("#modalTitle")).to_have_text(boss_name)
+        expect(page.locator("#backDb")).to_be_focused()
+        page.keyboard.press("Enter")
+        expect(search).to_have_value(query)
+        expect(boss).to_be_focused()
+        assert sections.evaluate_all("groups => groups.map(g => g.open)") == expected_sections
+        assert abs(dialog.evaluate("d => d.scrollTop") - offset) <= 1
+        assert abs(boss.bounding_box()["y"] - top) <= 1
+        page.keyboard.press("Tab")
+        expect(neighbor).to_be_focused()
+        page.keyboard.press("Enter")
+        expect(page.locator("#modalTitle")).to_have_text(next_name)
+        page.keyboard.press("Escape")
+        expect(dialog).not_to_be_visible()
+    assert page.evaluate("JSON.stringify(localStorage)") == saved_state
+
+
 def run():
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         base = Path(tmp)
@@ -33,6 +78,13 @@ def run():
         cards = page.locator(".boss-card")
         expect(cards).to_have_count(3)
         expect(page.locator("#regenSelected")).to_be_disabled()
+
+        check_database_navigation(page)
+        mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        mobile.goto(page.url)
+        expect(mobile.locator(".boss-card")).to_have_count(3)
+        check_database_navigation(mobile)
+        mobile.close()
 
         def ids():
             return cards.evaluate_all("(cards)=>cards.map(c=>c.dataset.id)")

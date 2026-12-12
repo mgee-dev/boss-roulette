@@ -101,14 +101,29 @@ function modal(title,content){
   $('modalTitle').textContent=title;$('modalBody').innerHTML=content;
   if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0;
 }
-function detail(b,fromDatabase=false){
-  modal(b.name,(fromDatabase?'<button class="textbtn" id="backDb">← Boss database</button>':'')+
+function detail(b,returnToDatabase){
+  modal(b.name,(returnToDatabase?'<button class="textbtn" id="backDb">← Boss database</button>':'')+
     '<img class="detail-img" alt="">'+(!b.imageVerified?'<p>Awaiting image verification.</p>':'')+
     '<p><strong>'+esc(names.get(b.gameId))+'</strong> · '+esc(labels[b.category])+(b.dlc?' · DLC':'')+'</p>'+
     (b.attribution?'<p class="subtext">'+esc(b.attribution)+'</p>':'')+
     '<div class="sources">'+link(b.sourceUrl,'Encounter source')+link(b.creditPage,'Image credit')+link(b.imageSource,'Original image')+'</div>');
   showArtwork($('modalBody').querySelector('img'),b);
-  if(fromDatabase)$('backDb').onclick=database;
+  if(returnToDatabase){
+    const back=$('backDb');
+    back.onclick=returnToDatabase;
+    back.focus({preventScroll:true});
+  }
+}
+function openDatabaseEntry(boss,button){
+  const dialog=$('modal'),body=$('modalBody');
+  const listView=Array.from(body.childNodes);
+  const scrollTop=dialog.scrollTop;
+  detail(boss,()=>{
+    $('modalTitle').textContent='Boss database';
+    body.replaceChildren(...listView);
+    dialog.scrollTop=scrollTop;
+    button.focus({preventScroll:true});
+  });
 }
 function database(){
   modal('Boss database','<div class="stats">'+Object.entries(stats()).map(([s,v])=>'<div><b>'+v+'</b>'+s+'</div>').join('')+'</div><label class="search">'+icon('search')+'<input type="search" id="bossSearch" placeholder="Search bosses or games" aria-label="Search bosses or games"></label><div id="groups"></div><p class="subtext">Images are credited on each encounter. <a href="./docs/COVERAGE.md" target="_blank" rel="noopener">Coverage report</a></p>');
@@ -119,7 +134,7 @@ function database(){
       const group=document.createElement('details');group.className='dbgame';group.open=Boolean(q);
       group.innerHTML='<summary>'+esc(g.name)+'<small>'+entries.length+' bosses</small></summary><ul></ul>';
       for(const b of entries){
-        const row=document.createElement('li'),button=document.createElement('button'),tag=document.createElement('span');button.textContent=b.name;button.onclick=()=>detail(b,true);
+        const row=document.createElement('li'),button=document.createElement('button'),tag=document.createElement('span');button.textContent=b.name;button.onclick=()=>openDatabaseEntry(b,button);
         tag.textContent=b.imageVerified?'Verified':'Awaiting image';row.append(button,tag);group.lastElementChild.append(row);
       }host.append(group);
     }if(!host.children.length)host.textContent='No matching encounters.';
