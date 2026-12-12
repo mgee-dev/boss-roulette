@@ -1,6 +1,6 @@
 # Release validation
 
-On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 291 reviewed local boss images. The other 321 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 292 reviewed local boss images. The other 320 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -39,3 +39,10 @@ On December 12, 2026, six campaign portraits were added from the [official PlayS
 The game now has seven reviewed images across its 14 entries, including the existing Snow Woman image. Takezo and all six Legends versions remain pending. The PowerPyx Takezo guide identifies the encounter, but its [reuse terms](https://www.powerpyx.com/about/) prohibit unauthorized image reuploads. The official Legends galleries and raid articles were reviewed. The class costume images do not provide confirmed matches for the six boss variants. Trailer retrieval was blocked by HTTP 403. The remaining entries retain their placeholders and unverified status.
 
 The six new local images decoded successfully and have distinct pixels. Their original publisher URLs were checked during the release audit. These image checks establish file integrity. The named source sections and individual artwork were reviewed separately for identity.
+
+
+### Follow-up on the remaining Ghost of Yōtei images
+
+One additional image was confirmed from the [official Legends gallery](https://www.playstation.com/en-us/games/ghost-of-yotei/legends/). Screenshot 10 shows the giant Oni with his horned mask, skull necklace, flaming halo and oversized ōdachi in a multiplayer arena. This differs from the campaign illustration. Ghost of Yōtei now has eight reviewed images.
+
+Takezo and five Legends variants remain pending. The [Gamepressure Takezo guide](https://www.gamepressure.com/ghost-of-yotei/how-to-find-takezo-the-unrivaled/z711ab2) provides an identifiable fight screenshot, but its page explicitly states that images cannot be copied. The existing PowerPyx restriction also remains relevant. GamingBolt’s Legends coverage was checked and its screenshots duplicate the publisher images already reviewed. Search, gallery, guide and trailer alternatives did not yield confirmed reusable pictures for the remaining five Legends variants. The official trailer could not be downloaded due to HTTP 403. These six entries retain their existing unverified status and placeholders.

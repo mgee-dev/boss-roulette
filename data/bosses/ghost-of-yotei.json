@@ -119,11 +119,15 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-oni-legends.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-legends-mode-screenshot-10-en-27feb26?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://blog.playstation.com/2026/03/09/ghost-of-yotei-legends-everything-you-need-to-know-about-the-online-co-op-multiplayer-mode/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Legends screenshot 10",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/legends/",
+    "imageMode": "scene",
+    "rights": "Publisher-supplied promotional gameplay screenshot from the official PlayStation Legends gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment.",
+    "verificationNotes": "Visually checked the giant red Oni with horned mask, skull necklace, flaming halo and oversized odachi against the campaign Oni design and the official description of giant Legends bosses. Multiplayer arena and supernatural appearance identify the Legends variant."
   },
   {
     "id": "ghost-of-yotei-the-kitsune-legends",
