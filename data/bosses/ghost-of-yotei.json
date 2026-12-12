@@ -5,11 +5,14 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-snake.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-the-snake-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-the-oni",
@@ -17,11 +20,14 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-oni.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-the-oni-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-the-kitsune",
@@ -29,11 +35,14 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-kitsune.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-the-kitsune-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-the-spider",
@@ -41,11 +50,14 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-spider.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-the-spider-the-dragon-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork · right figure labelled 蜘蛛 (Spider)",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-the-dragon",
@@ -53,11 +65,14 @@
     "gameId": "ghost-of-yotei",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/the-dragon.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-the-spider-the-dragon-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork · left figure labelled 龍 (Dragon)",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-lord-saito",
@@ -65,11 +80,14 @@
     "gameId": "ghost-of-yotei",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/ghost-of-yotei/lord-saito.webp",
+    "imageSource": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-yotei-6-lord-saito-01-en-17jul25?$1600px$",
+    "imageVerified": true,
     "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
-    "attribution": null
+    "attribution": "Sucker Punch Productions / Sony Interactive Entertainment · Official Yōtei Six character artwork",
+    "creditPage": "https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/",
+    "imageMode": "art",
+    "rights": "Publisher-supplied promotional character artwork from the official PlayStation character gallery. Reduced for noncommercial encounter identification. © Sony Interactive Entertainment."
   },
   {
     "id": "ghost-of-yotei-takezo-the-unrivalled",

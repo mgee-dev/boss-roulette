@@ -1,6 +1,6 @@
 # Release validation
 
-On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 285 reviewed local boss images. The other 327 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 291 reviewed local boss images. The other 321 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -30,3 +30,12 @@ All 285 local images decoded successfully, with no identical pixel assets. All r
 Four batches of 100,000 single-slot draws exercised the production generator on the 612-boss roster. Standard boss frequencies ranged from 0.121% to 0.205% (expected 0.163%). Balanced game frequencies ranged from 6.135% to 6.410% (expected 6.25%). Individual balanced boss frequencies were within 3.39 standard deviations of their game-specific targets. In a selective reroll restricted to Cuphead and Minecraft, the two frequencies were 49.919% and 50.081%. Re-run with `node scripts/check-probabilities.js`.
 
 The browser suite enables the mode, reloads the saved lineup, and exercises generation, selective rerolls, completion tracking, filters and no-repeat. The generator suite also checks fresh-boss priority and pinned positions when replacement choices are limited.
+
+
+## Ghost of Yōtei artwork review
+
+On December 12, 2026, six campaign portraits were added from the [official PlayStation character gallery](https://www.playstation.com/en-us/games/ghost-of-yotei/characters-and-combat/). Each named section and the visible character label were checked. The combined illustration identifies the Dragon on the left with 龍 and the Spider on the right with 蜘蛛. Separate crops preserve the correct figure for each card.
+
+The game now has seven reviewed images across its 14 entries, including the existing Snow Woman image. Takezo and all six Legends versions remain pending. The PowerPyx Takezo guide identifies the encounter, but its [reuse terms](https://www.powerpyx.com/about/) prohibit unauthorized image reuploads. The official Legends galleries and raid articles were reviewed. The class costume images do not provide confirmed matches for the six boss variants. Trailer retrieval was blocked by HTTP 403. The remaining entries retain their placeholders and unverified status.
+
+The six new local images decoded successfully and have distinct pixels. Their original publisher URLs were checked during the release audit. These image checks establish file integrity. The named source sections and individual artwork were reviewed separately for identity.
