@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 297 entries with reviewed local artwork and 315 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 313 entries with reviewed local artwork and 299 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -9,7 +9,7 @@
 | Dark Souls III | 30 | 29 | 1 |
 | Elden Ring | 148 | 44 | 104 |
 | Lies of P | 32 | 3 | 29 |
-| Another Crab’s Treasure | 20 | 4 | 16 |
+| Another Crab’s Treasure | 20 | 20 | 0 |
 | Deltarune | 25 | 22 | 3 |
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
@@ -65,9 +65,7 @@ Parade Master · Mad Donkey · Survivor · Puppet of the Future · King’s Flam
 
 Coverage follows named achievement encounters. New Game Plus additions and optional fights outside the achievement list need a separate pass. [Roster source](https://www.trueachievements.com/game/Another-Crabs-Treasure/achievements)
 
-**Awaiting an image**
-
-Pagurus, the Ravenous · Voltai, the Accumulator · Petroch, the False Moon · Inkerton, Crab Hunter · Camtscha, the Bleached King · Camtscha, Reborn · Praya Dubia, the Ocean’s Agony · Firth, the Crab Who Stole the Whorl · Royal Shellsplitter · Polluted Platoon Pathfinder · Curdled Carbonara Connoisseur · Topoda, Grovekeeper · Ceviche Sisters · Scuttling Sludge Steamroller · The Consortium · Diseased Lichenthrope
+All indexed encounters have local, reviewed images.
 
 ## Deltarune
 

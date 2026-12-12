@@ -1,6 +1,6 @@
 # Release validation
 
-On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 297 reviewed local boss images. The other 315 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
+On December 12, 2026, the release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 313 reviewed local boss images. The other 299 entries use the existing placeholder. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|
@@ -55,3 +55,12 @@ Five images were added on December 12, 2026, bringing Hades II to seven reviewed
 Infernal Cerberus remains unverified. The available red-dog codex portrait shows his normal form. The checked publisher press kit, screenshots and trailers did not provide a confirmed image of the transformed boss form. His card retains its placeholder.
 
 Database schema, local formats and pixel duplication checks passed. The new original source images fetched and decoded successfully.
+
+
+## Another Crab’s Treasure artwork review
+
+Sixteen pictures were added on December 12, 2026. All 20 current encounter entries for Another Crab’s Treasure now have reviewed local artwork. Pagurus uses Screenshot_12.png from Aggro Crab’s official press kit. The other 15 additions use the publisher’s official Steam achievement illustrations. Each title and defeat description was matched to its roster entry, and each illustration was visually checked. The images for the Bleached King and Camtscha, Reborn depict different forms. The Ceviche Sisters and Consortium illustrations depict the corresponding groups.
+
+The 15 achievement images are 256 × 256 pixels. They are saved as lossless WebP at their native dimensions and displayed with their complete composition. They preserve the original illustrated artwork. All sources, achievement titles and copyright notes are recorded in the database and the [artwork credits](ATTRIBUTION.md).
+
+The browser loaded all 20 pictures across four five-card draws with no-repeat enabled and the verified-only filter checked. The eligible count remained 20 with that filter. The mobile layout passed the width check at 390 pixels. Schema, local decoding and duplicate-pixel validation passed.
