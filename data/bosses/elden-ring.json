@@ -327,11 +327,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/ancient-hero-of-zamor.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69878c4al0i1ul0i7dsfou8igrk.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-astel-naturalborn-of-the-void",
@@ -375,11 +378,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/beastman-of-farum-azula.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69d7fe72l0i1ultk418yedh25s7.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-bell-bearing-hunter",
@@ -387,11 +393,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/bell-bearing-hunter.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69c4aacel0i1uluegh15idblimv.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-black-blade-kindred",
@@ -399,11 +408,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/black-blade-kindred.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a61779l0i1ulv0a3ru8iy0zh5.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-black-knife-assassin",
@@ -411,11 +423,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/black-knife-assassin.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69bd3c06l0i1ulx2jxbiogta1i.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-bloodhound-knight",
@@ -435,11 +450,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/bloodhound-knight-darriwil.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69637e92l0i1um8wqsflgk3i9yr.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-bols-carian-knight",
@@ -474,11 +492,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/cemetery-shade.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69b43b78l0i1upyrupf0wna8q7a.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-cleanrot-knight",
@@ -486,11 +507,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/cleanrot-knight.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69563d15l0i1umhb4am3xzuib3g.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-commander-niall",
@@ -573,11 +597,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/death-rite-bird.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69e15137l0i1uu7e0w9qynlhveh.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-deathbird",
@@ -585,11 +612,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/deathbird.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69e151d8l0i1uo19hl8r6l0snmo.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-decaying-ekzykes",
@@ -699,11 +729,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/elemer-of-the-briar.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f695cb903l0i1uqqf40ik8th6wqw.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-erdtree-avatar",
@@ -867,11 +900,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/godskin-apostle.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69b45618l0i1uuc1z6qlw7hnnq.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-godskin-noble",
@@ -927,11 +963,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/guardian-golem.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69cbe6cbl0i1uvgek1x2hoimz99.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-kindred-of-rot",
@@ -939,11 +978,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/kindred-of-rot.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a5abc3l0i1uvfn18gmmqaf8jvj.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-leonine-misbegotten",
@@ -990,11 +1032,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/mad-pumpkin-head.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a078e0l0i1uwdp4xqjq6cpbxl.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-magma-wyrm",
@@ -1026,11 +1071,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/malenia-blade-of-miquella.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a48308l0i1ux3rigvv37tx84f.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-mimic-tear",
@@ -1293,11 +1341,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/runebear.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f699179aal0i1v13n497m1yhps2s.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-sanguine-noble",
@@ -1341,11 +1392,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/spirit-caller-snail.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6987c932l0i1v1t55h6j6fm1l83.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-stonedigger-troll",
@@ -1377,11 +1431,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/tibia-mariner.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6968dcfal0i1v1y8dnaop27j5qg.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-tree-sentinel",
@@ -1389,11 +1446,14 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/elden-ring/tree-sentinel.webp",
+    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6992d42bl0i1v2mmti9t0qkl5yj.png",
+    "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": null
+    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
+    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
+    "imageMode": "scene"
   },
   {
     "id": "elden-ring-ulcerated-tree-spirit",
