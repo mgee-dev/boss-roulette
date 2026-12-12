@@ -75,3 +75,11 @@ Andreus uses a frame at 51.3 seconds from the official release date trailer. Mad
 Eighteen entries still await suitable verified pictures. The remaining achievement imagery includes weapons, sculptures, a different named Simon Manus phase, and a paired leader portrait whose individual mapping needs confirmation. Public wiki requests failed with HTTP 402, 403 or 502, and the publisher’s press archive returned HTTP 403. The [coverage report](COVERAGE.md) lists the pending encounters.
 
 All 14 local images loaded through the browser’s verified-only pool. The default Lies of P pool contained 32 bosses and the verified-only pool contained 14. Three five-card draws covered all 14 verified entries while exercising no-repeat exhaustion. A 390-pixel viewport passed the page-width check. Database schema, image decoding and duplicate-pixel validation passed. All 14 recorded original artwork source URLs fetched and decoded successfully.
+
+## Black Myth Wukong artwork batch
+
+Ten boss images were added in this batch, bringing Wukong to 12 pictured encounters out of 96. The complete database now has 334 local pictures and 278 pending entries. Three additions use Game Science's official promotional screenshots or Final Trailer. Seven use individually named screenshots credited to Rock Paper Shotgun and Game Science. Each local WebP was visually compared with the named boss reference. The Steam achievement symbols, uncertain prerelease designs and a trailer appearance of the Shen Monkey NPC were excluded.
+
+For this batch, image verification records the boss identity and technical integrity. Reuse permission remains unconfirmed and is explicitly recorded in each entry and the attribution report. Game Science's published terms require prior written consent for displaying game materials. These assets are included following the site owner's instruction to accept unclear permissions.
+
+The database and image validators passed with 334 distinct decoded images and no errors. All ten recorded original image URLs were fetched and decoded. A Chromium generator check covered all twelve pictured Wukong encounters through verified-artwork filtering and no-repeat draws. The 390-pixel mobile layout passed the overflow check.
