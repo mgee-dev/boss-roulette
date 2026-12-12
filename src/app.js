@@ -1,0 +1,148 @@
+import {draw} from './generator.js';
+import {loadDatabase,eligible,labels} from './database.js';
+import {hydrate,icon} from './icons.js';
+
+const $=id=>document.getElementById(id);
+const key='boss-roulette-v1:'+location.pathname.replace(/index\.html$/,'');
+const selected=new Set(), failed=new Set();
+const defaults={count:3,excluded:[],dlc:true,mini:true,main:false,noRepeat:false,lineup:[],history:[]};
+let db, names, state, busy=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=(url,title)=>/^https?:\/\//.test(url||'')?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a>':'';
+function restore(){
+  let saved;try{saved=JSON.parse(localStorage.getItem(key))||{};}catch{saved={};}
+  const next={...defaults};
+  for(const field of ['dlc','mini','main','noRepeat'])if(typeof saved[field]==='boolean')next[field]=saved[field];
+  if(Number.isInteger(saved.count)&&saved.count>=1&&saved.count<=5)next.count=saved.count;
+  for(const field of ['excluded','lineup','history']){
+    if(Array.isArray(saved[field]))next[field]=[...new Set(saved[field].filter(id=>field==='excluded'?names.has(id):db.byId.get(id)?.imageVerified))];
+  }
+  next.lineup=next.lineup.slice(0,5);return next;
+}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{/* Storage may be disabled. */}}
+const pool=()=>eligible(db.bosses,state,failed).map(b=>b.id);
+function stats(){
+  const verified=db.bosses.filter(b=>b.imageVerified&&b.image&&!failed.has(b.id)).length;
+  const result={Games:db.games.length,Verified:verified,Eligible:pool().length,'Awaiting image':db.bosses.length-verified};
+  $('gameTotal').textContent=result.Games;$('verifiedTotal').textContent=verified;$('eligibleTotal').textContent=result.Eligible;
+  $('pending').textContent=result['Awaiting image']+' awaiting image verification';return result;
+}
+function buttons(){
+  $('generate').disabled=busy;$('regenAll').disabled=busy||!state.lineup.length;
+  $('regenSelected').disabled=busy||!selected.size;$('generate').classList.toggle('busy',busy);
+  $('cards').setAttribute('aria-busy',String(busy));$('selectionStatus').textContent=selected.size+' selected';
+}
+function notice(value=''){$('status').textContent=value;}
+function makeCard(id,position,animated){
+  const b=db.byId.get(id),card=document.createElement('article');
+  card.dataset.id=id;card.className='boss-card'+(animated?' enter':'');
+  card.innerHTML='<div class="cardimage"><img decoding="async" alt=""><span class="category">'+esc(labels[b.category])+'</span><button class="inspect" aria-label="View '+esc(b.name)+' details">'+icon('expand')+'</button></div><div class="cardinfo"><h3>'+esc(b.name)+'</h3><p class="cardgame">'+icon('game')+esc(names.get(b.gameId))+'</p></div><label class="select-label"><input type="checkbox" aria-label="Select '+esc(b.name)+'">Select boss</label>';
+  const im=card.querySelector('img');im.alt=b.name+' from '+names.get(b.gameId);im.className=b.imageMode==='art'?'artwork':(b.imageMode||'scene');
+  im.onerror=()=>{failed.add(id);stats();im.hidden=true;const msg=document.createElement('span');msg.className='failure';msg.textContent='Artwork unavailable';im.after(msg);};
+  im.src=b.image;card.querySelector('.inspect').onclick=()=>detail(b);
+  card.querySelector('input').onchange=e=>{
+    if(e.target.checked)selected.add(position);else selected.delete(position);
+    card.classList.toggle('checked',e.target.checked);buttons();
+  };return card;
+}
+function render(animate=false){
+  const host=$('cards');host.querySelector('.empty')?.remove();
+  state.lineup.forEach((id,i)=>{
+    const old=host.children[i];
+    if(old?.dataset.id===id)return;
+    const card=makeCard(id,i,animate);
+    if(old)old.replaceWith(card);else host.append(card);
+  });
+  while(host.children.length>state.lineup.length)host.lastElementChild.remove();
+  host.dataset.count=state.lineup.length;
+  if(!state.lineup.length)host.innerHTML='<p class="empty">Choose your games and generate a lineup.</p>';
+  for(const card of host.querySelectorAll('.boss-card')){card.classList.remove('checked');card.querySelector('input').checked=false;}
+  selected.clear();buttons();
+}
+function preload(id){
+  return new Promise((resolve,reject)=>{
+    const im=new Image(),timer=setTimeout(()=>reject(new Error('Artwork is taking too long to load. Please try again.')),8000);
+    im.onload=()=>{clearTimeout(timer);resolve();};
+    im.onerror=()=>{clearTimeout(timer);failed.add(id);stats();reject(new Error('Artwork failed to load. This boss has been removed from the pool. Roll again.'));};
+    im.src=db.byId.get(id).image;
+  });
+}
+async function roll(slots=null){
+  if(busy)return;busy=true;buttons();notice();
+  const locked=['countButtons','filterPanel','cards','reset','noRepeat'];
+  for(const id of locked)$(id).inert=true;
+  try{
+    const next=draw({pool:pool(),count:state.count,lineup:state.lineup,slots,history:state.history,noRepeat:state.noRepeat});
+    await Promise.all(next.lineup.filter((id,i)=>state.lineup[i]!==id).map(preload));
+    state.lineup=next.lineup;state.history=next.history;save();render(true);
+    if(next.short)notice('Only '+state.lineup.length+' eligible. Showing every available boss.');
+    $('announcement').textContent='Lineup updated. '+state.lineup.map(id=>db.byId.get(id).name).join(', ')+'.';
+  }catch(error){notice(error.message);}finally{busy=false;for(const id of locked)$(id).inert=false;buttons();}
+}
+function filterPanel(open){
+  $('filterPanel').hidden=!open;$('filters').setAttribute('aria-expanded',String(open));
+  (open?$('searchGames'):$('filters')).focus();
+}
+function listGames(){
+  const host=$('gameList');host.replaceChildren();const query=$('searchGames').value.trim().toLowerCase();
+  for(const g of db.games.filter(g=>g.name.toLowerCase().includes(query))){
+    const label=document.createElement('label'),box=document.createElement('input');box.type='checkbox';box.checked=!state.excluded.includes(g.id);
+    box.onchange=()=>{state.excluded=state.excluded.filter(id=>id!==g.id);if(!box.checked)state.excluded.push(g.id);save();stats();notice();};
+    label.append(box,document.createTextNode(g.name));host.append(label);
+  }
+  if(!host.children.length)host.textContent='No matching games.';
+}
+function modal(title,content){
+  $('modalTitle').textContent=title;$('modalBody').innerHTML=content;
+  if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0;
+}
+function detail(b,fromDatabase=false){
+  modal(b.name,(fromDatabase?'<button class="textbtn" id="backDb">← Boss database</button>':'')+
+    (b.imageVerified&&!failed.has(b.id)?'<img class="detail-img" src="'+esc(b.image)+'" alt="'+esc(b.name)+'">':'<p>Awaiting image verification.</p>')+
+    '<p><strong>'+esc(names.get(b.gameId))+'</strong> · '+esc(labels[b.category])+(b.dlc?' · DLC':'')+'</p>'+
+    (b.attribution?'<p class="subtext">'+esc(b.attribution)+'</p>':'')+
+    '<div class="sources">'+link(b.sourceUrl,'Encounter source')+link(b.creditPage,'Image credit')+link(b.imageSource,'Original image')+'</div>');
+  if(fromDatabase)$('backDb').onclick=database;
+}
+function database(){
+  modal('Boss database','<div class="stats">'+Object.entries(stats()).map(([s,v])=>'<div><b>'+v+'</b>'+s+'</div>').join('')+'</div><label class="search">'+icon('search')+'<input type="search" id="bossSearch" placeholder="Search bosses or games" aria-label="Search bosses or games"></label><div id="groups"></div><p class="subtext">Images are credited on each encounter. <a href="./docs/COVERAGE.md" target="_blank" rel="noopener">Coverage report</a></p>');
+  function list(){
+    const q=$('bossSearch').value.toLowerCase().trim(),host=$('groups');host.replaceChildren();
+    for(const g of db.games){
+      const entries=db.bosses.filter(b=>b.gameId===g.id&&(b.name+' '+g.name).toLowerCase().includes(q));if(!entries.length)continue;
+      const group=document.createElement('details');group.className='dbgame';group.open=Boolean(q);
+      group.innerHTML='<summary>'+esc(g.name)+'<small>'+entries.length+' bosses</small></summary><ul></ul>';
+      for(const b of entries){
+        const row=document.createElement('li'),button=document.createElement('button'),tag=document.createElement('span');button.textContent=b.name;button.onclick=()=>detail(b,true);
+        tag.textContent=b.imageVerified&&!failed.has(b.id)?'Verified':'Awaiting image';row.append(button,tag);group.lastElementChild.append(row);
+      }host.append(group);
+    }if(!host.children.length)host.textContent='No matching encounters.';
+  }
+  $('bossSearch').oninput=list;list();
+}
+function setup(){
+  for(let i=1;i<=5;i++){
+    const button=document.createElement('button');button.textContent=i;button.setAttribute('aria-label',i+' '+(i===1?'boss':'bosses'));button.setAttribute('aria-pressed',String(i===state.count));
+    button.onclick=()=>{state.count=i;for(const el of $('countButtons').children)el.setAttribute('aria-pressed',String(el===button));save();};$('countButtons').append(button);
+  }
+  for(const [prop,id] of [['noRepeat','noRepeat'],['dlc','includeDlc'],['mini','includeMini'],['main','mainOnly']]){
+    $(id).checked=state[prop];$(id).onchange=()=>{state[prop]=$(id).checked;stats();save();notice();};
+  }
+  $('filters').onclick=()=>filterPanel($('filterPanel').hidden);$('closeFilters').onclick=()=>filterPanel(false);$('searchGames').oninput=listGames;
+  for(const [id,arr] of [['selectGames',[]],['clearGames',db.games.map(g=>g.id)]])$(id).onclick=()=>{state.excluded=[...arr];listGames();save();stats();notice();};
+  $('generate').onclick=()=>roll();$('regenSelected').onclick=()=>roll([...selected].sort((a,b)=>a-b));$('regenAll').onclick=()=>roll(state.lineup.map((_,i)=>i));
+  $('reset').onclick=()=>{state.history=[];save();notice('Generation history cleared.');};
+  $('navDb').onclick=database;$('credits').onclick=database;$('navGen').onclick=()=>$('countButtons').querySelector('[aria-pressed=true]').focus();listGames();stats();
+}
+hydrate();$('closeModal').onclick=()=>$('modal').close();
+$('modal').onclick=e=>{if(e.target===$('modal')){const r=$('modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('modal').close();}};
+$('help').onclick=()=>modal('How to use','<ol><li>Choose one to five bosses. Open <strong>Filters</strong> to choose games, DLC, and boss categories.</li><li>Press <strong>Generate Bosses</strong> to draw a random lineup.</li><li>Tick the bosses you want to replace, then press <strong>Regenerate Selected</strong>. Your other cards stay in place.</li><li>Enable <strong>No-repeat mode</strong> to cycle through eligible bosses. Reset history to begin a fresh cycle.</li></ol><p>Filter changes apply to the next draw. This browser saves your preferences and lineup.</p>');
+try{
+  db=await loadDatabase();names=new Map(db.games.map(g=>[g.id,g.name]));state=restore();
+  if(!state.lineup.length&&pool().length){
+    const initial=eligible(db.bosses,state).filter(b=>b.openingSlot).sort((a,b)=>a.openingSlot-b.openingSlot);
+    state.lineup=initial.length===state.count?initial.map(b=>b.id):draw({pool:pool(),count:state.count}).lineup;
+    state.history=[...new Set([...state.history,...state.lineup])];save();
+  }
+  setup();render();
+}catch(error){$('cards').setAttribute('aria-busy','false');$('generate').disabled=true;$('filters').disabled=true;notice(error.message+' Check the data files and reload the page over HTTP.');}

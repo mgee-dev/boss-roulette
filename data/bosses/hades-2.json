@@ -1,0 +1,102 @@
+[
+  {
+    "id": "hades-2-headmistress-hecate",
+    "name": "Headmistress Hecate",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": "assets/bosses/hades-2/headmistress-hecate.webp",
+    "imageSource": "https://video.akamai.steamstatic.com/store_trailers/1145350/519255/5ca763163ded88a590accd47a774c99b9deec03c/1750627491/dash_thumbnails/thumbnails-00001.avif",
+    "imageVerified": true,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": "Supergiant Games · Hades II reveal trailer, 01:03",
+    "creditPage": "https://store.steampowered.com/app/1145350/Hades_II/",
+    "originalMedia": "https://video.akamai.steamstatic.com/store_trailers/1145350/519255/5ca763163ded88a590accd47a774c99b9deec03c/1750627491/dash_h264.mpd?t=1715021708",
+    "imageMode": "scene",
+    "rights": "Single official trailer frame for noncommercial character identification."
+  },
+  {
+    "id": "hades-2-scylla-and-the-sirens",
+    "name": "Scylla and the Sirens",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-infernal-cerberus",
+    "name": "Infernal Cerberus",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-polyphemus",
+    "name": "Polyphemus",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-eris",
+    "name": "Eris",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-prometheus",
+    "name": "Prometheus",
+    "gameId": "hades-2",
+    "category": "main-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-chronos",
+    "name": "Chronos",
+    "gameId": "hades-2",
+    "category": "final-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  },
+  {
+    "id": "hades-2-typhon",
+    "name": "Typhon",
+    "gameId": "hades-2",
+    "category": "final-boss",
+    "dlc": false,
+    "image": null,
+    "imageSource": null,
+    "imageVerified": false,
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "attribution": null
+  }
+]

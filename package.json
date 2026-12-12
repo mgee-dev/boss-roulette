@@ -1,0 +1,1 @@
+{"name":"boss-roulette","private":true,"version":"1.0.0","type":"module","scripts":{"test":"node --test","validate":"node scripts/validate-database.js && node scripts/validate-images.js","coverage":"node scripts/coverage.js"}}

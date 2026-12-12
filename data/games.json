@@ -1,0 +1,114 @@
+[
+  {
+    "id": "cuphead",
+    "name": "Cuphead",
+    "file": "data/bosses/cuphead.json",
+    "sourceUrl": "https://www.trueachievements.com/game/Cuphead/walkthrough/1",
+    "coverageNotes": "Base island contracts, the casino minibosses, and The Delicious Last Course are represented. Boss phases share an encounter entry. Run-and-gun level enemies are excluded."
+  },
+  {
+    "id": "black-myth-wukong",
+    "name": "Black Myth: Wukong",
+    "file": "data/bosses/black-myth-wukong.json",
+    "sourceUrl": "https://www.powerpyx.com/black-myth-wukong-boss-guide-all-bosses/",
+    "coverageNotes": "The chapter guide covers named Kings, Chiefs and secret encounters. Repeated meetings with the same opponent are generally merged. Challenge-mode rematches and individual chiefs still need a completeness audit."
+  },
+  {
+    "id": "dark-souls-3",
+    "name": "Dark Souls III",
+    "file": "data/bosses/dark-souls-3.json",
+    "sourceUrl": "https://darksouls3.wikidot.com/bosses",
+    "coverageNotes": "The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. Halflight, the Gravetender encounter and Judicator Argo require distinct encounter-specific images."
+  },
+  {
+    "id": "elden-ring",
+    "name": "Elden Ring",
+    "file": "data/bosses/elden-ring.json",
+    "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
+    "coverageNotes": "Includes base-game field bosses, shardbearers and Shadow of the Erdtree encounters. Repeated locations, every duo composition and all DLC field variants have not been exhaustively reconciled."
+  },
+  {
+    "id": "lies-of-p",
+    "name": "Lies of P",
+    "file": "data/bosses/lies-of-p.json",
+    "sourceUrl": "https://www.powerpyx.com/lies-of-p-boss-guide-all-bosses/",
+    "coverageNotes": "Base story, optional stalkers and an initial Overture roster are included. Additional Overture minibosses and alternate phases need review."
+  },
+  {
+    "id": "another-crabs-treasure",
+    "name": "Another Crab’s Treasure",
+    "file": "data/bosses/another-crabs-treasure.json",
+    "sourceUrl": "https://www.trueachievements.com/game/Another-Crabs-Treasure/achievements",
+    "coverageNotes": "Coverage follows named achievement encounters. New Game Plus additions and optional fights outside the achievement list need a separate pass."
+  },
+  {
+    "id": "deltarune",
+    "name": "Deltarune",
+    "file": "data/bosses/deltarune.json",
+    "sourceUrl": "https://deltarune.wiki/w/Boss",
+    "coverageNotes": "Chapters 1–4 are indexed. Repeated appearances are merged where appropriate. Later chapters and route-specific variations are outside this reviewed roster."
+  },
+  {
+    "id": "undertale",
+    "name": "Undertale",
+    "file": "data/bosses/undertale.json",
+    "sourceUrl": "https://undertale.wiki/w/Category:Bosses",
+    "coverageNotes": "The source category supplies 29 named encounters and variants after removing its two umbrella pages. Asriel still needs an image of the boss form."
+  },
+  {
+    "id": "hollow-knight",
+    "name": "Hollow Knight",
+    "file": "data/bosses/hollow-knight.json",
+    "sourceUrl": "https://hollowknight.wiki/w/Bosses_(Hollow_Knight)",
+    "coverageNotes": "The 47 named bosses and boss variants in the source list are indexed. Fake-outs and difficulty-only repeats are excluded. Several alternate forms need distinct art."
+  },
+  {
+    "id": "silksong",
+    "name": "Hollow Knight: Silksong",
+    "file": "data/bosses/silksong.json",
+    "sourceUrl": "https://hollowknight.wiki/w/Bosses_(Silksong)",
+    "coverageNotes": "The 43 distinct encounters in the source list are indexed. Repeated fights with the same boss are consolidated. Raging Conchfly still needs variant-specific artwork."
+  },
+  {
+    "id": "sekiro",
+    "name": "Sekiro: Shadows Die Twice",
+    "file": "data/bosses/sekiro.json",
+    "sourceUrl": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
+    "coverageNotes": "Includes base bosses, named minibosses and the three Inner encounters. Repeated local miniboss appearances are grouped. Noncombat trophy creatures are excluded."
+  },
+  {
+    "id": "ghost-of-tsushima",
+    "name": "Ghost of Tsushima",
+    "file": "data/bosses/ghost-of-tsushima.json",
+    "sourceUrl": "https://www.powerpyx.com/ghost-of-tsushima-all-duels-locations/",
+    "coverageNotes": "Includes named campaign duels and two Iki Island encounters. The Hidden Cove Tournament, other expansion opponents, and Legends raid bosses need further review."
+  },
+  {
+    "id": "ghost-of-yotei",
+    "name": "Ghost of Yōtei",
+    "file": "data/bosses/ghost-of-yotei.json",
+    "sourceUrl": "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/",
+    "coverageNotes": "Includes campaign targets, Takezo, Legends versions of the Six, and the Snow Woman sub-boss. Additional bounties, duelists and Most Wanted content need review. The playable Snow Woman image depicts the Legends version."
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "file": "data/bosses/minecraft.json",
+    "sourceUrl": "https://minecraft.wiki/w/Boss",
+    "coverageNotes": "Both vanilla boss-bar mobs are covered. The roster excludes mobs without boss status and encounters from other Minecraft titles."
+  },
+  {
+    "id": "hades",
+    "name": "Hades",
+    "file": "data/bosses/hades.json",
+    "sourceUrl": "https://hadeswiki.com/wiki/bosses",
+    "coverageNotes": "The Furies, Hydra, Champions, Hades, Charon and the solo Asterius encounter are indexed. Remaining chamber minibosses and Extreme Measures variants need review."
+  },
+  {
+    "id": "hades-2",
+    "name": "Hades II",
+    "file": "data/bosses/hades-2.json",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hades_II",
+    "coverageNotes": "All eight regional guardians across the Underworld and surface routes are represented. Regional minibosses and enhanced guardian encounters need review."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "minecraft-ender-dragon",
+    "name": "Ender Dragon",
+    "gameId": "minecraft",
+    "category": "final-boss",
+    "dlc": false,
+    "image": "assets/bosses/minecraft/ender-dragon.webp",
+    "imageSource": "https://minecraft.wiki/images/thumb/Ender_Dragon_JE1_BE1.png/500px-Ender_Dragon_JE1_BE1.png?69608",
+    "imageVerified": true,
+    "sourceUrl": "https://minecraft.wiki/w/Ender_Dragon",
+    "attribution": "Mojang Studios · Minecraft Wiki contributors",
+    "creditPage": "https://minecraft.wiki/w/Ender_Dragon",
+    "imageMode": "pixel",
+    "rights": "Minecraft Usage Guidelines for community websites, https://www.minecraft.net/en-us/usage-guidelines"
+  },
+  {
+    "id": "minecraft-wither",
+    "name": "Wither",
+    "gameId": "minecraft",
+    "category": "optional-boss",
+    "dlc": false,
+    "image": "assets/bosses/minecraft/wither.webp",
+    "imageSource": "https://minecraft.wiki/images/thumb/Wither_JE2_BE2.png/300px-Wither_JE2_BE2.png?18bf8",
+    "imageVerified": true,
+    "sourceUrl": "https://minecraft.wiki/w/Wither",
+    "attribution": "Mojang Studios · Minecraft Wiki contributors",
+    "creditPage": "https://minecraft.wiki/w/Wither",
+    "imageMode": "pixel",
+    "rights": "Minecraft Usage Guidelines for community websites, https://www.minecraft.net/en-us/usage-guidelines"
+  }
+]
