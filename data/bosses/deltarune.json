@@ -35,11 +35,23 @@
     "gameId": "deltarune",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/susie-and-lancer-battle.webp",
+    "imageSource": "https://deltarune.wiki/images/Vs._Lancer_soundtrack.png?cb=qh1yub&h=thumb.php&f=Vs._Lancer_soundtrack.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Boss",
-    "attribution": null
+    "attribution": "Toby Fox and the Deltarune team · Deltarune Wiki battle screenshot",
+    "creditPage": "https://deltarune.wiki/w/File:Vs._Lancer_soundtrack.png",
+    "identitySource": "https://deltarune.wiki/w/Susie#As_enemy",
+    "imageMode": "pixel",
+    "rights": "Reduced game screenshot for noncommercial boss identification. The source file is marked copyrighted and used by the wiki under a fair-use rationale. Copyright remains with Toby Fox and the Deltarune team. Independent reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Actual Chapter 1 joint boss encounter against Kris and Ralsei at the end of the Forest. The file description explicitly names both Susie and Lancer. Both enemies, including Susie’s axe and Lancer’s bicycle, remain fully visible. Cropped to the enemy group, without scaling, from the genuine battle screenshot.",
+    "imageCrop": [
+      465,
+      65,
+      640,
+      260
+    ]
   },
   {
     "id": "deltarune-jevil",
@@ -77,11 +89,23 @@
     "gameId": "deltarune",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/sweet-cap-n-cakes-battle.webp",
+    "imageSource": "https://deltarune.wiki/images/Cyber_Battle_%28Solo%29_soundtrack.png?cb=gduecp&h=thumb.php&f=Cyber_Battle_%28Solo%29_soundtrack.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Boss",
-    "attribution": null
+    "attribution": "Toby Fox and the Deltarune team · Deltarune Wiki battle screenshot",
+    "creditPage": "https://deltarune.wiki/w/File:Cyber_Battle_(Solo)_soundtrack.png",
+    "identitySource": "https://deltarune.wiki/w/Sweet_Cap%27n_Cakes",
+    "imageMode": "pixel",
+    "rights": "Reduced game screenshot for noncommercial boss identification. The source file is marked copyrighted and used by the wiki under a fair-use rationale. Copyright remains with Toby Fox and the Deltarune team. Independent reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Actual Chapter 2 battle against Sweet, Cap’n and K_K. The file description explicitly identifies the battle, the original screenshot names Sweet Cap’n Cakes in the battle text, and all three band members are visible in the enemy group. Cropped to that complete group, without scaling, from the genuine battle screenshot.",
+    "imageCrop": [
+      445,
+      25,
+      640,
+      292
+    ]
   },
   {
     "id": "deltarune-berdly",
@@ -359,10 +383,22 @@
     "gameId": "deltarune",
     "category": "secret-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/mikes-battle.webp",
+    "imageSource": "https://deltarune.wiki/images/Mike_screenshot_multiple_reveal.png?cb=gmcxhv&h=thumb.php&f=Mike_screenshot_multiple_reveal.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Boss",
-    "attribution": null
+    "attribution": "Toby Fox and the Deltarune team · Deltarune Wiki battle screenshot",
+    "creditPage": "https://deltarune.wiki/w/File:Mike_screenshot_multiple_reveal.png",
+    "identitySource": "https://deltarune.wiki/w/Mikes",
+    "imageMode": "pixel",
+    "rights": "Reduced game screenshot for noncommercial boss identification. The source file is marked copyrighted and used by the wiki under a fair-use rationale. Copyright remains with Toby Fox and the Deltarune team. Independent reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Actual Chapter 4 Mikes encounter at the multiple-Mike reveal. Small Mike, Cowboy Hat Mike and Cat Mike are all visible in their disguises. Cross-checked with the named Mikes article and file description. Cropped to the complete enemy trio, without scaling, from the genuine battle screenshot.",
+    "imageCrop": [
+      435,
+      43,
+      640,
+      325
+    ]
   }
 ]

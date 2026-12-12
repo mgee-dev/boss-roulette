@@ -305,11 +305,17 @@
     "gameId": "dark-souls-3",
     "category": "optional-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/dark-souls-3/gravetender-and-greatwolf.webp",
+    "imageSource": "https://www.gameskinny.com/wp-content/uploads/gameskinnyc/g/r/a/gravetender-greatwolf-c612e.jpg",
+    "imageVerified": true,
     "sourceUrl": "https://darksouls3.wikidot.com/champion-s-gravetender-gravetender-greatwolf",
-    "attribution": null
+    "attribution": "GameSkinny / FromSoftware / Bandai Namco · Champion’s Gravetender and Gravetender Greatwolf gameplay screenshot",
+    "creditPage": "https://www.gameskinny.com/tips/dark-souls-3-dlc-guide-how-to-unlock-the-arena/",
+    "identitySource": "https://darksouls3.wikidot.com/bosses:champion-s-gravetender-gravetender-greatwolf",
+    "imageMode": "square",
+    "rights": "Reduced screenshot for noncommercial boss identification. Copyright remains with the screenshot creator and game publisher. Reuse permission has not been confirmed.",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "The GameSkinny arena-unlock guide explicitly identifies the Champion’s Gravetender and Gravetender Greatwolf fight in its image alt text and boss instructions. Both bosses are visible together: the giant gray wolf on the left and the hooded, chainmail-clad Gravetender carrying Valorheart on the right. The armored player is in the lower-left foreground. Both bosses were compared with their separate named Wikidot reference images. Full frame retained."
   },
   {
     "id": "dark-souls-3-demon-prince",

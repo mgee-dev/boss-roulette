@@ -1,16 +1,16 @@
 # Database coverage
 
-16 games, 612 encounter entries, 463 entries with reviewed local artwork and 149 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 467 entries with reviewed local artwork and 145 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
 | Cuphead | 40 | 40 | 0 |
 | Black Myth: Wukong | 96 | 96 | 0 |
-| Dark Souls III | 30 | 29 | 1 |
+| Dark Souls III | 30 | 30 | 0 |
 | Elden Ring | 148 | 44 | 104 |
 | Lies of P | 32 | 32 | 0 |
 | Another Crab’s Treasure | 20 | 20 | 0 |
-| Deltarune | 25 | 22 | 3 |
+| Deltarune | 25 | 25 | 0 |
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
@@ -37,9 +37,7 @@ All indexed encounters have local, reviewed images.
 
 The Wikidot roster supplies 19 base bosses, 6 expansion bosses and 5 minor bosses. The Gravetender encounter still needs an image showing both opponents. [Roster source](https://darksouls3.wikidot.com/bosses)
 
-**Awaiting an image**
-
-Champion's Gravetender & Gravetender Greatwolf
+All indexed encounters have local, reviewed images.
 
 ## Elden Ring
 
@@ -65,9 +63,7 @@ All indexed encounters have local, reviewed images.
 
 Chapters 1–4 are indexed. Repeated appearances are merged where appropriate. Later chapters and route-specific variations are outside this reviewed roster. [Roster source](https://deltarune.wiki/w/Boss)
 
-**Awaiting an image**
-
-Susie and Lancer · Sweet Cap'n Cakes · Mikes
+All indexed encounters have local, reviewed images.
 
 ## Undertale
 
