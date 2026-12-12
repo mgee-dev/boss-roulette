@@ -20,11 +20,14 @@
     "gameId": "undertale",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/undertale/asriel.webp",
+    "imageSource": "https://undertale.wiki/images/Asriel_battle_God_of_Hyperdeath.png?cb=p8fcjx&h=thumb.php&f=Asriel_battle_God_of_Hyperdeath.png",
+    "imageVerified": true,
     "sourceUrl": "https://undertale.wiki/w/Asriel",
-    "attribution": null
+    "attribution": "Toby Fox · Wiki-hosted game sprite",
+    "creditPage": "https://undertale.wiki/w/File:Asriel_battle_God_of_Hyperdeath.png",
+    "imageMode": "pixel",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "undertale-dogamy-and-dogaressa",

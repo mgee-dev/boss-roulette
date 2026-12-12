@@ -20,11 +20,14 @@
     "gameId": "hades",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/alecto.webp",
+    "imageSource": "https://images.ctfassets.net/5owu3y35gz1g/3sh018m9CmTFNXgIM6aAR1/11aae8931cc2a433c707d92d41fd6026/Hades_Post_Alecto.png?w=1920&q=80",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "Supergiant Games · Official promotional artwork",
+    "creditPage": "https://www.supergiantgames.com/games/hades/",
+    "imageMode": "art",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hades-tisiphone",
@@ -32,11 +35,14 @@
     "gameId": "hades",
     "category": "main-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hades/tisiphone.webp",
+    "imageSource": "https://images.ctfassets.net/5owu3y35gz1g/4OvUf2b1xp2NFYvnE51DSk/07f3295d761ad2671de98f531a0c75cc/Hades_Post_Tisiphone.png?w=1920&q=80",
+    "imageVerified": true,
     "sourceUrl": "https://hadeswiki.com/wiki/bosses",
-    "attribution": null
+    "attribution": "Supergiant Games · Official promotional artwork",
+    "creditPage": "https://www.supergiantgames.com/games/hades/",
+    "imageMode": "art",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hades-lernaean-bone-hydra",

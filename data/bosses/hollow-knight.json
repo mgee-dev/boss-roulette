@@ -530,11 +530,14 @@
     "gameId": "hollow-knight",
     "category": "final-boss",
     "dlc": true,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hollow-knight/absolute-radiance.webp",
+    "imageSource": "https://cdn.wikimg.net/en/hkwiki/images/c/c6/Screenshot_HK_Absolute_Radiance_02.png",
+    "imageVerified": true,
     "sourceUrl": "https://hollowknight.wiki/w/Absolute_Radiance",
-    "attribution": null
+    "attribution": "Team Cherry · Wiki-hosted encounter screenshot",
+    "creditPage": "https://hollowknight.wiki/w/File:Screenshot_HK_Absolute_Radiance_02.png",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hollow-knight-enraged-guardian",
@@ -542,11 +545,14 @@
     "gameId": "hollow-knight",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hollow-knight/enraged-guardian.webp",
+    "imageSource": "https://cdn.wikimg.net/en/hkwiki/images/d/d3/Screenshot_HK_Enraged_Guardian_02.png",
+    "imageVerified": true,
     "sourceUrl": "https://hollowknight.wiki/w/Enraged_Guardian",
-    "attribution": null
+    "attribution": "Team Cherry · Wiki-hosted encounter screenshot",
+    "creditPage": "https://hollowknight.wiki/w/File:Screenshot_HK_Enraged_Guardian_02.png",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hollow-knight-failed-champion",
@@ -554,11 +560,14 @@
     "gameId": "hollow-knight",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hollow-knight/failed-champion.webp",
+    "imageSource": "https://cdn.wikimg.net/en/hkwiki/images/9/9a/Screenshot_HK_Failed_Champion_01.png",
+    "imageVerified": true,
     "sourceUrl": "https://hollowknight.wiki/w/Failed_Champion",
-    "attribution": null
+    "attribution": "Team Cherry · Wiki-hosted encounter screenshot",
+    "creditPage": "https://hollowknight.wiki/w/File:Screenshot_HK_Failed_Champion_01.png",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hollow-knight-grey-prince-zote",
@@ -581,11 +590,14 @@
     "gameId": "hollow-knight",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/hollow-knight/hornet-sentinel.webp",
+    "imageSource": "https://cdn.wikimg.net/en/hkwiki/images/c/c5/Screenshot_HK_Hornet_Sentinel_01.png",
+    "imageVerified": true,
     "sourceUrl": "https://hollowknight.wiki/w/Hornet_Sentinel",
-    "attribution": null
+    "attribution": "Team Cherry · Wiki-hosted encounter screenshot",
+    "creditPage": "https://hollowknight.wiki/w/File:Screenshot_HK_Hornet_Sentinel_01.png",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "hollow-knight-lost-kin",

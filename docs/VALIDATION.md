@@ -1,6 +1,6 @@
 # Release validation
 
-The release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 194 reviewed local boss images. All 16 games have an eligible entry with default filters.
+The release was exercised with Chromium against a local HTTP server and a nested repository-style path. The served release contains 16 games, 612 roster entries, and 204 reviewed local boss images. All 16 games have an eligible entry with default filters.
 
 | Check | Result |
 |---|---|

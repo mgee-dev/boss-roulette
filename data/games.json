@@ -53,21 +53,21 @@
     "name": "Undertale",
     "file": "data/bosses/undertale.json",
     "sourceUrl": "https://undertale.wiki/w/Category:Bosses",
-    "coverageNotes": "The source category supplies 29 named encounters and variants after removing its two umbrella pages. Asriel still needs an image of the boss form."
+    "coverageNotes": "The source category supplies 29 named encounters and variants after removing its two umbrella pages."
   },
   {
     "id": "hollow-knight",
     "name": "Hollow Knight",
     "file": "data/bosses/hollow-knight.json",
     "sourceUrl": "https://hollowknight.wiki/w/Bosses_(Hollow_Knight)",
-    "coverageNotes": "The 47 named bosses and boss variants in the source list are indexed. Fake-outs and difficulty-only repeats are excluded. Several alternate forms need distinct art."
+    "coverageNotes": "The 47 named bosses and boss variants in the source list are indexed. Fake-outs and difficulty-only repeats are excluded."
   },
   {
     "id": "silksong",
     "name": "Hollow Knight: Silksong",
     "file": "data/bosses/silksong.json",
     "sourceUrl": "https://hollowknight.wiki/w/Bosses_(Silksong)",
-    "coverageNotes": "The 43 distinct encounters in the source list are indexed. Repeated fights with the same boss are consolidated. Raging Conchfly still needs variant-specific artwork."
+    "coverageNotes": "The 43 distinct encounters in the source list are indexed. Repeated fights with the same boss are consolidated."
   },
   {
     "id": "sekiro",

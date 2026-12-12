@@ -164,11 +164,14 @@
     "gameId": "deltarune",
     "category": "final-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/giga-queen.webp",
+    "imageSource": "https://deltarune.wiki/images/GIGA_Queen_battle.gif?cb=3m9mm7&h=thumb.php&f=GIGA_Queen_battle.gif",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/GIGA_Queen",
-    "attribution": null
+    "attribution": "Toby Fox · Wiki-hosted game sprite",
+    "creditPage": "https://deltarune.wiki/w/File:GIGA_Queen_battle.gif",
+    "imageMode": "pixel",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "deltarune-lanino-and-elnina",
@@ -305,11 +308,14 @@
     "gameId": "deltarune",
     "category": "miniboss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/deltarune/sound-of-justice.webp",
+    "imageSource": "https://deltarune.wiki/images/Sound_of_Justice_battle.png?cb=cy1k28&h=thumb.php&f=Sound_of_Justice_battle.png",
+    "imageVerified": true,
     "sourceUrl": "https://deltarune.wiki/w/Sound_of_Justice",
-    "attribution": null
+    "attribution": "Toby Fox · Wiki-hosted game sprite",
+    "creditPage": "https://deltarune.wiki/w/File:Sound_of_Justice_battle.png",
+    "imageMode": "pixel",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "deltarune-titan-spawn",

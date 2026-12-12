@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 194 entries with reviewed local artwork and 418 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 204 entries with reviewed local artwork and 408 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -10,15 +10,15 @@
 | Elden Ring | 148 | 4 | 144 |
 | Lies of P | 32 | 2 | 30 |
 | Another Crab’s Treasure | 20 | 1 | 19 |
-| Deltarune | 25 | 18 | 7 |
-| Undertale | 29 | 28 | 1 |
-| Hollow Knight | 47 | 43 | 4 |
-| Hollow Knight: Silksong | 43 | 42 | 1 |
+| Deltarune | 25 | 20 | 5 |
+| Undertale | 29 | 29 | 0 |
+| Hollow Knight | 47 | 47 | 0 |
+| Hollow Knight: Silksong | 43 | 43 | 0 |
 | Sekiro: Shadows Die Twice | 46 | 1 | 45 |
 | Ghost of Tsushima | 24 | 1 | 23 |
 | Ghost of Yōtei | 14 | 1 | 13 |
 | Minecraft | 2 | 2 | 0 |
-| Hades | 8 | 2 | 6 |
+| Hades | 8 | 4 | 4 |
 | Hades II | 8 | 1 | 7 |
 
 ## Cuphead
@@ -75,31 +75,25 @@ Chapters 1–4 are indexed. Repeated appearances are merged where appropriate. L
 
 **Awaiting an image**
 
-Susie and Lancer · Sweet Cap'n Cakes · GIGA Queen · Lanino and Elnina · Jackenstein · Sound of Justice · Mikes
+Susie and Lancer · Sweet Cap'n Cakes · Lanino and Elnina · Jackenstein · Mikes
 
 ## Undertale
 
-The source category supplies 29 named encounters and variants after removing its two umbrella pages. Asriel still needs an image of the boss form. [Roster source](https://undertale.wiki/w/Category:Bosses)
+The source category supplies 29 named encounters and variants after removing its two umbrella pages. [Roster source](https://undertale.wiki/w/Category:Bosses)
 
-**Awaiting an image**
-
-Asriel
+All indexed encounters have local, reviewed images.
 
 ## Hollow Knight
 
-The 47 named bosses and boss variants in the source list are indexed. Fake-outs and difficulty-only repeats are excluded. Several alternate forms need distinct art. [Roster source](https://hollowknight.wiki/w/Bosses_(Hollow_Knight))
+The 47 named bosses and boss variants in the source list are indexed. Fake-outs and difficulty-only repeats are excluded. [Roster source](https://hollowknight.wiki/w/Bosses_(Hollow_Knight))
 
-**Awaiting an image**
-
-Absolute Radiance · Enraged Guardian · Failed Champion · Hornet Sentinel
+All indexed encounters have local, reviewed images.
 
 ## Hollow Knight: Silksong
 
-The 43 distinct encounters in the source list are indexed. Repeated fights with the same boss are consolidated. Raging Conchfly still needs variant-specific artwork. [Roster source](https://hollowknight.wiki/w/Bosses_(Silksong))
+The 43 distinct encounters in the source list are indexed. Repeated fights with the same boss are consolidated. [Roster source](https://hollowknight.wiki/w/Bosses_(Silksong))
 
-**Awaiting an image**
-
-Raging Conchfly
+All indexed encounters have local, reviewed images.
 
 ## Sekiro: Shadows Die Twice
 
@@ -137,7 +131,7 @@ The Furies, Hydra, Champions, Hades, Charon and the solo Asterius encounter are 
 
 **Awaiting an image**
 
-Alecto · Tisiphone · Lernaean Bone Hydra · Hades · Asterius · Charon
+Lernaean Bone Hydra · Hades · Asterius · Charon
 
 ## Hades II
 

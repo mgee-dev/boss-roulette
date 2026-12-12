@@ -320,11 +320,14 @@
     "gameId": "silksong",
     "category": "optional-boss",
     "dlc": false,
-    "image": null,
-    "imageSource": null,
-    "imageVerified": false,
+    "image": "assets/bosses/silksong/raging-conchfly.webp",
+    "imageSource": "https://cdn.wikimg.net/en/hkwiki/images/d/d7/Screenshot_SS_Raging_Conchfly_04.png",
+    "imageVerified": true,
     "sourceUrl": "https://hollowknight.wiki/w/Raging_Conchfly",
-    "attribution": null
+    "attribution": "Team Cherry · Wiki-hosted encounter screenshot",
+    "creditPage": "https://hollowknight.wiki/w/File:Screenshot_SS_Raging_Conchfly_04.png",
+    "imageMode": "scene",
+    "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
     "id": "silksong-second-sentinel",
