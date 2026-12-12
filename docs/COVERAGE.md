@@ -1,6 +1,6 @@
 # Database coverage
 
-16 games, 612 encounter entries, 487 entries with reviewed local artwork and 125 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 507 entries with reviewed local artwork and 105 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
@@ -14,7 +14,7 @@
 | Undertale | 29 | 29 | 0 |
 | Hollow Knight | 47 | 47 | 0 |
 | Hollow Knight: Silksong | 43 | 43 | 0 |
-| Sekiro: Shadows Die Twice | 46 | 26 | 20 |
+| Sekiro: Shadows Die Twice | 46 | 46 | 0 |
 | Ghost of Tsushima | 24 | 24 | 0 |
 | Ghost of Yōtei | 14 | 13 | 1 |
 | Minecraft | 2 | 2 | 0 |
@@ -87,9 +87,7 @@ All indexed encounters have local, reviewed images.
 
 Includes base bosses, named minibosses and the three Inner encounters. Repeated local miniboss appearances are grouped. Noncombat trophy creatures are excluded. [Roster source](https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/)
 
-**Awaiting an image**
-
-Long-arm Gentipede Sen’un · Folding Screen Monkeys · Snake Eyes Shirahagi · Tokujiro the Glutton · Snake Eyes Shirafuji · Long-arm Gentipede Giraffe · Lone Shadow Vilehand · Sakura Bull of the Palace · Okami Leader Shizu · Shichimen Warrior · Lone Shadow Masanaga the Spear-Bearer · Headless · Underwater Headless · Seven Ashina Spears – Shume Masaji Oniwa · Shigekichi of the Red Guard · Ashina Elite – Ujinari Mizuo · Owl (Father) · Inner Genichiro · Inner Father · Inner Isshin
+All indexed encounters have local, reviewed images.
 
 ## Ghost of Tsushima
 
