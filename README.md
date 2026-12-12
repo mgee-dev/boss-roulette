@@ -113,3 +113,9 @@ The browser suite uses a temporary copy and exercises 1–5 cards, fixed positio
 ## Coverage and use
 
 This edition is a reviewed working catalogue with documented gaps. A roster entry can exist while its specific artwork is pending. The verified count describes reviewed identification images. The source and rights notes distinguish published promotional material, community contributions, publisher usage policies and contextual reference use. Game names and artwork remain the property of their respective owners.
+
+## Completion tracking
+
+Submit Completion records one win for a drawn card. A new draw can earn another win for the same boss. Open Completion statistics for the totals and per-game progress, or Completion history to search and undo a submission. Overall progress uses the full indexed roster. Per-game bars use the playable roster before personal filters. Tracking has no effect on random selection or no-repeat history.
+
+Progress stays in this browser for this site address. Export JSON backs up the completion log. Import JSON merges a backup by instance ID so importing twice counts each win once. Clearing browser storage deletes local progress. Previously saved cards receive draw IDs automatically where their random origin is known. Roll an older opening card again if its completion button is disabled.

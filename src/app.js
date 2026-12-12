@@ -1,3 +1,4 @@
+import {createTracker} from './tracker.js';
 import {draw} from './generator.js';
 import {loadDatabase,eligible,labels} from './database.js';
 import {hydrate,icon} from './icons.js';
@@ -6,7 +7,7 @@ const $=id=>document.getElementById(id);
 const key='boss-roulette-v1:'+location.pathname.replace(/index\.html$/,'');
 const selected=new Set(), failed=new Set();
 const defaults={count:3,excluded:[],dlc:true,mini:true,main:false,noRepeat:false,lineup:[],history:[]};
-let db, names, state, busy=false;
+let db, names, state, tracker, busy=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,title)=>/^https?:\/\//.test(url||'')?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a>':'';
 function restore(){
@@ -17,7 +18,11 @@ function restore(){
   for(const field of ['excluded','lineup','history']){
     if(Array.isArray(saved[field]))next[field]=[...new Set(saved[field].filter(id=>field==='excluded'?names.has(id):db.byId.get(id)?.imageVerified))];
   }
-  next.lineup=next.lineup.slice(0,5);return next;
+  next.lineup=next.lineup.slice(0,5);
+  // Older versions used editorial opening cards. Other saved bosses necessarily came from a draw.
+  next.instances=next.lineup.map(id=>saved.instances?.[saved.lineup.indexOf(id)] ||
+    (db.byId.get(id).openingSlot ? null : crypto.randomUUID()));
+  return next;
 }
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{/* Storage may be disabled. */}}
 const pool=()=>eligible(db.bosses,state,failed).map(b=>b.id);
@@ -43,13 +48,15 @@ function makeCard(id,position,animated){
   card.querySelector('input').onchange=e=>{
     if(e.target.checked)selected.add(position);else selected.delete(position);
     card.classList.toggle('checked',e.target.checked);buttons();
-  };return card;
+  };
+  tracker.attach(card, b, state.instances[position]);
+  return card;
 }
 function render(animate=false){
   const host=$('cards');host.querySelector('.empty')?.remove();
   state.lineup.forEach((id,i)=>{
     const old=host.children[i];
-    if(old?.dataset.id===id)return;
+    if(old?.dataset.id===id && old.dataset.instance===(state.instances[i] || ''))return;
     const card=makeCard(id,i,animate);
     if(old)old.replaceWith(card);else host.append(card);
   });
@@ -74,6 +81,7 @@ async function roll(slots=null){
   try{
     const next=draw({pool:pool(),count:state.count,lineup:state.lineup,slots,history:state.history,noRepeat:state.noRepeat});
     await Promise.all(next.lineup.filter((id,i)=>state.lineup[i]!==id).map(preload));
+    state.instances=next.lineup.map((_,i)=>slots && !slots.includes(i)?state.instances[i]:crypto.randomUUID());
     state.lineup=next.lineup;state.history=next.history;save();render(true);
     if(next.short)notice('Only '+state.lineup.length+' eligible. Showing every available boss.');
     $('announcement').textContent='Lineup updated. '+state.lineup.map(id=>db.byId.get(id).name).join(', ')+'.';
@@ -140,9 +148,12 @@ $('help').onclick=()=>modal('How to use','<ol><li>Choose one to five bosses. Ope
 try{
   db=await loadDatabase();names=new Map(db.games.map(g=>[g.id,g.name]));state=restore();
   if(!state.lineup.length&&pool().length){
-    const initial=eligible(db.bosses,state).filter(b=>b.openingSlot).sort((a,b)=>a.openingSlot-b.openingSlot);
-    state.lineup=initial.length===state.count?initial.map(b=>b.id):draw({pool:pool(),count:state.count}).lineup;
+    state.lineup=draw({pool:pool(),count:state.count,history:state.history,noRepeat:state.noRepeat}).lineup;
+    state.instances=state.lineup.map(()=>crypto.randomUUID());
     state.history=[...new Set([...state.history,...state.lineup])];save();
   }
+  save();
+  tracker=createTracker(db,key,notice);
+  if(state.instances.some(id=>!id)) notice('Roll your saved opening cards to start tracking their completions.');
   setup();render();
 }catch(error){$('cards').setAttribute('aria-busy','false');$('generate').disabled=true;$('filters').disabled=true;notice(error.message+' Check the data files and reload the page over HTTP.');}
