@@ -359,7 +359,7 @@
     "sourceUrl": "https://darksouls3.wikidot.com/halflight-spear-of-the-church",
     "attribution": "FromSoftware · Wikidot encounter screenshot",
     "creditPage": "https://darksouls3.wikidot.com/halflight-spear-of-the-church",
-    "imageMode": "scene",
+    "imageMode": "square",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   },
   {
@@ -449,7 +449,7 @@
     "sourceUrl": "https://darksouls3.wikidot.com/judicator-argo",
     "attribution": "FromSoftware · Wikidot encounter screenshot",
     "creditPage": "https://darksouls3.wikidot.com/judicator-argo",
-    "imageMode": "scene",
+    "imageMode": "square",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying artwork remains copyrighted."
   }
 ]

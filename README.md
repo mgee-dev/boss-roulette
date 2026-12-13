@@ -2,7 +2,7 @@
 
 A static, browser-based encounter generator for the 16 games in the registry. The app loads JSON on startup and downloads boss images only when displayed. All artwork, interface assets and fonts ship locally. The browser needs no API key, account, backend, or external image host.
 
-[Database coverage](docs/COVERAGE.md) · [Artwork credits and source links](docs/ATTRIBUTION.md)
+[Database coverage](docs/COVERAGE.md) · [Artwork credits and source links](docs/ATTRIBUTION.md) · [Image quality review](docs/IMAGE-QUALITY.md)
 
 ## Run locally
 

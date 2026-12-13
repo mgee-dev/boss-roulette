@@ -72,14 +72,17 @@
     "gameId": "elden-ring",
     "category": "main-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/starscourge-radahn.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69dc74fdl0i1v1wz3qrzn19aps8.png",
+    "image": "assets/bosses/elden-ring/starscourge-radahn-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/520154968.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/starscourge-radahn/z0f7ab",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/starscourge-radahn/z0f7ab",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Mounted red-haired Starscourge with greatbow in the red-sky Wailing Dunes; named health bar. Base-game encounter, not Promised Consort. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-draconic-tree-sentinel",
@@ -87,14 +90,17 @@
     "gameId": "elden-ring",
     "category": "main-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/draconic-tree-sentinel.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69625d6el0i1upqw478c5kvsjv3.png",
+    "image": "assets/bosses/elden-ring/draconic-tree-sentinel-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1224186234.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/draconic-tree-sentinel/zbfe79",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/draconic-tree-sentinel/zbfe79",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Armored mounted sentinel with dragon-shaped greatclaw beside the Leyndell gate; exact named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-godfrey-first-elden-lord-golden-shade",
@@ -142,7 +148,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-godskin-duo",
@@ -226,7 +232,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-mohg-lord-of-blood",
@@ -241,7 +247,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-radagon-of-the-golden-order",
@@ -256,7 +262,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-elden-beast",
@@ -312,14 +318,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/alecto-black-knife-ringleader.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69d0313fl0i1uk8pokynv71bkz8.png",
+    "image": "assets/bosses/elden-ring/alecto-black-knife-ringleader-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/356670765.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/alecto-black-knife-ringleader/z2fc6c",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/alecto-black-knife-ringleader/z2fc6c",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Black-hooded assassin leaping with a red destined-death blade inside the Ringleader evergaol; exact Alecto health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-alabaster-lord",
@@ -375,14 +384,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/ancient-hero-of-zamor.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69878c4al0i1ul0i7dsfou8igrk.png",
+    "image": "assets/bosses/elden-ring/ancient-hero-of-zamor-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/940358593.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/ancient-hero-of-zamor/z7f764",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/ancient-hero-of-zamor/z7f764",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Slender silver-haired curved-sword warrior leaping in the evergaol; Ancient Hero of Zamor health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-astel-naturalborn-of-the-void",
@@ -444,14 +456,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/beastman-of-farum-azula.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69d7fe72l0i1ultk418yedh25s7.png",
+    "image": "assets/bosses/elden-ring/beastman-of-farum-azula-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1220211687.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/beastman-of-farum-azula/z4f5f3",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/beastman-of-farum-azula/z4f5f3",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Furred beastman with a large cleaver in the torch-lit cave; exact Beastman health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-bell-bearing-hunter",
@@ -459,14 +474,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/bell-bearing-hunter.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69c4aacel0i1uluegh15idblimv.png",
+    "image": "assets/bosses/elden-ring/bell-bearing-hunter-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1125363578.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/bell-bearing-hunter/z3f7ae",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/bell-bearing-hunter/z3f7ae",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Red phantom knight with briar armor and telekinetic red sword near a wooden shack at night; Bell Bearing Hunter health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-black-blade-kindred",
@@ -474,14 +492,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/black-blade-kindred.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a61779l0i1ulv0a3ru8iy0zh5.png",
+    "image": "assets/bosses/elden-ring/black-blade-kindred-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1036125890.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/black-blade-kindred/zcf859",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/black-blade-kindred/zcf859",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Black-winged gargoyle on the steps outside the Bestial Sanctum; Black Blade Kindred health bar, distinct from Valiant Gargoyle. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-black-knife-assassin",
@@ -496,7 +517,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-bloodhound-knight",
@@ -522,14 +543,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/bloodhound-knight-darriwil.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69637e92l0i1um8wqsflgk3i9yr.png",
+    "image": "assets/bosses/elden-ring/bloodhound-knight-darriwil-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/520068218.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/bloodhound-knight-darriwil/z1f614",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/bloodhound-knight-darriwil/z1f614",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Crouching long-helmeted hound knight with curved blade in the evergaol; Darriwil named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-bols-carian-knight",
@@ -555,14 +579,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/borealis-the-freezing-fog.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69d6ca41l0i1umlxg0j36mhrnzr.png",
+    "image": "assets/bosses/elden-ring/borealis-the-freezing-fog-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1035824031.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/borealis-the-frozen-fog/zffcdb",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/borealis-the-frozen-fog/zffcdb",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Pale frost dragon with horned head in the snowfield fog; Borealis named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-cemetery-shade",
@@ -607,7 +634,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-commander-o-neil",
@@ -720,14 +747,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/deathbird.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69e151d8l0i1uo19hl8r6l0snmo.png",
+    "image": "assets/bosses/elden-ring/deathbird-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1125330406.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/deathbird/z4f824",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/deathbird/z4f824",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Skeletal bird with large exposed skull and wings at night; Deathbird health bar, without Death Rite ghostflame. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-decaying-ekzykes",
@@ -840,14 +870,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/dragonkin-soldier-of-nokstella.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f699200d2l0i1uqbs9w1ijmp2ner.png",
+    "image": "assets/bosses/elden-ring/dragonkin-soldier-of-nokstella-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/706153406.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/dragonkin-soldier-of-nokstella/z1fdfa",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/dragonkin-soldier-of-nokstella/z1fdfa",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Giant crawling dragon humanoid beneath the monumental throne in the underground chamber; exact Nokstella health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-dragonlord-placidusax",
@@ -873,14 +906,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/elemer-of-the-briar.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f695cb903l0i1uqqf40ik8th6wqw.png",
+    "image": "assets/bosses/elden-ring/elemer-of-the-briar-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/91042859.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/elemer-of-the-briar/z2fb91",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/elemer-of-the-briar/z2fb91",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Briar-armored knight with red scarf and greatsword in the Shaded Castle hall; Elemer named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-erdtree-avatar",
@@ -1122,14 +1158,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/godskin-apostle.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69b45618l0i1uuc1z6qlw7hnnq.png",
+    "image": "assets/bosses/elden-ring/godskin-apostle-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1033048828.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/godskin-apostle/z3fe2f",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/godskin-apostle/z3fe2f",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Slender pale skin-robed Apostle wielding a twinblade in the Divine Tower chamber; Godskin Apostle health bar, not the round Noble. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-godskin-noble",
@@ -1209,14 +1248,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/guardian-golem.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69cbe6cbl0i1uvgek1x2hoimz99.png",
+    "image": "assets/bosses/elden-ring/guardian-golem-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1223932359.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/guardian-golem/z7fe75",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/guardian-golem/z7fe75",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Stone and metal construct with orange furnace markings and huge axe, knocked onto the floor of the cave; Guardian Golem named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-kindred-of-rot",
@@ -1224,14 +1266,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/kindred-of-rot.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a5abc3l0i1uvfn18gmmqaf8jvj.png",
+    "image": "assets/bosses/elden-ring/kindred-of-rot-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1224291953.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/kindred-of-rot/z4fe81",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/kindred-of-rot/z4fe81",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Two pale segmented insectoid pests wielding polearms in the cave; both Kindred of Rot health bars visible. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-leonine-misbegotten",
@@ -1290,14 +1335,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/mad-pumpkin-head.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f69a078e0l0i1uwdp4xqjq6cpbxl.png",
+    "image": "assets/bosses/elden-ring/mad-pumpkin-head-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1124868109.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/mad-pumpkin-head/z0f72a",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/mad-pumpkin-head/z0f72a",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Hunched fighter with enormous metal pumpkin helmet in the underground chamber; exact named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-magma-wyrm",
@@ -1348,7 +1396,7 @@
     "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
     "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
     "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "imageMode": "square"
   },
   {
     "id": "elden-ring-mimic-tear",
@@ -1800,14 +1848,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/spirit-caller-snail.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6987c932l0i1v1t55h6j6fm1l83.png",
+    "image": "assets/bosses/elden-ring/spirit-caller-snail-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1033854546.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/spiritcaller-snail/z7fdf7",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/spiritcaller-snail/z7fdf7",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Actual pale glowing snail beside the pillar; Spiritcaller Snail health bar. The summoned knight is not used as the portrait. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-stonedigger-troll",
@@ -1851,14 +1902,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/tibia-mariner.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6968dcfal0i1v1y8dnaop27j5qg.png",
+    "image": "assets/bosses/elden-ring/tibia-mariner-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/628857640.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/tibia-mariner/z5f762",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/tibia-mariner/z5f762",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Skeletal boatman holding a horn in a spectral purple boat on shallow water; Tibia Mariner named health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-tree-sentinel",
@@ -1866,14 +1920,17 @@
     "gameId": "elden-ring",
     "category": "optional-boss",
     "dlc": false,
-    "image": "assets/bosses/elden-ring/tree-sentinel.webp",
-    "imageSource": "https://eldenring.fanapis.com/images/bosses/17f6992d42bl0i1v2mmti9t0qkl5yj.png",
+    "image": "assets/bosses/elden-ring/tree-sentinel-hd-reviewed.webp",
+    "imageSource": "https://www.gamepressure.com/elden-ring/gfx/word/1219875609.jpg",
     "imageVerified": true,
     "sourceUrl": "https://www.rockpapershotgun.com/elden-ring-boss-locations",
-    "attribution": "FromSoftware · In-game image indexed by the Elden Ring API",
-    "creditPage": "https://github.com/deliton/eldenring-api/blob/main/api/public/data/bosses.json",
-    "rights": "Reduced image for limited noncommercial encounter identification. Underlying game artwork remains copyrighted.",
-    "imageMode": "scene"
+    "attribution": "Gamepressure · FromSoftware / Bandai Namco",
+    "creditPage": "https://www.gamepressure.com/elden-ring/tree-sentinel/z5f5ee",
+    "rights": "Reduced gameplay image for noncommercial boss identification. Copyright remains with the image creator and game publisher. Reuse permission has not been confirmed.",
+    "imageMode": "square",
+    "identitySource": "https://www.gamepressure.com/elden-ring/tree-sentinel/z5f5ee",
+    "permissionStatus": "unconfirmed",
+    "verificationNotes": "Golden armored rider on a rearing horse, carrying a halberd and shield in Limgrave; Tree Sentinel health bar. Full source frame visually reviewed and preserved without additional cropping. Original fetched and decoded; saved as a larger local WebP without upscaling."
   },
   {
     "id": "elden-ring-ulcerated-tree-spirit",
