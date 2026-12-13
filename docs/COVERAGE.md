@@ -1,13 +1,13 @@
 # Database coverage
 
-16 games, 612 encounter entries, 558 entries with reviewed local artwork and 54 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 612 entries with reviewed local artwork and 0 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
 | Cuphead | 40 | 40 | 0 |
 | Black Myth: Wukong | 96 | 96 | 0 |
 | Dark Souls III | 30 | 30 | 0 |
-| Elden Ring | 148 | 94 | 54 |
+| Elden Ring | 148 | 148 | 0 |
 | Lies of P | 32 | 32 | 0 |
 | Another Crab’s Treasure | 20 | 20 | 0 |
 | Deltarune | 25 | 25 | 0 |
@@ -43,9 +43,7 @@ All indexed encounters have local, reviewed images.
 
 Includes base-game field bosses, shardbearers and Shadow of the Erdtree encounters. Repeated locations, every duo composition and all DLC field variants have not been exhaustively reconciled. [Roster source](https://www.rockpapershotgun.com/elden-ring-boss-locations)
 
-**Awaiting an image**
-
-Abductor Virgins · Alabaster Lord · Astel, Stars of Darkness · Bloodhound Knight · Commander O'Neil · Crucible Knight Ordovis · Crucible Knight Siluria · Demi-Human Chiefs · Demi-Human Queen Gilika · Demi-Human Queen Maggie · Demi-Human Queen Margot · Dragonkin Soldier · Fell Twins · Fia's Champions · Frenzied Duelist · Full-Grown Fallingstar Beast · Godefroy the Grafted · Great Wyrm Theodorix · Magma Wyrm · Misbegotten Crusader · Misbegotten Warrior and Crucible Knight · Misbegotten Warrior and Perfumer Tricia · Mohg, the Omen · Necromancer Garris · Night's Cavalry · Nox Swordstress and Nox Priest · Omenkiller and Miranda the Blighted Bloom · Onyx Lord · Putrid Avatar · Putrid Crystalians · Putrid Grave Warden Duelist · Putrid Tree Spirit · Red Wolf of the Champion · Royal Revenant · Sanguine Noble · Scaly Misbegotten · Stray Mimic Tear · Valiant Gargoyles · Needle Knight Leda and Allies · Promised Consort Radahn · Demi-Human Swordmaster Onze · Death Knight · Ancient Dragon-Man · Chief Bloodfiend · Dancer of Ranah · Black Knight Garrew · Black Knight Edredd · Dryleaf Dane · Curseblade Labirith · Jagged Peak Drake · Lamenter · Red Bear · Rugalea the Great Red Bear · Rakshasa
+All indexed encounters have local, reviewed images.
 
 ## Lies of P
 
