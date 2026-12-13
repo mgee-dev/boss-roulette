@@ -1,5 +1,6 @@
 import {showArtwork,preloadArtwork,hasVerifiedArtwork} from './artwork.js';
 import {createTracker} from './tracker.js';
+import {challengeURL, readChallenge, shareLineup} from './challenge.js';
 import {draw} from './generator.js';
 import {loadDatabase,eligible,labels} from './database.js';
 import {hydrate,icon} from './icons.js';
@@ -35,6 +36,7 @@ function stats(){
 }
 function buttons(){
   $('generate').disabled=busy;$('regenAll').disabled=busy||!state.lineup.length;
+  $('shareLineup').disabled=busy||!state.lineup.length;
   $('regenSelected').disabled=busy||!selected.size;$('generate').classList.toggle('busy',busy);
   $('cards').setAttribute('aria-busy',String(busy));$('selectionStatus').textContent=selected.size+' selected';
 }
@@ -141,6 +143,65 @@ function database(){
   }
   $('bossSearch').oninput=list;list();
 }
+function manualCopy(url) {
+  modal('Copy challenge link', '<label class="challenge-link">Select and copy this link<input id="challengeURL" type="url" readonly></label>');
+  const input = $('challengeURL');
+  input.value = url;
+  input.focus();
+  input.select();
+}
+
+function previewChallenge(challenge) {
+  const dialog = $('modal');
+  function clearChallengeURL() {
+    const url = new URL(location.href);
+    if (url.searchParams.has('lineup')) {
+      url.searchParams.delete('lineup');
+      history.replaceState(history.state, '', url);
+    }
+  }
+  dialog.addEventListener('close', () => {
+    clearChallengeURL();
+    $('generate').focus({preventScroll: true});
+  }, {once: true});
+  if (challenge.error) {
+    modal('Challenge unavailable', '<p>' + esc(challenge.error) + '</p>');
+    return;
+  }
+
+  modal('Shared challenge', '<p>Use this lineup to play these bosses in order.</p><ol class="challenge-list"></ol><button class="primary" id="useLineup">Use this lineup</button>');
+  const list = dialog.querySelector('.challenge-list');
+  for (const id of challenge.ids) {
+    const boss = db.byId.get(id);
+    const row = document.createElement('li');
+    const image = document.createElement('img');
+    if (boss.imageMode === 'pixel') image.className = 'pixel';
+    showArtwork(image, boss);
+    const copy = document.createElement('div');
+    const name = document.createElement('strong');
+    name.textContent = boss.name;
+    const game = document.createElement('small');
+    game.textContent = names.get(boss.gameId);
+    copy.append(name, game);
+    row.append(image, copy);
+    list.append(row);
+  }
+
+  $('useLineup').onclick = () => {
+    state.lineup = [...challenge.ids];
+    state.instances = state.lineup.map(() => crypto.randomUUID());
+    state.count = state.lineup.length;
+    for (const button of $('countButtons').children) {
+      button.setAttribute('aria-pressed', String(Number(button.textContent) === state.count));
+    }
+    save();
+    render();
+    clearChallengeURL();
+    dialog.close();
+    notice('Challenge lineup ready.');
+  };
+}
+
 function setup(){
   for(let i=1;i<=5;i++){
     const button=document.createElement('button');button.textContent=i;button.setAttribute('aria-label',i+' '+(i===1?'boss':'bosses'));button.setAttribute('aria-pressed',String(i===state.count));
@@ -152,6 +213,7 @@ function setup(){
   $('filters').onclick=()=>filterPanel($('filterPanel').hidden);$('closeFilters').onclick=()=>filterPanel(false);$('searchGames').oninput=listGames;
   for(const [id,arr] of [['selectGames',[]],['clearGames',db.games.map(g=>g.id)]])$(id).onclick=()=>{state.excluded=[...arr];listGames();save();stats();notice();};
   $('generate').onclick=()=>roll();$('regenSelected').onclick=()=>roll([...selected].sort((a,b)=>a-b));$('regenAll').onclick=()=>roll(state.lineup.map((_,i)=>i));
+  $('shareLineup').onclick = () => shareLineup(challengeURL(state.lineup, location.href), notice, manualCopy);
   $('reset').onclick=()=>{state.history=[];save();notice('Generation history cleared.');};
   $('navDb').onclick=database;$('credits').onclick=database;$('navGen').onclick=()=>$('countButtons').querySelector('[aria-pressed=true]').focus();listGames();stats();
 }
@@ -160,13 +222,15 @@ $('modal').onclick=e=>{if(e.target===$('modal')){const r=$('modal').getBoundingC
 $('help').onclick=()=>modal('How to use','<ol><li>Choose one to five bosses. Open <strong>Filters</strong> to choose games, DLC, and boss categories.</li><li>Press <strong>Generate Bosses</strong> to draw a random lineup.</li><li>Tick the bosses you want to replace, then press <strong>Regenerate Selected</strong>. Your other cards stay in place.</li><li>Enable <strong>No-repeat mode</strong> to cycle through eligible bosses. Reset history to begin a fresh cycle.</li></ol><p>Filter changes apply to the next draw. This browser saves your preferences and lineup.</p>');
 try{
   db=await loadDatabase();names=new Map(db.games.map(g=>[g.id,g.name]));state=restore();
-  if(!state.lineup.length&&pool().length){
+  const challenge = readChallenge(location.search, db.byId);
+  if(!challenge && !state.lineup.length && pool().length){
     state.lineup=draw({pool:pool(),count:state.count,history:state.history,noRepeat:state.noRepeat,balanced:state.balanced,gameOf:id=>db.byId.get(id).gameId}).lineup;
     state.instances=state.lineup.map(()=>crypto.randomUUID());
-    state.history=[...new Set([...state.history,...state.lineup])];save();
+    state.history=[...new Set([...state.history,...state.lineup])];
   }
-  save();
+  if (!challenge) save();
   tracker=createTracker(db,key,notice);
   if(state.instances.some(id=>!id)) notice('Roll your saved opening cards to start tracking their completions.');
   setup();render();
+  if (challenge) previewChallenge(challenge);
 }catch(error){$('cards').setAttribute('aria-busy','false');$('generate').disabled=true;$('filters').disabled=true;notice(error.message+' Check the data files and reload the page over HTTP.');}

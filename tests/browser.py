@@ -255,7 +255,11 @@ def run():
         roll("#generate")
         expect(cards.first).to_contain_text("Fixture boss")
         expect(cards.first.locator("img")).to_have_attribute("src",rows[0]["image"])
-        page.route("**/fixture-game/test.webp", lambda r:r.fulfill(status=200, body=b"bad bytes", content_type="image/webp"))
+        # Use a fresh URL so Chromium must decode the broken fixture even when
+        # it still has the previous valid image in its decoded-image cache.
+        rows[0]["image"] = "assets/bosses/fixture-game/broken.webp"
+        (site / rows[0]["image"]).write_bytes(b"bad bytes")
+        path.write_text(json.dumps(rows))
         page.reload()
         expect(cards.first.locator("img.mask")).to_be_visible()
         expect(page.locator("#eligibleTotal")).to_have_text("1")

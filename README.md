@@ -23,6 +23,8 @@ Open http://localhost:3000/. Serve the folder over HTTP because browsers restric
 5. Open **Filters** to search, select or exclude games and choose DLC, minibosses, or main and final bosses. Turn on **Verified artwork only** to skip bosses with placeholder images. Changes apply to the next draw. Current cards stay visible while adjusting filters.
 6. Open **Boss database** to search all indexed entries and see image status. Expand any card to inspect its full image and credits.
 
+**Share a challenge.** Choose **Share This Lineup** beside the reroll controls. A challenge URL contains the current one to five boss IDs in order. On a phone the button opens the device share sheet when available. Other browsers copy the URL or show a field for manual copying. Visitors can preview the pictures and dismiss the challenge, or choose **Use this lineup** to replace their lineup. Accepting new cards preserves their filters, roll history and completion totals. Individual completions still require **Submit Completion**.
+
 **No-repeat mode** gives unseen eligible bosses priority. A draw that crosses a cycle boundary consumes the remaining available entries and fills the remaining positions from a new cycle. Current unticked cards and immediate self-replacements stay unavailable. Reset history starts a fresh cycle. Preferences, requested count, history and lineup are stored per site path in local storage. Private browsing or clearing site storage may erase them.
 
 **Small pools.** Generate shows as many distinct bosses as are available and reports a short draw. Empty pools and impossible replacements display an explanation and preserve the previous lineup. Replacement images preload before a lineup is committed. Missing, unverified or unavailable artwork uses a horned-mask placeholder. Every indexed encounter can be rolled, subject to the chosen filters. Adding verified artwork automatically updates cards and completion history.
@@ -102,6 +104,7 @@ npm run validate
 node scripts/validate-images.js --online
 npm run coverage
 python3 tests/browser.py
+python3 tests/challenges.py
 ```
 
 Set `PYTHON` for a different Python executable or `CHROMIUM` for a local Chromium installation.

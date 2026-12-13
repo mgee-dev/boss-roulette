@@ -30,3 +30,31 @@ img.mask[data-tone="2"]{filter:hue-rotate(117deg) saturate(.9)}
 .cardimage:has(img.mask)::after{content:"Artwork pending";position:absolute;bottom:6px;left:50%;transform:translateX(-50%);padding:2px 7px;border-radius:3px;background:#1b1c21e8;color:#c7c6cc;font-size:10px;white-space:nowrap;pointer-events:none}
 
 .cats{flex-wrap:wrap}
+
+.reroll, .reroll > div { flex-wrap: wrap; }
+.challenge-list {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 18px 0;
+  padding: 0;
+}
+.challenge-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+}
+.challenge-list img {
+  width: 32%;
+  height: 84px;
+  background: #161719;
+  object-fit: contain;
+}
+.challenge-list img.pixel { image-rendering: pixelated; }
+.challenge-list strong { font: 700 21px/1.15 var(--display); }
+.challenge-list small { display: block; color: var(--muted); }
+.challenge-link { display: grid; gap: 8px; }
+.challenge-link input { width: 100%; padding: 10px; font: inherit; }
