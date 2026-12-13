@@ -1,13 +1,13 @@
 # Database coverage
 
-16 games, 612 encounter entries, 508 entries with reviewed local artwork and 104 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
+16 games, 612 encounter entries, 558 entries with reviewed local artwork and 54 awaiting images. Counts describe this edition. Main and final categories include major route bosses across branching games.
 
 | Game | Indexed | Verified image | Awaiting image |
 |---|---:|---:|---:|
 | Cuphead | 40 | 40 | 0 |
 | Black Myth: Wukong | 96 | 96 | 0 |
 | Dark Souls III | 30 | 30 | 0 |
-| Elden Ring | 148 | 44 | 104 |
+| Elden Ring | 148 | 94 | 54 |
 | Lies of P | 32 | 32 | 0 |
 | Another Crab’s Treasure | 20 | 20 | 0 |
 | Deltarune | 25 | 25 | 0 |
@@ -45,7 +45,7 @@ Includes base-game field bosses, shardbearers and Shadow of the Erdtree encounte
 
 **Awaiting an image**
 
-Margit, the Fell Omen · Rennala, Queen of the Full Moon · Morgott, the Omen King · Godskin Duo · Maliketh, the Black Blade · Godfrey, First Elden Lord · Abductor Virgins · Alabaster Lord · Astel, Naturalborn of the Void · Astel, Stars of Darkness · Battlemage Hugues · Bloodhound Knight · Bols, Carian Knight · Commander O'Neil · Crucible Knight · Crucible Knight Ordovis · Crucible Knight Siluria · Crystalian · Demi-Human Chiefs · Demi-Human Queen Gilika · Demi-Human Queen Maggie · Demi-Human Queen Margot · Dragonkin Soldier · Dragonlord Placidusax · Erdtree Avatar · Erdtree Burial Watchdog · Esgar, Priest of Blood · Fallingstar Beast · Fell Twins · Fia's Champions · Flying Dragon Agheel · Flying Dragon Greyll · Frenzied Duelist · Full-Grown Fallingstar Beast · Glintstone Dragon Adula · Glintstone Dragon Smarag · Godefroy the Grafted · Godskin Noble · Grafted Scion · Grave Warden Duelist · Great Wyrm Theodorix · Lichdragon Fortissax · Loretta, Knight of the Haligtree · Magma Wyrm · Magma Wyrm Makar · Mimic Tear · Miranda the Blighted Bloom · Misbegotten Crusader · Misbegotten Warrior and Crucible Knight · Misbegotten Warrior and Perfumer Tricia · Mohg, the Omen · Necromancer Garris · Night's Cavalry · Nox Swordstress and Nox Priest · Omenkiller · Omenkiller and Miranda the Blighted Bloom · Onyx Lord · Patches · Putrid Avatar · Putrid Crystalians · Putrid Grave Warden Duelist · Putrid Tree Spirit · Red Wolf of the Champion · Regal Ancestor Spirit · Royal Revenant · Sanguine Noble · Scaly Misbegotten · Soldier of Godrick · Stonedigger Troll · Stray Mimic Tear · Ulcerated Tree Spirit · Valiant Gargoyles · Wormface · Rellana, Twin Moon Knight · Golden Hippopotamus · Messmer the Impaler · Romina, Saint of the Bud · Needle Knight Leda and Allies · Promised Consort Radahn · Blackgaol Knight · Ghostflame Dragon · Demi-Human Swordmaster Onze · Death Knight · Ancient Dragon-Man · Chief Bloodfiend · Dancer of Ranah · Black Knight Garrew · Black Knight Edredd · Ralva the Great Red Bear · Dryleaf Dane · Curseblade Labirith · Jagged Peak Drake · Lamenter · Ancient Dragon Senessax · Bayle the Dread · Red Bear · Rugalea the Great Red Bear · Putrescent Knight · Scadutree Avatar · Commander Gaius · Metyr, Mother of Fingers · Count Ymir, Mother of Fingers · Rakshasa · Jori, Elder Inquisitor
+Abductor Virgins · Alabaster Lord · Astel, Stars of Darkness · Bloodhound Knight · Commander O'Neil · Crucible Knight Ordovis · Crucible Knight Siluria · Demi-Human Chiefs · Demi-Human Queen Gilika · Demi-Human Queen Maggie · Demi-Human Queen Margot · Dragonkin Soldier · Fell Twins · Fia's Champions · Frenzied Duelist · Full-Grown Fallingstar Beast · Godefroy the Grafted · Great Wyrm Theodorix · Magma Wyrm · Misbegotten Crusader · Misbegotten Warrior and Crucible Knight · Misbegotten Warrior and Perfumer Tricia · Mohg, the Omen · Necromancer Garris · Night's Cavalry · Nox Swordstress and Nox Priest · Omenkiller and Miranda the Blighted Bloom · Onyx Lord · Putrid Avatar · Putrid Crystalians · Putrid Grave Warden Duelist · Putrid Tree Spirit · Red Wolf of the Champion · Royal Revenant · Sanguine Noble · Scaly Misbegotten · Stray Mimic Tear · Valiant Gargoyles · Needle Knight Leda and Allies · Promised Consort Radahn · Demi-Human Swordmaster Onze · Death Knight · Ancient Dragon-Man · Chief Bloodfiend · Dancer of Ranah · Black Knight Garrew · Black Knight Edredd · Dryleaf Dane · Curseblade Labirith · Jagged Peak Drake · Lamenter · Red Bear · Rugalea the Great Red Bear · Rakshasa
 
 ## Lies of P
 
